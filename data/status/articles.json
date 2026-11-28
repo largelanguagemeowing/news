@@ -1,5 +1,68 @@
 [
   {
+    "article_id": 1412441,
+    "title": "Autocomplete for Actions: System One from the UI to the DB \u2014 Scott Roberts, Workday",
+    "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
+    "published_at": "2026-11-28T20:00:34+00:00",
+    "fetched_at": "2026-11-28T20:28:17+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "Millions of people use Workday to check their pay, book time off and find their team, and most of those requests are too simple to wait on a full LLM turn. Scott Roberts, principal engineer at Workday, shows how Workday's Sana uses Jev as a System One model from the UI to the database: picking the right action card while you type, and running inside DuckDB as a SQL filter.\n\nSpeaker info:\n- https://www.workday.com",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "models",
+      "coding",
+      "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1412151,
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "published_at": "2026-11-28T17:45:40+00:00",
+    "fetched_at": "2026-11-28T20:28:16+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here previously</a>), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are <em>defined using code</em> you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.</p>\n<h4 id=\"poster-design-with-gemini-4-neon\">Poster design with Gemini 4 Neon</h4>\n<p>Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:</p>\n<blockquote>\n<p><code>Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design</code></p>\n</blockquote>\n<p>It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance.</p>\n<blockquote>\n<p><code>Make the kakapo a bit more realistic, especially the face (image search for references)</code></p>\n</blockquote>\n<p>Then:</p>\n<blockquote>\n<p>[IMAGE] <code>The text here doesn't fit the pill, fix it</code></p>\n</blockquote>\n<p>And:</p>\n<blockquote>\n<p>[IMAGE 2], [IMAGE 3] <code>Also these</code></p>\n</blockquote>\n<p><a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F0ee45eec7763782019cd20f571e4a7be\">Here's the full transcript</a>, exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view.</p>\n<p>The end result is pretty solid:</p>\n<p><img alt=\"Retro-style illustrated conservation poster in cream, dark teal, orange and yellow. Header text: &quot;\u2605 AOTEAROA NEW ZEALAND \u2022 TAONGA CONSERVATION \u2605&quot;, large title &quot;K\u0100K\u0100P\u014c&quot;, banner &quot;RECOVERY PROGRAMME \u2022 PROTECT THE NIGHT PARROT&quot;. Centre: a plump green k\u0101k\u0101p\u014d with a grey beak and whiskered face perched on a branch with red rimu berries, in front of concentric orange and yellow rings on a starry night-sky arch, with curved text &quot;\u2605 STRIGOPS HABROPTILUS \u2022 WORLD'S ONLY FLIGHTLESS NOCTURNAL PARROT \u2605&quot;. Orange starburst badge: &quot;2026 RECORD 325 BIRDS ALIVE UP FROM 51&quot;. Three stats below: &quot;1995 \u2192 2026 51 TO 325 75-YEAR POPULATION HIGH&quot;, &quot;2026 RIMU MAST 90 CHICKS SINGLE-SEASON RECORD&quot;, &quot;PREDATOR-FREE 3 ISLANDS WHENUA HOU \u2022 PUKENUI \u2022 TE K\u0100KAHU&quot;. Footer banner: &quot;ADOPT A K\u0100K\u0100P\u014c \u2022 KEEP SANCTUARIES WILD&quot;, &quot;DOC TE PAPA ATAWHAI &amp; NG\u0100I TAHU \u2022 DOC.GOVT.NZ/KAKAPO&quot;.\" src=\"https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp\" /></p>\n<p>AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are <a href=\"https://www.theguardian.com/world/2026/jan/13/nz-kakapo-mating-season\">essential for the breeding season</a>.</p>\n<p>Whether or not you like the poster, the key thing about it is that <em>everything is editable</em>. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or <a href=\"https://boxy-svg.com/app\">Boxy SVG</a> and edit it visually.</p>\n<h4 id=\"it-s-not-just-svg\">It's not just SVG</h4>\n<p>I have a <a href=\"https://simonwillison.net/tags/pelican-riding-a-bicycle/\">well documented fondness</a> for SVG generation, but it's not the only game in town.</p>\n<p>A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.</p>\n<p>One of the reasons <a href=\"https://simonwillison.net/2026/Oct/28/vibe-game-development/\">vibe game development has exploded</a> recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code.</p>\n<p>Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code.</p>\n<h4 id=\"in-comparison-to-image-models\">In comparison to image models</h4>\n<p>Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess.</p>\n<p>They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system.</p>\n\n<p>They are also inherently <em>flat</em>. You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want.</p>\n\n<p><strong>Update</strong>: There has been innovation here that I was unaware of when I wrote this article. <a href=\"https://ideogram.ai/models/4.0/\">Ideogram 4.0</a> for example claims \"bounding-box layout control\" through structured JSON prompting.</p>\n\n<p>Images created through generated code solve all of those problems.</p>\n<p>If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet.</p>\n<h4 id=\"i-thought-anthropic-was-at-a-disadvantage\">I thought Anthropic was at a disadvantage</h4>\n<p>After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands.</p>\n<p>OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now <a href=\"https://deepmind.google/models/gemini-omni/\">Omni</a>, OpenAI <a href=\"https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation\">sunset Sora</a>.</p>\n<p>The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers.</p>\n<p>These days Claude can quite happily churn out visually compelling presentations and website designs, and <a href=\"https://claude.com/product/design\">Claude Design</a> provides a full design system platform. All built around code-driven images!</p>\n<p>This feels like another variant of the <a href=\"https://en.wikipedia.org/wiki/Bitter_lesson\">bitter lesson</a>: I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code.</p>\n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/design\">design</a>, <a href=\"https://simonwillison.net/tags/svg\">svg</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/gemini\">gemini</a>, <a href=\"https://simonwillison.net/tags/text-to-image\">text-to-image</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a></p>",
+    "topic": "agents",
+    "tags": [
+      "release",
+      "models",
+      "open-source",
+      "agents",
+      "research",
+      "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1412442,
+    "title": "Your LLM Judge Is Hallucinating Too \u2014 Brian Kennedy, ZoomInfo",
+    "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0",
+    "published_at": "2026-11-28T14:00:30+00:00",
+    "fetched_at": "2026-11-28T20:28:17+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "ZoomInfo's agent reported that it scheduled an email. It never did, and the LLM judge checking its work approved it anyway. Brian Kennedy, an engineer on ZoomInfo's agentic platform, shows how an audit of 500 production steps found the judge was right only 65% of the time, often trusting the agent's story over the tool results. The fix: replace one big \"is this good?\" with seven small yes-or-no questions answered by Jev. In shadow mode across 37,000 decisions it caught twice as many failed tools, running 10x faster and 40x cheaper.\n\nSpeaker info:\n- https://www.zoominfo.com\n\nTimestamps:\n0:00 - An email that was never sent\n1:42 - Agent Teams at ZoomInfo\n3:12 - One judge for every kind of job\n3:57 - The judge was right 65% of the time\n4:46 - The story vs the receipts\n5:31 - Small yes-or-no questions instead\n7:01 - Seven questions in one call\n7:46 - Thresholds and an LLM fallback\n8:31 - Shadow mode: 37,000 decisions\n9:16 - 10x faster, 40x cheaper\n10:01 - Post-condition checks\n10:50 - What you can do today",
+    "topic": "agents",
+    "tags": [
+      "models",
+      "open-source",
+      "agents",
+      "tools",
+      "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1410111,
     "title": "Supercharging transformer residual connections",
     "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -10970,75 +11033,6 @@
       "api",
       "agents",
       "safety"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1188560,
-    "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-    "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-    "published_at": "2026-11-04T07:00:00+00:00",
-    "fetched_at": "2026-11-04T15:09:15+00:00",
-    "source_id": "openai-blog",
-    "source_name": "OpenAI Blog",
-    "extraction_method": "markdown_new",
-    "body": "[Skip to main content](#main)\n\n[OpenAI Home](https://openai.com/)\n\n- [Research](https://openai.com/research/index/)\n- Products\n- [Business](https://openai.com/business/)\n- [Developers](https://openai.com/api/)\n- [Company](https://openai.com/about/)\n- [Foundation(opens in a new window)](https://openaifoundation.org)\n\nLog in [Try ChatGPT(opens in a new window)](https://chatgpt.com/)\n\n- Research\n- Products\n- Business\n- Developers\n- Company\n- [Foundation(opens in a new window)](https://openaifoundation.org)\n\n[Try ChatGPT(opens in a new window)](https://chatgpt.com/)Login\n\nOpenAI\n\nNovember 4, 2026\n\n[Product](https://openai.com/news/product-releases/) [Security](https://openai.com/news/security/)\n\n# Daybreak Red is now available in AWS GovCloud (US-East)\n\nLoading\u2026\n\nShare\n\nBringing frontier cybersecurity capabilities to government teams\n\n- [Bringing frontier cybersecurity capabilities to government teams](#bringing-frontier-cybersecurity-capabilities-to-government-teams)\n- [Get started](#get-started)\n\n- [Bringing frontier cybersecurity capabilities to government teams](#bringing-frontier-cybersecurity-capabilities-to-government-teams)\n- [Get started](#get-started)\n\nBuilding on the availability of Daybreak models on Amazon Bedrock, GPT\u20115.6 Cyber is now available to approved customers [in AWS GovCloud (US-East)\u2060(opens in a new window)](https://aws.amazon.com/about-aws/whats-new/2026/10/openai-daybreak-red-govcloud-east/) through Daybreak Red. This expansion gives government security teams a new way to apply advanced cybersecurity capabilities within the AWS environments they use to support critical missions.\n\nDaybreak Red provides access to OpenAI\u2019s purpose-trained cybersecurity models for authorized vulnerability research, exploit validation, and security testing. GPT\u20115.6 Cyber can help defenders investigate complex software weaknesses, reproduce vulnerabilities in controlled settings, and develop mitigations. Qualified security practitioners should review findings and proposed fixes before implementation.\n\n## Bringing frontier cybersecurity capabilities to government teams\n\nFor government organizations, adopting advanced cybersecurity capabilities requires more than model performance. Teams also need to work within established security, governance, and operational requirements.\n\nAvailability in AWS GovCloud (US-East) gives eligible teams a path to incorporate GPT\u20115.6 Cyber into those workflows through Amazon Bedrock. Defenders can use it to reason through security findings, assess their impact, and evaluate fixes, helping connect vulnerability research to practical improvements in defense.\n\nDaybreak Red gives verified defenders greater latitude for authorized cybersecurity work, with fewer refusals for these tasks alongside stronger identity verification, monitoring, and access controls.\n\nFor Daybreak Red on Amazon Bedrock, inference data is not used to train models, and customers do not need to share their Daybreak Red data with OpenAI.\n\n## Get started\n\nAccess requires OpenAI Daybreak Red approval and AWS provisioning. To get started, complete the [Daybreak application](https://openai.com/form/enterprise-trusted-access-for-cyber/) or contact your OpenAI or AWS account team about eligibility. Once approved, work with your AWS account team to enable access. Daybreak Red approval does not automatically enable model access on AWS.\n\nLearn more about [Daybreak models on AWS](https://openai.com/index/daybreak-models-are-now-available-on-aws/).\n\n- [2026](https://openai.com/news/?tags=2026)\n- [Daybreak](https://openai.com/news/?tags=daybreak)\n\n## Author\n\nOpenAI\n\n## Keep reading\n\n[View all](https://openai.com/news/)\n\n\n\n[Daybreak models are now available on AWSProductAug 11, 2026 Daybreak models are now available on AWS - Product - Aug 11, 2026](https://openai.com/index/daybreak-models-are-now-available-on-aws/)\n\n\n\n[Expanding Daybreak as the Cyber Defense Window NarrowsSecurityAug 10, 2026 Expanding Daybreak as the Cyber Defense Window Narrows - Security - Aug 10, 2026](https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows/)\n\n\n\n[Patch the Planet: global response coordination as agents uncover critical vulnerabilitiesSecurityOct 21, 2026 Patch the Planet: global response coordination as agents uncover critical vulnerabilities - Security - Oct 21, 2026](https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/)\n\nResearch\n\n- [Research Index](https://openai.com/research/index/)\n- [Research Overview](https://openai.com/research/)\n- [Economic Research](https://openai.com/signals/)\n\nLatest Advancements\n\n- [GPT-6.1 Sol](https://openai.com/index/introducing-gpt-6-1-sol/)\n- [GPT-6 Astra](https://openai.com/index/gpt-6-astra/)\n- [GPT-5.6](https://openai.com/index/gpt-5-6/)\n- [GPT-5.5](https://openai.com/index/introducing-gpt-5-5/)\n\nSafety\n\n- [Safety Approach](https://openai.com/safety/)\n- [Deployment Safety(opens in a new window)](https://deploymentsafety.openai.com/)\n- [Security & Privacy](https://openai.com/security-and-privacy/)\n- [Trust & Transparency](https://openai.com/trust-and-transparency/)\n\nProducts\n\n- [ChatGPT(opens in a new window)](https://chatgpt.com/)\n- [ChatGPT Business(opens in a new window)](https://chatgpt.com/business/)\n- [ChatGPT Enterprise(opens in a new window)](https://chatgpt.com/business/enterprise/)\n- [ChatGPT for Education(opens in a new window)](https://chatgpt.com/business/education/)\n- [Codex](https://chatgpt.com/codex/)\n- [Dots(opens in a new window)](https://chatgpt.com/features/dots)\n- [Release Notes](https://openai.com/products/release-notes/)\n\nAPI Platform\n\n- [Overview](https://openai.com/api/)\n- [API Log In(opens in a new window)](https://platform.openai.com/login)\n- [Docs(opens in a new window)](https://developers.openai.com/api/docs)\n\nBusiness\n\n- [Overview](https://openai.com/business/)\n- [Solutions](https://openai.com/solutions/)\n- [Resources](https://openai.com/business/learn/)\n- [Plugins](https://openai.com/business/plugins/)\n- [Customer Stories](https://openai.com/business/customer-stories/)\n- [Partner Network](https://openai.com/business/partners/)\n- [Contact Sales](https://openai.com/contact-sales/)\n\nDevelopers\n\n- [Plugins(opens in a new window)](https://developers.openai.com/plugins)\n- [Models(opens in a new window)](https://developers.openai.com/api/docs/models)\n- [Docs(opens in a new window)](https://developers.openai.com/)\n- [Resources(opens in a new window)](https://developers.openai.com/learn)\n- [Developer Forum(opens in a new window)](https://community.openai.com/)\n\nCompany\n\n- [About Us](https://openai.com/about/)\n- [Our Charter](https://openai.com/charter/)\n- [Careers](https://openai.com/careers/)\n- [News](https://openai.com/news/)\n\nSupport\n\n- [Help Center(opens in a new window)](https://help.openai.com/)\n- [OpenAI Status(opens in a new window)](https://status.openai.com)\n\nMore\n\n- [Stories](https://openai.com/stories/)\n- [Academy](https://openai.com/academy/)\n- [Supply Co.](https://openai.com/supply/)\n- [Livestreams](https://openai.com/live/)\n- [Podcast](https://openai.com/podcast/)\n- [RSS](https://openai.com/news/rss.xml)\n\nTerms & Policies\n\n- [Terms of Use](https://openai.com/policies/terms-of-use/)\n- [Privacy Policy](https://openai.com/policies/privacy-policy/)\n- [Other Policies](https://openai.com/policies/)\n\n[(opens in a new window)](https://x.com/OpenAI) [(opens in a new window)](https://www.youtube.com/OpenAI) [(opens in a new window)](https://www.linkedin.com/company/openai) [(opens in a new window)](https://github.com/openai) [(opens in a new window)](https://www.instagram.com/openai/) [(opens in a new window)](https://www.tiktok.com/@openai) [(opens in a new window)](https://discord.gg/openai)\n\nOpenAI \u00a9 2015\u20132026Your privacy choices\n\nEnglishUnited States",
-    "topic": "security",
-    "tags": [
-      "security",
-      "release",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "safety"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1192169,
-    "title": "datasette-apps 0.3a0",
-    "url": "https://simonwillison.net/2026/Nov/4/datasette-apps/",
-    "published_at": "2026-11-04T00:29:36+00:00",
-    "fetched_at": "2026-11-04T21:25:29+00:00",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "extraction_method": "trafilatura",
-    "body": "4th November 2026\nDatasette Apps adds support for hosting and editing custom HTML applications inside of Datasette.\nThese can be created by hand, but it's easier to create them using LLMs via [Datasette Agent](https://agent.datasette.io/). This release improves that integration:\n- Apps can now be tagged in Datasette Agent chat messages by typing\n#\n, which autocompletes from the apps the user has permission to view.- New\napp_add_stored_queries()\nandapp_remove_stored_queries()\ntools let the agent manage which stored queries an app is allowed to call. Granting a write query requires approval from the user first.app_create()\nnow checks that each requested stored query exists and that the user can view it, and asks the user to approve any write queries before the app is created.- The \"View app\" buttons shown by the agent tools, and the links on\n#\napp references, now open the app full screen in the Datasette Agent panel.\nRecent articles\n[Qwen 3.8 27B on my laptop can interpret model weights, too](/2026/Nov/3/qwen-can-interpret-model-weights/)- 3rd November 2026[The U.S. Census Bureau and \u201cSuper Intelligence\u201d](/2026/Nov/2/census-bureau-super-intelligence/)- 2nd November 2026[The October inflection point for vibe game development](/2026/Oct/28/vibe-game-development/)- 28th October 2026[Battle Drones - a vibe coded RTS with audio-based multiplayer](/2026/Oct/20/battledrones/)- 20th October 2026",
-    "topic": "tools",
-    "tags": [
-      "tools",
-      "release",
-      "models",
-      "open-source",
-      "agents",
-      "coding",
-      "development"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1190178,
-    "title": "Why AI Makes You 100x Faster but Not Your Company - Mitchell Troyanovsky, Basis",
-    "url": "https://www.youtube.com/watch?v=JGtkTjn4120",
-    "published_at": "2026-11-04T00:00:29+00:00",
-    "fetched_at": "2026-11-04T15:09:17+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Individual engineers have seen huge productivity gains from AI, but most companies haven't. Mitchell Troyanovsky, co-founder of Basis, argues that agents need to be simple and reliable to spread through a company, and the way to get there is to make them opinionated. He covers behavior specs, why outcome evals don't generalize to production, and two tools for finding out why an agent made a bad call: forking and sub-agent simulations.\n\n0:00 Intro to Basis\n0:42 Why company productivity hasn't jumped\n1:41 How organizations scale with processes\n3:29 The competency gap and the process gap\n5:57 Agents need to be opinionated\n9:02 Why outcome evals don't generalize\n10:18 Example: a bank reconciliation behavior\n12:03 Behavior specs\n13:24 Forking to diagnose bad decisions\n15:15 Simulations with sub-agents\n17:10 Earning trust like a coworker\n18:10 Why not let agents find a better way?\n\nMitchell Troyanovsky, co-founder of Basis\n\nJoin us in SF for the second annual AIE CODE summit: https://aie.codes our last flagship summit of 2026. Applications live now!\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/JGtkTjn4120",
-    "topic": "ai-models",
-    "tags": [
-      "ai-models",
-      "agents",
-      "benchmark",
-      "video",
-      "coding",
-      "events",
-      "opinion"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
