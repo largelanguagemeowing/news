@@ -1,8 +1,60 @@
 [
   {
+    "run_id": "c53fe542fea1",
+    "started_at": "2026-11-30T16:27:25+00:00",
+    "ended_at": "2026-11-30T16:27:38+00:00",
+    "status": "success",
+    "error_message": null,
+    "github_run_id": "46461931864",
+    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/46461931864",
+    "stage_stats": [
+      {
+        "stage_name": "enrich",
+        "started_at": "2026-11-30T16:27:26+00:00",
+        "ended_at": "2026-11-30T16:27:38+00:00",
+        "status": "success",
+        "metrics": {
+          "attempted": 8,
+          "enriched": 7,
+          "updated": 7,
+          "unchanged": 1,
+          "misses": 0,
+          "markdown_new_used": 0,
+          "markdown_new_rate_limited": false,
+          "stopped_early": false,
+          "method_counts": {
+            "trafilatura": 5,
+            "youtube": 2,
+            "rss": 1
+          },
+          "per_source": {
+            "simon-willison": {
+              "attempted": 4,
+              "enriched": 4,
+              "failed": 0
+            },
+            "ai-engineer": {
+              "attempted": 2,
+              "enriched": 2,
+              "failed": 0
+            },
+            "marios-rec-reading": {
+              "attempted": 2,
+              "enriched": 1,
+              "failed": 1
+            }
+          },
+          "flush_batches": 1,
+          "defuddle_enabled": true,
+          "duration_ms": 12302.08
+        }
+      }
+    ]
+  },
+  {
     "run_id": "f9d99e63d7f0",
     "started_at": "2026-11-30T10:18:38+00:00",
-    "ended_at": "2026-11-30T10:18:46+00:00",
+    "ended_at": "2026-11-30T10:18:56+00:00",
     "status": "success",
     "error_message": null,
     "github_run_id": "46398617450",
@@ -728,95 +780,6 @@
           "defuddle_enabled": false,
           "skipped_entries": 0,
           "duration_ms": 4740.7
-        }
-      }
-    ]
-  },
-  {
-    "run_id": "ca76eab89046",
-    "started_at": "2026-11-25T15:13:31+00:00",
-    "ended_at": "2026-11-25T15:14:00+00:00",
-    "status": "success",
-    "error_message": null,
-    "github_run_id": "45642520218",
-    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/45642520218",
-    "stage_stats": [
-      {
-        "stage_name": "enrich",
-        "started_at": "2026-11-25T15:13:31+00:00",
-        "ended_at": "2026-11-25T15:13:50+00:00",
-        "status": "success",
-        "metrics": {
-          "attempted": 16,
-          "enriched": 15,
-          "updated": 15,
-          "unchanged": 1,
-          "misses": 0,
-          "markdown_new_used": 0,
-          "markdown_new_rate_limited": false,
-          "stopped_early": false,
-          "method_counts": {
-            "trafilatura": 7,
-            "youtube": 2,
-            "defuddle": 1,
-            "next_flight": 5,
-            "rss": 1
-          },
-          "per_source": {
-            "simon-willison": {
-              "attempted": 2,
-              "enriched": 2,
-              "failed": 0
-            },
-            "matt-wolfe": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "ai-engineer": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "microsoft-commandline": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "huggingface-blog": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "google-ai-blog": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "openai-blog": {
-              "attempted": 5,
-              "enriched": 5,
-              "failed": 0
-            },
-            "claude-blog": {
-              "attempted": 2,
-              "enriched": 2,
-              "failed": 0
-            },
-            "together-ai": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "marios-rec-reading": {
-              "attempted": 1,
-              "enriched": 0,
-              "failed": 1
-            }
-          },
-          "flush_batches": 1,
-          "defuddle_enabled": true,
-          "duration_ms": 19582.07
         }
       }
     ]
