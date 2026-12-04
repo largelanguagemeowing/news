@@ -1,8 +1,122 @@
 [
   {
+    "run_id": "2ed9a60ed5ef",
+    "started_at": "2026-12-04T05:41:23+00:00",
+    "ended_at": "2026-12-04T05:41:54+00:00",
+    "status": "success",
+    "error_message": null,
+    "github_run_id": "47275578796",
+    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/47275578796",
+    "stage_stats": [
+      {
+        "stage_name": "enrich",
+        "started_at": "2026-12-04T05:41:23+00:00",
+        "ended_at": "2026-12-04T05:41:54+00:00",
+        "status": "success",
+        "metrics": {
+          "attempted": 39,
+          "enriched": 38,
+          "updated": 38,
+          "unchanged": 1,
+          "misses": 0,
+          "markdown_new_used": 0,
+          "markdown_new_rate_limited": false,
+          "stopped_early": false,
+          "method_counts": {
+            "jina": 1,
+            "youtube": 7,
+            "next_flight": 8,
+            "trafilatura": 22,
+            "rss": 1
+          },
+          "per_source": {
+            "microsoft-commandline": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "ai-engineer": {
+              "attempted": 5,
+              "enriched": 5,
+              "failed": 0
+            },
+            "openai-blog": {
+              "attempted": 8,
+              "enriched": 8,
+              "failed": 0
+            },
+            "mistral-ai": {
+              "attempted": 4,
+              "enriched": 4,
+              "failed": 0
+            },
+            "hugging-face": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "simon-willison": {
+              "attempted": 3,
+              "enriched": 3,
+              "failed": 0
+            },
+            "huggingface-blog": {
+              "attempted": 5,
+              "enriched": 5,
+              "failed": 0
+            },
+            "apple-machine-learning": {
+              "attempted": 3,
+              "enriched": 3,
+              "failed": 0
+            },
+            "nvidia-blog": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "fireship": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "anthropic-news": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "anthropic-research": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "claude-blog": {
+              "attempted": 3,
+              "enriched": 3,
+              "failed": 0
+            },
+            "google-deepmind-blog": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "marios-rec-reading": {
+              "attempted": 1,
+              "enriched": 0,
+              "failed": 1
+            }
+          },
+          "flush_batches": 2,
+          "defuddle_enabled": true,
+          "duration_ms": 31598.58
+        }
+      }
+    ]
+  },
+  {
     "run_id": "3c58a7ece0f3",
     "started_at": "2026-12-03T15:38:15+00:00",
-    "ended_at": "2026-12-03T15:38:27+00:00",
+    "ended_at": "2026-12-03T15:38:41+00:00",
     "status": "success",
     "error_message": null,
     "github_run_id": "47140735641",
@@ -836,36 +950,6 @@
           "flush_batches": 1,
           "defuddle_enabled": true,
           "duration_ms": 19813.72
-        }
-      }
-    ]
-  },
-  {
-    "run_id": "a02fa53933f0",
-    "started_at": "2026-11-27T11:49:24+00:00",
-    "ended_at": "2026-11-27T11:49:43+00:00",
-    "status": "success",
-    "error_message": null,
-    "github_run_id": "45993478776",
-    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/45993478776",
-    "stage_stats": [
-      {
-        "stage_name": "fetch",
-        "started_at": "2026-11-27T11:49:24+00:00",
-        "ended_at": "2026-11-27T11:49:31+00:00",
-        "status": "success",
-        "metrics": {
-          "inserted_articles": 1,
-          "duplicate_articles": 2217,
-          "dead_letters": 0,
-          "failed_sources": 1,
-          "skipped_sources": 1,
-          "not_modified_sources": 18,
-          "auto_disabled_sources": 1,
-          "defuddle_enriched_articles": 0,
-          "defuddle_enabled": false,
-          "skipped_entries": 0,
-          "duration_ms": 7737.06
         }
       }
     ]
