@@ -1,5 +1,136 @@
 [
   {
+    "article_id": 1449188,
+    "title": "UPDATED: The New Job of the Data Team Is Providing Context to AI \u2014 George Fraser, Fivetran",
+    "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
+    "published_at": "2026-12-05T00:00:29+00:00",
+    "fetched_at": "2026-12-05T00:41:14+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries with vector search over press conference transcripts.\n\nSpeaker info:\n- https://www.fivetran.com/people/george-fraser\n- https://fivetran.com/docs/context-layer/agents-schema\n\nTimestamps:\n0:00 - Introduction\n1:13 - From dashboards to data grounded agents\n2:30 - Patterns from Ramp, Stripe and DoorDash\n4:32 - Reusing the modern data stack\n6:20 - Why the MCP web fails for analytics\n9:04 - Fivetran\u2019s internal agent architecture\n10:38 - Giving agents a map of the database\n13:49 - Unstructured data and vector indexes\n14:47 - Building an F1 analyst with BigQuery and dbt\n18:33 - Connectors, embeddings, evaluations and hybrid queries\n21:50 - Live demo: asking the F1 data agent\n26:24 - Why the data team should own context",
+    "topic": "agents",
+    "tags": [
+      "models",
+      "agents",
+      "benchmark",
+      "video",
+      "coding",
+      "funding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1448898,
+    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+    "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+    "published_at": "2026-12-04T23:54:46+00:00",
+    "fetched_at": "2026-12-05T00:41:12+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p>\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - <a href=\"https://lite.datasette.io/\">Datasette Lite</a> and <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, my <a href=\"https://simonwillison.net/2026/Oct/12/python-3-15/\">post about why Python 3.15 means I can start using Python 3.11</a>, and plenty of other fun tangents.</p>\n<p>I got a plug in for the <a href=\"https://donate.python.org/\">PSF annual fundraiser</a> and the <a href=\"https://us.pycon.org/2027/speaking/guidelines/\">Call for Proposals for PyCon US 2027</a> (deadline is December 19th) at the end as well.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/psf\">psf</a>, <a href=\"https://simonwillison.net/tags/podcast-appearances\">podcast-appearances</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>",
+    "topic": "tools",
+    "tags": [
+      "agents",
+      "coding",
+      "tutorials",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1448899,
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+    "published_at": "2026-12-04T23:34:10+00:00",
+    "fetched_at": "2026-12-05T00:41:12+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p>\nDatasette Lite at at <a href=\"https://lite.datasette.io/\">lite.datasette.io</a> runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and <a href=\"https://pyodide.org/\">Pyodide</a>. Here's a video intro to what that can do and why it's useful.</p>\n<p>Also features data from the <a href=\"https://2019.thesquirrelcensus.com/\">2019 Squirrel Census</a>! Here are those squirrels <a href=\"https://lite.datasette.io/?ref=main&amp;csv=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmain%2Fdata%2F2019%2F2019-10-29%2Fnyc_squirrels.csv&amp;install=datasette-maplibre#/data/nyc_squirrels?_facet=primary_fur_color&amp;_facet=highlight_fur_color&amp;_facet=eating#map=12.5/40.78343/-73.96661\">on a map in Datasette Lite</a>.</p>\n<p>See the <a href=\"https://github.com/simonw/datasette-lite/blob/main/README.md\">Datasette Lite documentation</a> for full coverage of the different options supported by the tool.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>",
+    "topic": "tools",
+    "tags": [
+      "open-source",
+      "video",
+      "coding",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1449128,
+    "title": "AI News: Did AI Just Break The Entire Internet?",
+    "url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ",
+    "published_at": "2026-12-04T20:20:12+00:00",
+    "fetched_at": "2026-12-05T00:41:13+00:00",
+    "source_id": "matt-wolfe",
+    "source_name": "Matt Wolfe",
+    "extraction_method": "rss",
+    "body": "Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/docs/models/gpt-live-1.1\n\nDid AI just put internet security at risk? The NSA issues an urgent encryption warning, Bitcoin plunges, and major tech companies rush to respond. Plus, Jensen Huang returns as NVIDIA CEO and faces a Senate hearing, I test Google's new Gemini 4 Live voice model, and try out Google's Pillowfort AI game maker. We've also got new AI models from Amazon, Z.ai, and MiniMax, along with a rapid-fire roundup of the latest AI news from the past two weeks.\n\nSharing the latest news and advancements in AI\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n\u274c Twiter/X: https://x.com/mreflow\n\ud83d\uddbc\ufe0f Instagram: https://instagram.com/mr.eflow\n\ud83e\uddf5 Threads: https://www.threads.net/@mr.eflow\n\ud83d\udfe6 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n\ud83d\udc4d Facebook: https://www.facebook.com/mattrwolfe\n\nResources From Today's Video:\nEncryption Statement: https://openai.com/index/joint-statement-post-quantum-cryptography/\nJensen Huang Returns: https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director\nSenate Hearing: https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls\nAmazon Ergo: https://artificialanalysis.ai/models/amazon-ergo\nModel Benchmarks: https://www.buseybench.com/leaderboard\nGemini 4 Live: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\nTry Pillowfort: https://labs.google/pillowfort\nClaude Desktop Apps: https://claude.com/resources/articles/install-as-app\nChatGPT Dots: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/\nClaude on Apple Watch: https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/\nGrok Build: https://grok.com/news/cursor-is-now-grok-build\nGoogle AI Training Controls: https://blog.google/products-and-platforms/products/search/search-services-history-controls/\nMedGemma 2: https://blog.google/innovation-and-ai/technology/health/medgemma-2/\nMAI Transcribe 2.5: https://microsoft.ai/news/mai-transcribe-2-5/\nMeta Muse Charm: https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date\n\nLet\u2019s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #artificialintelligence \n\nTimestamps:\n00:00 AI Encryption Warning and Bitcoin Crash\n07:58 OpenAI GPT Live 1.1 and Standby Mode (Sponsor)\n09:02 Jensen Huang Returns to NVIDIA and Faces the Senate\n12:59 Amazon Launches Ergo Open-Weight AI\n13:42 Z.ai Releases GLM-5.4\n14:22 MiniMax-M4 and Huawei AI Chips\n15:29 Comparing the Three Models on Beauty Bench\n16:55 Gemini 4 Live, Live Translate and Gemini Glasses\n20:53 Google Pillowfort AI Game Builder\n25:00 ChatGPT Turns Four Years Old\n25:10 Claude Artifacts Can Now Be Installed as Apps\n25:48 OpenAI Dots Expands to ChatGPT Plus\n26:03 ChatGPT Wallet Comes to Plus\n26:21 Claude Launches on Apple Watch\n26:38 Cursor Rebrands as Groq Build\n27:02 Google Adds AI Training Opt-Out for Search\n27:19 Google MedGemma 2 and Microsoft MAI Transcribe 2.5\n27:35 Meta Muse Charm Goes on Sale\n27:53 Meta Muse Comes to Instagram DMs\n28:05 Final Thoughts",
+    "topic": "media",
+    "tags": [
+      "media",
+      "release",
+      "models",
+      "api",
+      "agents",
+      "safety",
+      "benchmark"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1449189,
+    "title": "Stop Prompting, Start Delegating \u2014 Ross Cefalu & Dex Horthy, Factory",
+    "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
+    "published_at": "2026-12-04T20:00:27+00:00",
+    "fetched_at": "2026-12-05T00:41:14+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "A pull request is easier to review when an agent leaves a clear trail of its decisions and checks. Ross Cefalu and Dex Horthy demonstrate Factory Workstreams, moving from individual prompts to delegated projects across coding agents. They walk through shared context, planning, cloud machines, automations and human steering, then discuss code review, team collaboration and the limits of handing off longer software tasks.\n\nSpeaker info:\nRoss Cefalu:\n- https://www.linkedin.com/in/rcefalu/\nDex Horthy:\n- https://x.com/dexhorthy\nWorkshop resource:\n- https://github.com/humanlayer/skills\n\nTimestamps:\n0:00 - Introduction\n1:33 - From prompts to delegated workstreams\n3:30 - Development, migrations and automation use cases\n9:11 - Setting up compute, goals and involvement\n11:47 - Orchestrators, agents and machines\n16:07 - Shared context across a long project\n18:14 - Pull requests and recurring automations\n21:46 - Q&amp;A: models and development workflows\n24:27 - Dex Horthy: a running workstream demo\n29:06 - RPI skills, planning and automation triggers\n34:14 - Agent communication and human steering\n36:21 - Planning and architecture on a larger team\n39:27 - PR walkthroughs, semantic diffs and validation\n42:00 - Turning review patterns into skills and lint rules\n47:01 - Integration limits and trusting AI reviews\n49:53 - Keeping specs and code aligned\n51:50 - Worktrees versus cloud sandboxes\n54:44 - Uses beyond engineering\n55:53 - Review bottlenecks and measuring improvements\n58:32 - Team collaboration and closing questions",
+    "topic": "development",
+    "tags": [
+      "development",
+      "models",
+      "open-source",
+      "agents",
+      "infrastructure",
+      "coding",
+      "tutorials"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1448900,
+    "title": "November sponsors-only newsletter",
+    "url": "https://simonwillison.net/2026/Dec/4/november/",
+    "published_at": "2026-12-04T18:48:52+00:00",
+    "fetched_at": "2026-12-05T00:41:12+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p>I just sent the November edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-private/monthly/blob/main/2026-11-november.md\">access it here</a>. This month:</p>\n<ul>\n<li>LLM inflection points at AIE Code Summit</li>\n<li>Engineering impact of LLMs on Lenny's Podcast</li>\n<li>My month of Claude Fable 5.2</li>\n<li>External sandboxing for coding agents</li>\n<li>Claude helped solve the Riemann hypothesis</li>\n<li>Model releases in November</li>\n</ul>\n<p>My October newsletter <a href=\"https://simonwillison.net/newsletters/monthly-2026-10-october/\">can now be seen here</a>, as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy!</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/newsletter\">newsletter</a></p>",
+    "topic": "news",
+    "tags": [
+      "news",
+      "release",
+      "models",
+      "open-source",
+      "agents",
+      "coding",
+      "events"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1445148,
     "title": "I tried Amazon's new open-weight model... can it beat China?",
     "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
@@ -120,6 +251,24 @@
     "available": true
   },
   {
+    "article_id": 1449203,
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "fetched_at": "2026-12-05T00:41:14+00:00",
+    "source_id": "anthropic-research",
+    "source_name": "Anthropic Research",
+    "extraction_method": "rss",
+    "body": "Jared Kaplan shares Anthropic\u2019s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "models"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1446879,
     "title": "Sovereign AI in Germany",
     "url": "https://cohere.com/blog/sovereign-ai-in-germany",
@@ -139,6 +288,24 @@
     "available": true
   },
   {
+    "article_id": 1449911,
+    "title": "The Cohere effect: researchers shape AI's understanding of humanity",
+    "url": "https://cohere.com/blog/the-cohere-effect",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "fetched_at": "2026-12-05T00:41:19+00:00",
+    "source_id": "cohere-blog",
+    "source_name": "Cohere Blog",
+    "extraction_method": "rss",
+    "body": "The Cohere effect: researchers shape AI's understanding of humanity",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "research"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1441864,
     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
     "url": "https://huggingface.co/blog/qwen4",
@@ -152,6 +319,24 @@
     "tags": [
       "ai-models",
       "hardware"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1447453,
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "fetched_at": "2026-12-05T00:41:11+00:00",
+    "source_id": "openai-blog",
+    "source_name": "OpenAI Blog",
+    "extraction_method": "rss",
+    "body": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "topic": "agents",
+    "tags": [
+      "agents",
+      "coding"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -10759,204 +10944,6 @@
       "infrastructure",
       "coding",
       "tutorials"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1256467,
-    "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-    "url": "https://openai.com/index/cogent-security",
-    "published_at": "2026-11-10T00:00:00+00:00",
-    "fetched_at": "2026-11-11T06:56:33+00:00",
-    "source_id": "openai-blog",
-    "source_name": "OpenAI Blog",
-    "extraction_method": "next_flight",
-    "body": "Company size: StartupRegion: North AmericaIndustry: TechnologyProducts: API, Codex, Daybreak75%\n\nLower mean time to remediate vulnerabilities\n\n5x\n\nMore vulnerabilities triaged\n\nAs Cogent Security sees enterprises facing more security risks than ever, it has found that the hardest part is not finding vulnerabilities, but fixing them. Remediation work is complex and spans multiple teams. It requires contextual understanding of a company\u2019s environment: how could an attacker exploit a vulnerability, which business systems are at stake, and what changes can be made safely.\n\nCogent builds Cyber Defense Factories for enterprises to autonomously find and eliminate those risks. The factories are designed to help defenders move at machine speed, in response to the acceleration in vulnerability discovery and exploitation.\n\nThe company\u2019s AI agents combine GPT\u20116.1 Sol and GPT\u20115.6 with its enterprise context and controls to handle investigation through verified remediation. The agents assess exposures, execute permitted changes, and confirm the risk has been eliminated. Cogent also conducts internal research with Cyber and Daybreak, exploring attack paths and defensive capabilities.\n\n> \u201cThe ability of OpenAI models to sustain long-running tasks unlocks a new level of autonomy in enterprise defense: AI agents can now carry work from investigation through verified remediation.\u201d\n\n\u2014Geng Sng, Co-founder and CTO, CogentFor each customer, Cogent\u2019s Context Engine maintains an enterprise knowledge graph of assets, vulnerabilities, identities, ownership, and dependencies. Specialized background agents continuously reconcile information across security tools and systems, giving investigation and remediation agents a shared understanding of the environment.\n\nGPT\u20116 Astra handles upfront planning and complex reasoning for that work. This enables what Geng Sng, Co-founder and CTO of Cogent, describes as a \u201cmemory harness for the enterprise.\u201d He says, \u201cWe don\u2019t have to relearn what the world looks like every time a new task happens.\u201d Reusing context reduces latency, inference costs, and inconsistent results.\n\nCogent\u2019s Agent Policies define each enterprise\u2019s permitted changes and approval requirements, and its policy-enforcement engine, TRACE, checks tool calls against the policies before execution. The checks are deterministic and require no separate model inference.\n\nAn Agent Gateway independently checks authorization, and higher-risk work can run in isolated sandboxes. Customers can delegate investigation, require approval for changes, or permit bounded autonomous remediation.\n\nWhen critical security flaws known as PHP2Shell were disclosed in PHP, a programming language used to run websites, customers turned to the Cyber Defense Factories that Cogent had already deployed in their environments.\n\nGPT\u20116.1 Sol and GPT\u20116 Astra provided the deep reasoning for investigation and remediation planning. Using Cogent\u2019s context layer, agents identified affected systems, assessed exposure, and developed plans that accounted for application dependencies and operational constraints. Then they orchestrated fixes using customer-defined approval and execution workflows and verified the resolution.\n\nCogent reports that customers are using its Cyber Defense Factories to resolve vulnerabilities faster and expand investigation capacity. With Cogent, a Fortune 1000 automotive customer reduced its mean time to remediate critical vulnerabilities by 75%, and a Fortune 500 IT services customer achieved 5\u00d7 vulnerability-triage throughput.\n\nTrading platform MarketAxess says Cogent helps it decide which exposures to fix first: \u201cCogent sees our environment the way an attacker would. It traces the route from the internet to a vulnerable system and checks controls on the way. Our remediation work now focuses on the greatest risks and the paths an adversary could use to break in,\u201d says Vijay Bala, Global CISO at MarketAxess.\n\nCogent continuously evaluates closed-source and open-source alternatives and reports stronger reasoning on long-running security tasks, higher fidelity, fewer hallucinations on technical codebases, and more reliable execution with OpenAI models. The models can chain tool calls sequentially and in parallel while retaining context across remediation workflows.\n\nCogent prioritizes reasoning quality for complex investigations and cost for more straightforward work. It uses GPT\u20116.1 Sol for general execution and GPT\u20115.6 for routine vulnerability-management tasks where advanced reasoning is less critical.\n\n> \u201cOpenAI models are more cost-efficient relative to the other providers. That\u2019s a big plus for us, especially if we\u2019re running these huge agent swarms.\u201d\n\n\u2014Geng Sng, Co-founder and CTO, CogentUsing OpenAI models has also reduced the supporting software Cogent needs to build for remediation and patching. \u201cA lot of the work that we had to do at the harness level is no longer required,\u201d Geng says. He also shared that OpenAI APIs have \u201cstreamlined request routing and agent orchestration, significantly reducing internal engineering overhead and accelerating our time-to-market for complex security workflows.\u201d\n\nMost of Cogent\u2019s engineers also choose Codex for development. Geng says they\u2019re more productive pairing Codex with OpenAI models vs. using the same models in an open-source coding environment. \u201cCodex just comes with tools that we don\u2019t have to build ourselves,\u201d says Geng.\n\nThrough Trusted Access for Cyber and Daybreak, Cogent receives technical support for its internal red-teaming and attack-path research. Daybreak Red, an access tier within Daybreak, provides the team with specialized OpenAI models for authorized offensive and vulnerability research. \u201cGood defense requires good offense,\u201d Geng says.\n\n> \u201cThrough Trusted Access for Cyber and Daybreak, we can explore how vulnerabilities could be chained across identities, resources, and network controls. We use that research to understand what our agents can do and which defensive capabilities to build next.\u201d\n\n\u2014Geng Sng, Co-founder and CTO, CogentCogent plans to expand its capabilities as the key partner for enterprises to build their own Cyber Defense Factories. Its roadmap includes increasingly autonomous remediation, broadening the range and complexity of fixes agents can execute, from straightforward configuration changes to multi-step workflows spanning different enterprise systems.\n\nThe company is also developing autonomous discovery and validation. Its goal is a closed-loop system that finds and eliminates risk while continuously learning from every vulnerability to improve future investigations and fixes.\n\n## Keep reading\n\nView allCodeRabbit scales agentic software development and ships 20x moreStartupNov 9, 2026\n\nDevRev delivers autonomous self-service with GPT-6.1 SolStartupNov 4, 2026\n\nQodo builds context into AI code review with CodexStartupNov 2, 2026\n\n$@11c\n\nCogent and OpenAI build cyber defense factories for enterprises | OpenAI\n\nAs Cogent Security sees enterprises facing more security risks than ever, it has found that the hardest part is not finding vulnerabilities, but fixing them. Remediation work is complex and spans multiple teams. It requires contextual understanding of a company\u2019s environment: how could an attacker exploit a vulnerability, which business systems are at stake, and what changes can be made safely.\n\nCogent builds Cyber Defense Factories for enterprises to autonomously find and eliminate those risks. The factories are designed to help defenders move at machine speed, in response to the acceleration in vulnerability discovery and exploitation.\n\nThe company\u2019s AI agents combine GPT\u20116.1 Sol and GPT\u20115.6 with its enterprise context and controls to handle investigation through verified remediation. The agents assess exposures, execute permitted changes, and confirm the risk has been eliminated. Cogent also conducts internal research with Cyber and Daybreak, exploring attack paths and defensive capabilities.\n\n> \u201cThe ability of OpenAI models to sustain long-running tasks unlocks a new level of autonomy in enterprise defense: AI agents can now carry work from investigation through verified remediation.\u201d\n\n\u2014Geng Sng, Co-founder and CTO, CogentFor each customer, Cogent\u2019s Context Engine maintains an enterprise knowledge graph of assets, vulnerabilities, identities, ownership, and dependencies. Specialized background agents continuously reconcile information across security tools and systems, giving investigation and remediation agents a shared understanding of the environment.\n\nGPT\u20116 Astra handles upfront planning and complex reasoning for that work. This enables what Geng Sng, Co-founder and CTO of Cogent, describes as a \u201cmemory harness for the enterprise.\u201d He says, \u201cWe don\u2019t have to relearn what the world looks like every time a new task happens.\u201d Reusing context reduces latency, inference costs, and inconsistent results.\n\nCogent\u2019s Agent Policies define each enterprise\u2019s permitted changes and approval requirements, and its policy-enforcement engine, TRACE, checks tool calls against the policies before execution. The checks are deterministic and require no separate model inference.\n\nAn Agent Gateway independently checks authorization, and higher-risk work can run in isolated sandboxes. Customers can delegate investigation, require approval for changes, or permit bounded autonomous remediation.\n\nWhen critical security flaws known as PHP2Shell were disclosed in PHP, a programming language used to run websites, customers turned to the Cyber Defense Factories that Cogent had already deployed in their environments.\n\nGPT\u20116.1 Sol and GPT\u20116 Astra provided the deep reasoning for investigation and remediation planning. Using Cogent\u2019s context layer, agents identified affected systems, assessed exposure, and developed plans that accounted for application dependencies and operational constraints. Then they orchestrated fixes using customer-defined approval and execution workflows and verified the resolution.\n\nCogent reports that customers are using its Cyber Defense Factories to resolve vulnerabilities faster and expand investigation capacity. With Cogent, a Fortune 1000 automotive customer reduced its mean time to remediate critical vulnerabilities by 75%, and a Fortune 500 IT services customer achieved 5\u00d7 vulnerability-triage throughput.\n\nTrading platform MarketAxess says Cogent helps it decide which exposures to fix first: \u201cCogent sees our environment the way an attacker would. It traces the route from the internet to a vulnerable system and checks controls on the way. Our remediation work now focuses on the greatest risks and the paths an adversary could use to break in,\u201d says Vijay Bala, Global CISO at MarketAxess.\n\nCogent continuously evaluates closed-source and open-source alternatives and reports stronger reasoning on long-running security tasks, higher fidelity, fewer hallucinations on technical codebases, and more reliable execution with OpenAI models. The models can chain tool calls sequentially and in parallel while retaining context across remediation workflows.\n\nCogent prioritizes reasoning quality for complex investigations and cost for more straightforward work. It uses GPT\u20116.1 Sol for general execution and GPT\u20115.6 for routine vulnerability-management tasks where advanced reasoning is less critical.\n\n> \u201cOpenAI models are more cost-efficient relative to the other providers. That\u2019s a big plus for us, especially if we\u2019re running these huge agent swarms.\u201d\n\n\u2014Geng Sng, Co-founder and CTO, CogentUsing OpenAI models has also reduced the supporting software Cogent needs to build for remediation and patching. \u201cA lot of the work that we had to do at the harness level is no longer required,\u201d Geng says. He also shared that OpenAI APIs have \u201cstreamlined request routing and agent orchestration, significantly reducing internal engineering overhead and accelerating our time-to-market for complex security workflows.\u201d\n\nMost of Cogent\u2019s engineers also choose Cod",
-    "topic": "enterprise",
-    "tags": [
-      "enterprise",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "safety",
-      "benchmark"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1246915,
-    "title": "llm-anthropic 0.31",
-    "url": "https://simonwillison.net/2026/Nov/9/llm-anthropic/",
-    "published_at": "2026-11-09T23:58:46+00:00",
-    "fetched_at": "2026-11-10T03:19:24+00:00",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "extraction_method": "trafilatura",
-    "body": "9th November 2026\nAnthropic [released Fable 5.2 and Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2) today. Fable 5.2 is currently [ranked first on Artificial Analysis](https://artificialanalysis.ai/models/claude-fable-5-2). Anthropic say it \"solved two open problems in the physics of black holes\", so clearly their internal benchmarks have become more ambitious!\nI've added the new models to llm-anthropic\n, so you can now run prompts through Fable 5.2 like this:\nuv tool install llm\nllm install llm-anthropic\nllm keys set anthropic\n# paste key here\nllm -m claude-fable-5.2 \"Generate an SVG of a pelican riding a bicycle\"\nI ran pelicans at all five reasoning levels - low\n, medium\n, high\n, xhigh\n, and max\n. You can [see them all here](https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2Fbcd1a1bf38b929b0bbbae2e38b808e97) - here's the best result I got, from xhigh\n:\nmax\nfailed to return an image at all, running out of tokens after spending 128,000 [thinking about them](https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2Fbcd1a1bf38b929b0bbbae2e38b808e97#reasoning-2). That's the same bug that I saw with [Opus 5.5](https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/#claude-opus-5-5-max-over-thinks-to-the-point-of-breaking) - but it's new for the Fable series, both [Fable 5](https://simonwillison.net/2026/Jun/9/claude-fable-5/#and-some-pelicans) and [Fable 5.1](https://simonwillison.net/2026/Sep/1/claude-fable-5-1/#max) returned max effort pelicans just fine.\nIt's priced at $8/million input and $40/million output, which is a 20% discount on the previous Fable 5.1 ($10/$50).\nI also used Fable 5.2 to [help identify the source of a mysterious beep](https://simonwillison.net/2026/Nov/9/mysterious-beeps/).\nRecent articles\n[Locating the source of a mysterious beep with Claude](/2026/Nov/9/mysterious-beeps/)- 9th November 2026[Hide your slop PR descriptions behind <details><summary>](/2026/Nov/9/details-summary/)- 9th November 2026[Qwen 3.8 27B on my laptop can interpret model weights, too](/2026/Nov/3/qwen-can-interpret-model-weights/)- 3rd November 2026[The U.S. Census Bureau and \u201cSuper Intelligence\u201d](/2026/Nov/2/census-bureau-super-intelligence/)- 2nd November 2026",
-    "topic": "ai-models",
-    "tags": [
-      "ai-models",
-      "release",
-      "models",
-      "open-source",
-      "benchmark",
-      "infrastructure",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1246916,
-    "title": "Locating the source of a mysterious beep with Claude",
-    "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
-    "published_at": "2026-11-09T23:57:21+00:00",
-    "fetched_at": "2026-11-10T03:19:24+00:00",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "extraction_method": "trafilatura",
-    "body": "Locating the source of a mysterious beep with Claude\n9th November 2026\nOur house has a box room, full of boxes that we still haven\u2019t unpacked from our last move. A couple of weeks ago something in that room started intermittently beeping. The beeps were far enough apart that standing in the room and trying to determine the source of the noise was frustrating, and I really didn\u2019t want to dig through every one of those boxes. So I had Claude Code build [Beep Locator](https://github.com/simonw/beep-locator), a software system for triangulating the source of a mysterious beep using multiple devices scattered around the room.\nHere\u2019s what Beep Locator looks like after it has been running for a while:\nYou run Python web server to show the primary UI, and then use the QR code or URL to connect as many devices as you can spare to act as listeners\u2014I was using two iPads, a phone, a MacBook Pro and a Surface Ultra.\nThe devices then play noises to each other to help estimate their locations. This didn\u2019t work particularly well, so I added a \u201cRough mode\u201d where you can drag their icons around in the space to provide rough locations which are then adjusted based on those sounds.\nOnce that\u2019s set up, the devices all listen for the beep!\nI added a clapping mode too so I could test it by clapping my hands in different locations around the room\u2014displayed as diamonds on the map. This helped me gain confidence that it was capable of locating a sound.\nBeeps show up on the map as an X, plus a line in the \u201cSounds located\u201d log. You can replay these sounds (from each device in turn) to confirm they are the mysterious beep you are looking for, then click \u201cThis is the mystery beep\u201d to mark them as such.\nOnce you\u2019ve confirmed the mysterious beep frequency the system will listen out for it, measure the interval between beeps, and use the triangulated locations to lock down the most likely location on the map.\nThe system worked as intended. It gave me the position of the beep to within about 40cm, then I dug through that specific pile of boxes and found an ancient carbon monoxide detector that desperately wanted its batteries replaced.\nHow it works\nWhen I started working through this problem with Claude it quickly dug up [BeepBeep: A High-Accuracy Acoustic-Based System for Ranging and Localization Using COTS Devices](https://www.cs.purdue.edu/homes/chunyi/pubs/sensys106-beepbeep.pdf), a 2007 paper by Chunyi Peng, Guobin Shen, Yongguang Zhang, Yanlin Li, and Kun Tan. Here\u2019s that paper\u2019s abstract:\nWe present the design, implementation, and evaluation of BeepBeep, a high-accuracy acoustic-based ranging system. It operates in a spontaneous, ad-hoc, and device-to-device context without leveraging any pre-planned infrastructure. It is a pure software-based solution and uses only the most basic set of commodity hardware \u2013 a speaker, a microphone, and some form of device-to-device communication \u2013 so that it is readily applicable to many low-cost sensor platforms and to most commercial-off-the-shelf mobile devices like cell phones and PDAs. It achieves high accuracy through a combination of three techniques: two-way sensing, self-recording, and sample counting.\nThat sounded exactly like what we needed to build!\nBeep Locator runs a Python web application server that does most of the work. The listening devices then connect to that server via WebSockets and present a UI which requests browser microphone access. The listeners mainly work by recording a 60 second buffer of recent audio. They also run a simple beep detection algorithm (see [detector.js](https://github.com/simonw/beep-locator/blob/main/beep_locator/modules/listener/detector.js)), which uses Fast Fourier Transform and a high-pass filter to identify potential beeps. It sends these events to the main server.\nWhen a beep is reported, the server has a device play a short chirp (the device with the lowest round-trip time to the server), then asks every listener upload a clip from about 0.6s before the beep to 0.8s after that chirp. This chirp allows the clips to be aligned with each other, a crucial step in locating the beep.\nHow I built it\nI started this project using Claude Code Cloud via my iPhone, with Opus 5.5 running in Extra thinking effort mode. Here\u2019s [that shared starter session](https://claude.ai/code/cshk_016BvfqAWf7MeGZKeYCrUnN2MmRfCSAX9Gu8DiptXMuH9P), which began with this prompt against a newly created empty GitHub repository:\nWrite out a problem.md file describing the problem we want to solve\nThere is a device beeping in a room and I cannot find it\nI want to set up several devices - laptops, phones, iPads - around the room all listening at the same time and have them help triangulate where the beep comes from\nThere needs to be a Python web app which coordinates it all - one device shows a web page for the app, other devices join a URL which turns them into listeners - all via browser WebAudio and WebSockets back to the Python server app\nIdeally I wouldn't need to manually input the relative locations of the devices - it would be amazing if they could play sounds to each other in order to locate each other in 2D space - is that even possible though?\nThat got me [this problem.md file](https://github.com/simonw/beep-locator/blob/main/problem.md). As part of writing that up Claude found and read the BeepBeep paper, which is described in that file.\nThe research looked good, so I told it:\nOk try and build it, add a mechanism so you can send new code to the listeners which they will then run automatically - that way I can set everything up in the room and then leave you alone to continue hacking and experiment while I do something else\nThat got me [to this point](https://github.com/simonw/beep-locator/commits/e36ac93a81091a246403c074e34c0041c6972fac)\u2014most of the system was built, but nothing had actually tried running it yet.\nI cloned the new repository to my laptop and fired up Claude Code... and then [Fable 5.2 was released](https://www.anthropic.com/claude-fable-and-mythos-5-2), and this project seemed like an excellent opportunity to put that through its paces.\nI had Claude Code on my laptop start the server running, then made sure it could both see what was happening and make live changes to the software as it ran.\nThis was already baked into the software: Opus 5.5 had built an [installModule()](https://github.com/simonw/beep-locator/blob/44fea65c918fb31a7d2c0e17797ee1a106860e23/beep_locator/static/runtime.js#L710) method on the listeners that could be triggered over the WebSocket connection, meaning the admin server could execute arbitrary new code on any of its clients.\nOn some devices, web pages that listen on the microphone request user permission any time the page reloads. The hot-swap module mechanism meant that we could deploy new code without having to manually interact with each of the listening devices in turn.\nFrom that point on my involvement was mainly to sit by the laptop chatting with Fable 5.2 about what was going on, and occasionally requesting new features. Here are some of the feature prompts I ran:\nI think we need to make it so I can drag things around on the map in \u201crough mode\u201d, where my job is just to put them roughly where they are, then switch out of rough mode and it attempts to get them accurate\nThis gave me the ability to drag listeners around the map.\nwhat\u2019s a good way for me to test this I wonder? Can we have it listen for claps, then I could clap and it could identify the location of the clap? [...]\nClaps should use a different symbol on the map than beeps\nThat added the thing where any time I clapped it would show on the map as a different symbol from the beeps.\neach symbol on the map should include a HH:MM:SS timestamp\nThat made it easier to spot which symbol likely reflected which real-world sound.\nThe log should show beeps and claps with their timestamps AND have a little play button which, when clicked, replays the recorded noise from each of the listeners in sequence (with clear text on screen showing which listener recorded which snippet) while temporarily turning off microphone recording while that replay plays\nNow I could replay sounds, making it much easier to identify which recorded clip was the mysterious beep I was looking for.\nThere should be a button next to a recording for \u201cThis is the mystery beep\u201d - then I can hit replay to see and then confirm it was the mystery beep if that\u2019s the one I am looking for\nThen the system can categorize noises in the future to see if they are likely that same mysterious beep and use that information to build a more accurate idea of where it is\nAt this point I was getting close\u2014I had a solid idea of where the beep was coming from, but wouldn\u2019t it be neat if I could reposition the listeners around that point to get an even finer location?\nI want a feature for this, I don\u2019t want to have to restart each listening device etc, I want to be able to click a \u201cReposition the devices\u201d button which lets me switch into repositioning, then I click \u201cRepositioned\u201d and it puts me into Rough mode and asks me to roughly locate them, then I do that and click, then it starts up again. The previous session can be read-only viewed through the app.\nAnd since I had one spare device, I then said:\nadd a feature where the map includes a spot that is a suggestion for a location that it would be useful to add a listener at - based on data collected so far\nGiving Claude Code ears\nI think the most interesting part of this project is that I demonstrated it\u2019s possible to give Claude Code ears.\nClaude doesn\u2019t have native audio input (yet), but it can run JavaScript and Python code that can analyze audio captured by a microphone.\nI told it to run a web server with WebSocket connections to multiple listening devices, then had it both run a WebAudio microphone on those devices and hook them up so they could be sent fresh JavaScript code to execute via that WebSocket.\nThen I could pretty much leave Claude alone, hacking away at the problem, querying the audio logs, and reconfiguring its ears to help it solve the problem.\nI\u2019m reminded of a similar hack I heard about at GitHub Universe a few weeks ago, where [Martin Woodward](https://github.com/martinwoodward) told me he had been debugging the [GitHub Universe Badge computers](https://simonwillison.net/2026/Oct/27/game-boy-color-on-my-conference-badge/) by plugging them into a computer via USB-C and then pointing a webcam at their screen, so his coding agent could tell if updates were working correctly or not.\nFiguring out ways to let coding agents perceive the world around them is a whole lot of fun.\nMore recent articles\n[Hide your slop PR descriptions behind <details><summary>](/2026/Nov/9/details-summary/)- 9th November 2026[Qwen 3.8 27B on my laptop can interpret model weights, too](/2026/Nov/3/qwen-can-interpret-model-weights/)- 3rd November 2026[The U.S. Census Bureau and \u201cSuper Intelligence\u201d](/2026/Nov/2/census-bureau-super-intelligence/)- 2nd November 2026[The October inflection point for vibe game development](/2026/Oct/28/vibe-game-development/)- 28th October 2026",
-    "topic": "agents",
-    "tags": [
-      "release",
-      "models",
-      "open-source",
-      "agents",
-      "benchmark",
-      "research"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1247145,
-    "title": "Anthropic's Fable 5.2 is the World\u2019s Best AI Model",
-    "url": "https://www.youtube.com/watch?v=2TM8W66NI_8",
-    "published_at": "2026-11-09T23:16:34+00:00",
-    "fetched_at": "2026-11-10T03:19:25+00:00",
-    "source_id": "matt-wolfe",
-    "source_name": "Matt Wolfe",
-    "extraction_method": "youtube",
-    "body": "Fable 5.2 from Anthropic just dropped today. Here's the details.\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n\u274c Twiter/X: https://x.com/mreflow\n\ud83d\uddbc\ufe0f Instagram: https://instagram.com/mr.eflow\n\ud83e\uddf5 Threads: https://www.threads.net/@mr.eflow\n\ud83d\udfe6 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n\ud83d\udc4d Facebook: https://www.facebook.com/mattrwolfe\n\nResources From Today's Video:\nLaunch Post: https://www.anthropic.com/claude-fable-and-mythos-5-2\nMatt Berman Gears of War: https://x.com/MatthewBerman/status/2119871207206158459\nAlex\u2019s Examples: https://x.com/The_Alex/status/2119884217261892083\nPeter Yang Animation: https://x.com/petergyang/status/2119886560992854431\nFutre Brian Post: https://x.com/ForwardEditor/status/2119867747425194377\nMatt Shumer Game: https://x.com/mattshumer_/status/2119877065701036047\n\nLet\u2019s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence\n\nTime Stamps:\n0:00 Intro\n0:33 What is Fable 5.2?\n1:50 Benchmark Review\n4:27 Artificial Analysis\n5:41 BuseyBench\n6:30 Availability / Pricing\n7:44 Anthropic's Examples\n9:09 Megabonk Test\n11:53 Build Me A Gadget Test\n14:50 Community Examples and Use-Cases\n18:28 Final Analysis\n\nauthor: Matt Wolfe\n\nvideo: https://www.youtube.com/embed/2TM8W66NI_8",
-    "topic": "media",
-    "tags": [
-      "media",
-      "release",
-      "models",
-      "benchmark",
-      "video",
-      "coding",
-      "enterprise"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1247208,
-    "title": "Stop Chatting With Spreadsheets \u2014 Francesco Galletta & Felippe Felisola Caso, Monzo",
-    "url": "https://www.youtube.com/watch?v=ATMcd9tkhhc",
-    "published_at": "2026-11-09T23:04:36+00:00",
-    "fetched_at": "2026-11-10T03:19:25+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Fast answers are easy to get. Answers you can trust with your money are harder. Francesco Galletta and Felippe Felisola Caso build a financial-analyst agent harness live, using one real problem: paying for a wedding. They show the five design principles they use for AI you can trust: shared domain, consistency, evidence, accountability and verification. They also explain why calculations belong in code instead of in the model's head.\n\nNote: the speakers work at Monzo but are not presenting on Monzo's behalf.\n\n\ud83c\udf9f\ufe0f Join us at the next one: AIE CODE Summit \u2192 https://aie.codes\n\nSpeakers\nFrancesco Galletta \u2014 LinkedIn: https://www.linkedin.com/in/francescogalletta/\nFelippe Felisola Caso \u2014 LinkedIn: https://www.linkedin.com/in/felippecaso/\nMonzo \u2014 https://monzo.com\n\nTimestamps\n0:00 Intro: Francesco & Felippe\n2:54 Using AI for impact, not token-maxing\n4:22 Speed isn't the bottleneck. Trust is.\n7:25 Components vs. design principles\n8:45 The 5 principles of trust\n12:13 The use case: budgeting a wedding\n17:05 How the principles build on each other\n20:40 Principle 1: Shared domain\n25:59 Live demo: planning with the agent\n30:42 From plan to decision tree\n35:48 Why long linear chats fall apart\n36:48 Principle 2: Consistency (math belongs in code)\n55:50 Principle 3: Evidence (show the receipts)\n1:00:17 The \"master file\" horror story\n1:06:42 Principle 4: Accountability\n1:20:39 Principle 5: Verification\n1:24:16 Golden examples & outside reference points\n1:34:05 Q&amp;A: How many harnesses should you build?\n1:38:11 Don't over-sharpen the axe\n1:44:00 Q&amp;A: Skills vs. a dedicated harness\n1:48:31 Takeaway: design for trust on purpose\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/ATMcd9tkhhc",
-    "topic": "tutorials",
-    "tags": [
-      "tutorials",
-      "models",
-      "agents",
-      "video",
-      "coding",
-      "events"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1247209,
-    "title": "Your Self-Hosted LLM Needs to Say No - Harshul Jain & Parv Khatri, Audible & SAP",
-    "url": "https://www.youtube.com/watch?v=ntVpbyDTYaQ",
-    "published_at": "2026-11-09T23:00:23+00:00",
-    "fetched_at": "2026-11-10T03:19:25+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Coding agents fan out, retry and burst, and if they hit an LLM you host yourself, your inference layer will happily accept every request and bury the ones you needed first. Harshul Jain and Parv Khatri make the case for admission control: deciding what to refuse before it reaches the GPU. Drawing on a review of 55 systems papers and eight real production incidents, they share five questions to ask any admission policy before you deploy it, and a checklist you can use right away.\n\nHarshul Jain, Audible: https://x.com/hj1393 | https://www.audible.com\nParv Khatri, SAP: https://www.sap.com\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/ntVpbyDTYaQ",
-    "topic": "infrastructure",
-    "tags": [
-      "models",
-      "agents",
-      "research",
-      "video",
-      "infrastructure",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1247537,
-    "title": "recommended viewing. sigh. here we go again, clowning on the internet.",
-    "url": "https://video.twimg.com/amplify_video/2119816697322639360/vid/avc1/1920x1080/EvJALx4OnHxrUJpV.mp4",
-    "published_at": "2026-11-09T22:22:58+00:00",
-    "fetched_at": "2026-11-10T03:19:29+00:00",
-    "source_id": "marios-rec-reading",
-    "source_name": "Mario's Reading List",
-    "extraction_method": "rss",
-    "body": "recommended viewing. sigh. here we go again, clowning on the internet.\n\neverytime @dillon_mulroy talks about his typescript code, the gods shine upon him.",
-    "topic": "general",
-    "tags": [
-      "general",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1247160,
-    "title": "OpenAI spent $1.2 million hacking Linux... and it was a bargain",
-    "url": "https://www.youtube.com/watch?v=pf5tXJZM1Rw",
-    "published_at": "2026-11-09T21:04:16+00:00",
-    "fetched_at": "2026-11-10T03:19:25+00:00",
-    "source_id": "fireship",
-    "source_name": "Fireship",
-    "extraction_method": "youtube",
-    "body": "Greptile is the only AI code reviewer that actually runs your code. Try it for free: https://greptile.com/go/fireship\n\nA model you're not allowed to use just tore through the Linux kernel and came back with 948 root exploits... let's break it down.\n\nWant more Fireship?\n\n\ud83d\uddde\ufe0f Newsletter: https://bytes.dev\n\ud83e\udde0 Courses: https://fireship.dev\n\nauthor: Fireship\n\nvideo: https://www.youtube.com/embed/pf5tXJZM1Rw",
-    "topic": "news",
-    "tags": [
-      "models",
-      "video",
-      "coding",
-      "education",
-      "media",
-      "news"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1250173,
-    "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-    "published_at": "2026-11-09T19:51:47+00:00",
-    "fetched_at": "2026-11-10T19:24:03+00:00",
-    "source_id": "google-deepmind-blog",
-    "source_name": "Google DeepMind Blog",
-    "extraction_method": "trafilatura",
-    "body": "Gemini Robotics 2.5 accelerates real-world general dexterity\nWe\u00e2re enabling robots to learn faster for the real world - from everyday skills to the factory floor\nToday, we are introducing Gemini Robotics 2.5, our most capable vision-language-action (VLA) model to date. Gemini Robotics 2.5 increases both the breadth of skills a robot can learn and the speed at which it can acquire them. This enhances dexterity, reliability, and safety to help robots step out of the lab and into more unstructured, real-world environments, where they can assist people with a greater range of tasks.\nEarlier this year, we brought [whole-body intelligence](https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/) to robots of many types, including humanoids. Now, in large part thanks to Gemini 4 Argon's ability to accelerate robotics research, we have further pushed the frontier of physical intelligence. We tested Gemini Robotics 2.5\u00e2s capabilities in task breadth, performance, and complexity across over 200 distinct tasks, though this approach could scale to many more.\nGemini Robotics 2.5 marks a leap forward in three key areas:\n- Dexterity: Our robots can perform significantly more tasks with greater performance and dexterity \u00e2 from using everyday tools to handling delicate, flexible objects.\n- Reliability: During a real-world proof-of-concept on Mercedes-Benz production lines, our models helped Apptronik\u00e2s Apollo 2 humanoid pick and pack automotive parts with a 96% success rate. This could enable robots to take on monotonous work, to enable technicians to focus on complex build tasks.\n- Safety: As robots move into everyday environments, we have improved physical safety steerability and introduced a new benchmark to test against adversarial jailbreaks specific to robotics.\nGemini Robotics 2.5 is rolling out to [our robotics partners](https://deepmind.google/models/gemini-robotics/#partners).\nExpanding task breadth, reliability, and dexterity\nBecause real-world environments are unstructured and unpredictable, robots must be able to handle everyday objects with both fine precision and high reliability.\nWith Gemini Robotics 2.5, we expanded the model capabilities in task breadth, performance, and complexity. We evaluated the model across 200 distinct tasks \u00e2 such as serving food with tongs, tying a bow on a gift box, and pipetting a liquid. These tasks represent a step toward human-level dexterity by combining a number of skills, including advanced tool use, complex manipulation of deformables, and handling delicate objects with finesse.\nOur evaluations show significant increases in task precision, robustness, and speed. Compared to previous baselines, Gemini Robotics 2.5 achieves a 30% to 100% higher success rate depending on the type of task, while completing tasks 20% to 30% faster.\nLike our previous Gemini Robotics models, it natively works with many different robot types, including [Apptronik\u00e2s Apollo 2](https://apptronik.com/apollo/apollo-2) humanoid robot (featuring the five-finger, 22 degree-of-freedom SharpaWave hand) and the [Franka Duo platform](https://franka.de/fr3-duo) with two-fingered parallel grippers.\nTesting real-world reliability with Apptronik\u00e2s Apollo and Mercedes-Benz\nThe ultimate measure of a robotics model is whether it can perform dependably in an active workplace. To put Gemini Robotics 2.5 to the test, we partnered with Apptronik and Mercedes-Benz to use Apollo 2 humanoid robots on active automotive production lines in Kecskem\u00c3\u00a9t, Hungary, and Sindelfingen, Germany.\nRobots struggle to adapt to new unpredictable environments, our Gemini Robotics models give Apollo the ability to think, reason over multiple steps, and take action adapting to changes. In this proof-of-concept, Apollo 2 autonomously performs automotive kitting: the repetitive, physically taxing task of sorting individual parts from bulk bins into organized trays in the exact order needed for each vehicle on the line. Offloading this monotonous prep work helps keep the assembly line moving, while freeing up technicians to focus on complex build tasks.\nUsing our embodied reasoning model ([Gemini Robotics ER](https://deepmind.google/models/gemini-robotics/embodied-reasoning/)) to keep track of the workflow, and the [Gemini Robotics 2.5](https://deepmind.google/models/gemini-robotics/vla/) actions model to control its hands and arms, the robot reaches into supply bins, picks up metal automotive brackets, and places them into sequencing containers, all while correcting for any gaps. Achieving a 96% success rate, this pilot shows promising progress toward widespread real-world industrial applications.\nAdvancing steerability and agentic safety for robots\nAs robots operate in messy, everyday spaces, physical safety is paramount. To help ensure this, we have significantly advanced Gemini Robotics 2.5\u00e2s safety features.\nGemini Robotics 2.5 uses inference-time reasoning guidance to steer around physical hazards in real-time. Much like safety classifiers add a protective layer around Gemini\u00e2s responses, this guidance allows the robot to navigate complex environments securely. In our evaluations, this capability boosted safe task completion around obstacles by 33% and around nearby people by 43%.\nWe are also advancing safety for long-horizon, agentic tasks. Gemini 4 Argon currently leads our [agentic robotics evaluations](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf#page=200) across unsafe task refusal, resolving uncertainty, and working in proximity to humans. To test jailbreak robustness, we are releasing [ASIMOV-Jailbreak](https://huggingface.co/datasets/google/asimov_agentic), a new open-source benchmark containing hundreds of prompts that disguise unsafe requests across dozens of scenes. Argon achieves a 99.5% jailbreak resistance \u00e2 a significant improvement over the 82% rate of our previous baseline, Gemini Robotics ER 2.\nAccelerating robotics with Gemini 4 Argon\nTo teach robots new skills, researchers need massive amounts of physical data and highly efficient modeling algorithms. Gemini 4 Argon\u00e2s [robotics research capabilities](https://developers.googleblog.com/gemini-4-argon-for-robotics/) helped solve these bottlenecks by acting as a simulation engine, which greatly accelerated our development of Gemini Robotics 2.5.\nArgon can generate thousands of varied, simulated practice runs from a real-world camera scene and build a realistic digital twin. Combined with real training demonstrations, this enables the robot to more quickly generalize to new scenes and objects. Argon can also help researchers hypothesize why task failures happen from video footage and test the best improvements both in simulation and directly on real robots.\nAccelerated by frontier intelligence models like Gemini 4 Argon, Gemini Robotics 2.5 marks an important milestone on the path toward solving physical AGI. By advancing in dexterity, real-world reliability, and rigorous safety, we are building the physical intelligence necessary for robots to work alongside people and solve real-world challenges\nAcknowledgements\nThis work was developed by the Gemini Robotics team. For their leadership and support of this effort, we\u00e2d like to thank: Huizhong Chen, Radu Soricut, Jean-Baptiste Alayrac, Melvin Johnson, Edward Grefenstette, Claire Cui, Jon Shlens, David Thacker, Zoubin Ghahramani, Clement Farabet, Koray Kavukcuoglu, and Demis Hassabis. We\u00e2d like to recognize the many teams across Google and Google DeepMind that have contributed to this effort including Research, Legal, Marketing, Communications, Responsibility and Safety Council, Responsible Development and Innovation, Policy, Strategy and Operations, and our Business and Corporate Development teams. Finally, we\u00e2d like to thank our partners: Agile, Apptronik, and Mercedes-Benz teams for their support on this release.",
-    "topic": "robotics",
-    "tags": [
-      "robotics",
-      "release",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "safety"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
