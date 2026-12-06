@@ -1,5 +1,72 @@
 [
   {
+    "article_id": 1459552,
+    "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 2",
+    "url": "https://www.youtube.com/watch?v=ijF-QqQzsZM",
+    "published_at": "2026-12-06T03:09:11+00:00",
+    "fetched_at": "2026-12-06T06:03:38+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "Live from the Hilton Sydney, join the Day 2 keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer.\n\nDay 2: Tuesday, December 8, 2026\nKeynote programme: 9:00\u201311:00 AM Sydney (AEDT / UTC+11)\nUS start: Monday, December 7 at 1:00 PM Pacific / 4:00 PM Central / 5:00 PM Eastern\nVenue: Hilton Sydney, Australia\n\nDay 2 keynote lineup (Sydney time):\n9:00 AM \u2014 Welcome to day two\n9:05 AM \u2014 The State of Open Source AI \u2014 Raffi Krikorian, Mozilla\n9:25 AM \u2014 Who Keeps It Open? \u2014 Manik Surtani, Agentic AI Foundation\n9:45 AM \u2014 Own your intelligence \u2014 James Dumay and Daniel Winter-Wijntjes, General Inference\n10:05 AM \u2014 It's time for a new kind of software \u2014 Rupert Manfredi, Telepath\n10:25 AM \u2014 The AI year: how we work, hire and grow now \u2014 Fiona Chan and Steve Gilles, Lookahead\n10:45 AM \u2014 Hackathon winner and closing\n\nThis livestream covers the keynote programme. The conference continues with additional tracks and sessions.\n\nFull programme and latest schedule:\nhttps://webdirections.org/ai-engineer/schedule/\n\nExplore AI Engineer Sydney:\nhttps://webdirections.org/ai-engineer/\n\nDay 1 keynote livestream:\nhttps://youtube.com/live/foA3Iio0Uzs\n\nSubscribe for more AI Engineer talks, livestreams, and event coverage:\nhttps://www.youtube.com/@aiDotEngineer\n\nSchedule subject to change. The times above are programme times, not video timestamps.\n\n#AIEngineering #AIEiSydney",
+    "topic": "agents",
+    "tags": [
+      "open-source",
+      "agents",
+      "video",
+      "infrastructure",
+      "coding",
+      "events"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1459262,
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "published_at": "2026-12-05T23:57:34+00:00",
+    "fetched_at": "2026-12-06T06:03:37+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></strong></p>\nA video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p>\n<p>This demo also shows Datasette Agent's integration with <a href=\"https://charts.datasette.io/\">Datasette Charts</a>, including asking the agent to add annotations to a chart to explain a gap in the visualized data.</p>\n<p>I recorded the video using the <a href=\"https://agent.datasette.io/\">agent.datasette.io</a> preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.</p>\n<p> </p>\n\n<p>I've also updated the <a href=\"https://datasette.io/\">datasette.io</a> homepage to show the advent calendar:</p>\n<p><img alt=\"The homepage now shows a grid of days, with 1 through 5 occupied by thumbnails of videos and the rest currently empty. At the top of the page is the most recent video - the Datasette Agent one - complete with a text description.\" src=\"https://static.simonwillison.net/static/2026/datasette-advent.webp\" />\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a>, <a href=\"https://simonwillison.net/tags/datasette-charts\">datasette-charts</a></p>",
+    "topic": "tools",
+    "tags": [
+      "models",
+      "open-source",
+      "agents",
+      "video",
+      "coding",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1459263,
+    "title": "datasette-llm 0.2a0",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "published_at": "2026-12-05T23:12:52+00:00",
+    "fetched_at": "2026-12-06T06:03:37+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p>\n        <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> dependency, which itself pulls in <a href=\"https://llm.datasette.io/\">LLM</a>.</p>\n<p><code>datasette-llm</code> now adds a <code>datasette llm</code> sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:</p>\n<pre><code>datasette llm keys set openai\n# Paste key here\n</code></pre>\n<p>Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or <code>uv tool install datasette</code> followed by the plugin then LLM would not be on your <code>$PATH</code>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
+    "topic": "tools",
+    "tags": [
+      "tools",
+      "release",
+      "models",
+      "open-source",
+      "api",
+      "agents",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1457179,
     "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 1",
     "url": "https://www.youtube.com/watch?v=foA3Iio0Uzs",
@@ -10965,68 +11032,6 @@
       "benchmark",
       "video",
       "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1247207,
-    "title": "An Agent That Fixes Its Own Mistakes - Saloni Gandhi & Ziwei Guo, LinkedIn",
-    "url": "https://www.youtube.com/watch?v=yH7_SIIgI-Y",
-    "published_at": "2026-11-10T00:00:13+00:00",
-    "fetched_at": "2026-11-10T03:19:25+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "At LinkedIn, AI agents pull together profiles, preferences, career goals and activity into an evolving picture of each member's career. Saloni Gandhi and Ziwei Guo show the closed loop that keeps that agent improving: it evaluates its own outputs, finds failure patterns, reflects on root causes, and proposes targeted fixes, using GEPA to refine its instructions. They also share where they're taking it next, beyond prompts to improving the whole agent harness.\n\nSaloni Gandhi, LinkedIn: https://x.com/sal_gandhi | https://www.linkedin.com\nZiwei Guo, LinkedIn: https://www.linkedin.com\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/yH7_SIIgI-Y",
-    "topic": "agents",
-    "tags": [
-      "agents",
-      "benchmark",
-      "video",
-      "infrastructure",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1251922,
-    "title": "Anthropic launches roadshow for proposed initial public offering",
-    "url": "https://www.anthropic.com/news/roadshow-launch",
-    "published_at": "2026-11-10T00:00:00+00:00",
-    "fetched_at": "2026-11-10T19:24:06+00:00",
-    "source_id": "anthropic-news",
-    "source_name": "Anthropic News",
-    "extraction_method": "trafilatura",
-    "body": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\nThe proposed offering consists of 825,000,000 shares of Class A common stock. Of these, 801,351,354 shares are being offered by Anthropic and 23,648,646 shares are being offered by certain existing stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders. Anthropic also expects to grant the underwriters a 30-day option to purchase up to an additional 123,750,000 shares of its Class A common stock.\nThe initial public offering price is expected to be between $70.00 and $78.00 per share. Anthropic has applied to list its Class A common stock on the Nasdaq Global Select Market under the symbol \u201cANT.\u201d\nThe proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.\nA registration statement relating to these securities has been filed with the U.S. Securities and Exchange Commission but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today\u2019s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
-    "topic": "product",
-    "tags": [
-      "product",
-      "release",
-      "policy"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1338300,
-    "title": "Complexity of Differentially Private Selection via Federated APIs",
-    "url": "https://machinelearning.apple.com/research/differentially-private-selection",
-    "published_at": "2026-11-10T00:00:00+00:00",
-    "fetched_at": "2026-11-19T23:00:06+00:00",
-    "source_id": "apple-machine-learning",
-    "source_name": "Apple ML Research",
-    "extraction_method": "trafilatura",
-    "body": "[content type paper](/research/)published November 2026\nComplexity of Differentially Private Selection via Federated APIs\nAuthorsHilal Asi, Vitaly Feldman, Jelani Nelson\u00e2 , Huy L. Nguyen\u00e2\u00a1, Kunal Talwar, Samson Zhou\u00c2\u00a7\nComplexity of Differentially Private Selection via Federated APIs\nAuthorsHilal Asi, Vitaly Feldman, Jelani Nelson\u00e2 , Huy L. Nguyen\u00e2\u00a1, Kunal Talwar, Samson Zhou\u00c2\u00a7\nDifferential privacy (DP) has become the standard for privacy-preserving data analysis, yet its practical implementation in federated or distributed settings often faces a significant utility gap compared to the central model. While existing frameworks, including local, shuffle, and secure aggregation models, offer vetted primitives, they can incur high error for important tasks such as selection. Our first contribution is to show that this is inherent in the aggregation model: any private selection algorithm relying on the standard noisy aggregation primitive requires samples. To address this limitation, we propose adding a new primitive that implements a version of the Sparse Vector Technique (SVT) and argue that it has simple implementations under various trust models. We demonstrate its power by developing an -differentially private algorithm for the selection problem. For selection in dimension , our algorithm achieves an additive error of , matching that of the central model when is polynomially bounded in . Furthermore, we show that this can be done using a near-optimal expected number of SVT queries. Together with existing lower bounds for the shuffle model, this result establishes an exponential separation between the SVT model and shuffle or aggregation-based models. We demonstrate the model\u00e2s broad applicability to diverse tasks such as loss minimization, heavy-hitter identification, and sparse mean estimation.\n- \u00e2 Anthropic; work done while at UC Berkeley\n- \u00e2\u00a1 Northeastern\n- \u00c2\u00a7 Texas A&M University\nSamplable Anonymous Aggregation for Private Federated Data Analytics\nJuly 18, 2024[research area Privacy](/research/?domain=Privacy), [research area Tools, Platforms, Frameworks](/research/?domain=Tools%2C%20Platforms%2C%20Frameworks)\nWe revisit the problem of designing scalable protocols for private statistics and private federated learning when each device holds its private data. Locally differentially private algorithms require little trust but are (provably) limited in their utility. Centrally differentially private algorithms can allow significantly better utility but require a trusted curator. This gap has led to significant interest in the design and implementation of\u00e2\u00a6\nEarlier this year, Apple hosted the Privacy-Preserving Machine Learning (PPML) workshop. This virtual event brought Apple and members of the academic research communities together to discuss the state of the art in the field of privacy-preserving machine learning through a series of talks and discussions over two days.",
-    "topic": "research",
-    "tags": [
-      "models",
-      "api",
-      "safety",
-      "research",
-      "coding",
-      "education"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
