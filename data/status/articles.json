@@ -1,5 +1,27 @@
 [
   {
+    "article_id": 1461815,
+    "title": "Inference Engineering for Coding Agents \u2014 Philip Kiely, Baseten",
+    "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
+    "published_at": "2026-12-06T14:00:30+00:00",
+    "fetched_at": "2026-12-06T15:53:19+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "Improving a coding agent starts with finding the right bottleneck. Philip Kiely explains how Baseten approaches inference engineering across the whole system, starting with model routing that balances task success and cost. He connects prefix caching and subagent session affinity to context compaction, then shows why agent driven kernel optimization needs workload profiling, correctness checks and improvements to memory movement and launch overhead.\n\nSpeaker info:\n- https://philipkiely.com/\n- https://x.com/philipkiely\n- https://www.baseten.co/inference-engineering/\n\nTimestamps:\n0:00 - Introduction\n2:22 - Request routing before inference optimization\n5:25 - Predicting task success and cost\n7:10 - Controlling benchmark noise\n8:30 - Learning useful routing signals\n11:44 - Evaluating routers and latency\n14:23 - Prefix caching and session affinity\n15:35 - When context compaction pays off\n17:56 - Agentic kernels in production\n19:40 - Model and kernel level optimization\n20:39 - Fusion and kernel launch overhead\n22:45 - Image generation workloads and whole system results",
+    "topic": "infrastructure",
+    "tags": [
+      "release",
+      "models",
+      "agents",
+      "benchmark",
+      "infrastructure",
+      "education"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1459552,
     "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 2",
     "url": "https://www.youtube.com/watch?v=ijF-QqQzsZM",
@@ -11025,29 +11047,6 @@
       "video",
       "coding",
       "media"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1247206,
-    "title": "60% of Our Data PRs Now Merge With No Human Review - Chetas Joshi, Robinhood",
-    "url": "https://www.youtube.com/watch?v=MQiojLnK-E0",
-    "published_at": "2026-11-10T01:00:08+00:00",
-    "fetched_at": "2026-11-10T03:19:25+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Coding agents made data pipeline PRs cheap, and human review couldn't keep up. Chetas Joshi shows the hybrid reviewer agent Robinhood built for its data platform: deterministic checks run first, the model judges what scripts can't, and anything risky still goes to a person. Today about 60% of those PRs merge with no human review, saving roughly 132 engineering hours a month. He covers where they draw the line between agent and human, how they evaluate the reviewer itself, and what they got wrong.\n\nChetas Joshi, Robinhood: https://robinhood.com\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/MQiojLnK-E0",
-    "topic": "ai-models",
-    "tags": [
-      "ai-models",
-      "models",
-      "agents",
-      "safety",
-      "benchmark",
-      "video",
-      "coding"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
