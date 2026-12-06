@@ -1,8 +1,86 @@
 [
   {
+    "run_id": "01eb1e16f463",
+    "started_at": "2026-12-06T14:07:12+00:00",
+    "ended_at": "2026-12-06T14:07:34+00:00",
+    "status": "success",
+    "error_message": null,
+    "github_run_id": "47658832211",
+    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/47658832211",
+    "stage_stats": [
+      {
+        "stage_name": "enrich",
+        "started_at": "2026-12-06T14:07:12+00:00",
+        "ended_at": "2026-12-06T14:07:34+00:00",
+        "status": "success",
+        "metrics": {
+          "attempted": 14,
+          "enriched": 13,
+          "updated": 13,
+          "unchanged": 1,
+          "misses": 0,
+          "markdown_new_used": 0,
+          "markdown_new_rate_limited": false,
+          "stopped_early": false,
+          "method_counts": {
+            "youtube": 5,
+            "trafilatura": 7,
+            "next_flight": 1,
+            "rss": 1
+          },
+          "per_source": {
+            "ai-engineer": {
+              "attempted": 4,
+              "enriched": 4,
+              "failed": 0
+            },
+            "simon-willison": {
+              "attempted": 3,
+              "enriched": 3,
+              "failed": 0
+            },
+            "marios-rec-reading": {
+              "attempted": 2,
+              "enriched": 1,
+              "failed": 1
+            },
+            "matt-wolfe": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "openai-blog": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "apple-machine-learning": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "anthropic-news": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "together-ai": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            }
+          },
+          "flush_batches": 1,
+          "defuddle_enabled": true,
+          "duration_ms": 22843.79
+        }
+      }
+    ]
+  },
+  {
     "run_id": "206b2ac6cf8f",
     "started_at": "2026-12-06T06:03:36+00:00",
-    "ended_at": "2026-12-06T06:03:41+00:00",
+    "ended_at": "2026-12-06T06:03:52+00:00",
     "status": "success",
     "error_message": null,
     "github_run_id": "47615944259",
@@ -898,58 +976,6 @@
           "defuddle_enabled": false,
           "skipped_entries": 0,
           "duration_ms": 8050.22
-        }
-      }
-    ]
-  },
-  {
-    "run_id": "468d99cdb10f",
-    "started_at": "2026-11-29T13:55:15+00:00",
-    "ended_at": "2026-11-29T13:55:39+00:00",
-    "status": "success",
-    "error_message": null,
-    "github_run_id": "46269895677",
-    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/46269895677",
-    "stage_stats": [
-      {
-        "stage_name": "enrich",
-        "started_at": "2026-11-29T13:55:16+00:00",
-        "ended_at": "2026-11-29T13:55:29+00:00",
-        "status": "success",
-        "metrics": {
-          "attempted": 4,
-          "enriched": 3,
-          "updated": 3,
-          "unchanged": 1,
-          "misses": 0,
-          "markdown_new_used": 0,
-          "markdown_new_rate_limited": false,
-          "stopped_early": false,
-          "method_counts": {
-            "youtube": 2,
-            "trafilatura": 1,
-            "rss": 1
-          },
-          "per_source": {
-            "ai-engineer": {
-              "attempted": 2,
-              "enriched": 2,
-              "failed": 0
-            },
-            "simon-willison": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "marios-rec-reading": {
-              "attempted": 1,
-              "enriched": 0,
-              "failed": 1
-            }
-          },
-          "flush_batches": 1,
-          "defuddle_enabled": true,
-          "duration_ms": 13696.55
         }
       }
     ]
