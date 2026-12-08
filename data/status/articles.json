@@ -1,5 +1,174 @@
 [
   {
+    "article_id": 1472216,
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "url": "https://simonwillison.net/2026/Dec/7/llm/",
+    "published_at": "2026-12-07T23:57:32+00:00",
+    "fetched_at": "2026-12-08T04:55:34+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p>\nI've expanded the scope of my <a href=\"https://datasette.io/advent\">advent calendar series</a> to include other projects in the wider Datasette ecosystem, so today's video is about <a href=\"https://llm.datasette.io/\">LLM</a>.</p>\n<p>I demonstrate the two biggest features to land in LLM this year, both <a href=\"https://llm.datasette.io/en/stable/changelog.html#openai-responses-api-and-reasoning\">from LLM 0.32 in August</a>.</p>\n<p>The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.</p>\n<p>The second is the <a href=\"https://llm.datasette.io/en/stable/other-models.html#run-against-an-endpoint-without-configuring-it\">llm openai endpoint</a> command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to <code>uvx</code> you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via <code>llama-server</code> describe <a href=\"https://static.simonwillison.net/static/2026/pelicans.jpg\">a photograph</a> I took of some pelicans:</p>\n<pre><code>uvx llm openai endpoint http://localhost:8080/v1 \\\n  --model Qwen4-35B-A3B \\\n  'describe this photo' -a pelicans.jpg --responses\n</code></pre>\n<p>The video also includes a demo of a feature I <a href=\"https://simonwillison.net/2026/Dec/7/datasette-llm-2/\">added to datasette-llm</a> today: an interface for managing with models are available within LLM for which purposes.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>",
+    "topic": "tools",
+    "tags": [
+      "tools",
+      "release",
+      "models",
+      "api",
+      "agents",
+      "video",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1473454,
+    "title": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
+    "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+    "published_at": "2026-12-07T23:05:46+00:00",
+    "fetched_at": "2026-12-08T04:55:43+00:00",
+    "source_id": "nvidia-blog",
+    "source_name": "NVIDIA Blog",
+    "extraction_method": "rss",
+    "body": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible.\u00a0 But [&#8230;]",
+    "topic": "tutorials",
+    "tags": [
+      "infrastructure",
+      "coding",
+      "robotics",
+      "tutorials"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1473455,
+    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+    "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+    "published_at": "2026-12-07T22:09:17+00:00",
+    "fetched_at": "2026-12-08T04:55:43+00:00",
+    "source_id": "nvidia-blog",
+    "source_name": "NVIDIA Blog",
+    "extraction_method": "rss",
+    "body": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world\u2019s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [&#8230;]",
+    "topic": "education",
+    "tags": [
+      "models",
+      "research",
+      "education",
+      "events"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1472217,
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "published_at": "2026-12-07T21:46:56+00:00",
+    "fetched_at": "2026-12-08T04:55:34+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p>Cohere <a href=\"https://cohere.com/blog/transcribe-2\">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.</p>\n<p>The new models score well on <a href=\"https://huggingface.co/spaces/hf-audio/open_asr_leaderboard\">the Hugging Face OpenASR leaderboard</a>. The <a href=\"https://huggingface.co/CohereLabs/cohere-transcribe-2.0/tree/main\">full model</a> is 4.32GB while <a href=\"https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/tree/main\">the Nano model</a> is just 933MB. Cohere are running <a href=\"https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0\">a live demo here</a>.</p>\n\n<p>I read about the new models on my phone this morning, and since I have <a href=\"https://code.claude.com/docs/en/remote-control\">Claude Code Remote Control</a> configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it.</p>\n\n<p>After some iteration - almost all of it through my phone, previewing the app via  <a href=\"https://tailscale.com\">Tailscale</a> - I had something that worked really well.</p>\n\n<p>The code is at <a href=\"https://github.com/simonw/cohere-transcribe-ui\">simonw/cohere-transcribe-ui</a>. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).</p>\n\n<p><img alt=\"Screenshot of a web app interface for audio transcription. Heading: &quot;Cohere Transcribe 2&quot;. Subheading: &quot;Cohere Transcribe 2 \u00b7 running locally on mps&quot;. A dashed-border drop zone reads &quot;Drop an audio or video file here&quot; with three buttons: &quot;Choose file&quot;, &quot;Record from microphone&quot;, &quot;Live transcription&quot;. Below are controls: &quot;Model&quot; dropdown set to &quot;Nano (450M)&quot;, &quot;Language&quot; dropdown set to &quot;Auto-detect&quot;, &quot;Mode&quot; dropdown set to &quot;Verbatim (keep fillers)&quot;, a checked checkbox labeled &quot;Word timestamps&quot;, a blue &quot;Transcribe&quot; button, and a greyed-out &quot;Compare models&quot; button.\" src=\"https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp\" /></p>\n\n<p>The best feature is the <strong>live transcription</strong> mode, which displays results directly as you talk.</p>\n\n<p>Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.</p>\n<p>Here's <a href=\"https://www.youtube.com/watch?v=Zru_YHvgCFM\">a video demo</a> showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect.</p>\n<p> </p>\n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/cohere\">cohere</a>, <a href=\"https://simonwillison.net/tags/vibe-coding\">vibe-coding</a>, <a href=\"https://simonwillison.net/tags/claude-code\">claude-code</a>, <a href=\"https://simonwillison.net/tags/speech-to-text\">speech-to-text</a></p>",
+    "topic": "tutorials",
+    "tags": [
+      "tutorials",
+      "release",
+      "models",
+      "open-source",
+      "benchmark",
+      "video",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1472461,
+    "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+    "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
+    "published_at": "2026-12-07T20:21:17+00:00",
+    "fetched_at": "2026-12-08T04:55:35+00:00",
+    "source_id": "fireship",
+    "source_name": "Fireship",
+    "extraction_method": "rss",
+    "body": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013\n\nTaylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in.\n\nWant more Fireship?\n\n\ud83d\uddde\ufe0f Newsletter: https://bytes.dev\n\ud83e\udde0 Courses: https://fireship.dev",
+    "topic": "news",
+    "tags": [
+      "coding",
+      "education",
+      "media",
+      "news",
+      "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1472507,
+    "title": "I deleted 90% of my harness (And It Got Better) \u2014 Philipp Schmid, Google DeepMind",
+    "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+    "published_at": "2026-12-07T20:00:11+00:00",
+    "fetched_at": "2026-12-08T04:55:35+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how stronger models combine work through Bash. He explains why accuracy alone misses the cost of orchestration, and why every new model is a reason to retest the tools and instructions around it.\n\nSpeaker info:\n- https://www.philschmid.de/\n- https://github.com/philschmid\n- https://www.philschmid.de/code-mode\n\nTimestamps:\n0:00 - Introduction\n1:35 - How models learn agentic work\n2:52 - Rebuilding the harness around Bash\n5:42 - Shorter system prompts\n6:18 - Comparing harness accuracy and cost\n9:11 - Demos: structured tools versus Bash\n11:11 - Why stronger models chain more commands\n13:10 - Measuring token efficiency\n13:58 - Code Mode, MCP and what comes next",
+    "topic": "agents",
+    "tags": [
+      "models",
+      "open-source",
+      "agents",
+      "coding",
+      "education",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1470649,
+    "title": "Join Google and Kaggle\u2019s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "published_at": "2026-12-07T18:00:00+00:00",
+    "fetched_at": "2026-12-08T04:55:32+00:00",
+    "source_id": "google-ai-blog",
+    "source_name": "Google AI Blog",
+    "extraction_method": "rss",
+    "body": "Abstract intersecting boxes",
+    "topic": "research",
+    "tags": [
+      "research",
+      "benchmark",
+      "funding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1472446,
+    "title": "Real Steel in Real Life!",
+    "url": "https://www.youtube.com/shorts/F3-3L9NtaeY",
+    "published_at": "2026-12-07T15:56:34+00:00",
+    "fetched_at": "2026-12-08T04:55:35+00:00",
+    "source_id": "matt-wolfe",
+    "source_name": "Matt Wolfe",
+    "extraction_method": "rss",
+    "body": "Sharing the latest news and advancements in AI\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n\u274c Twiter/X: https://x.com/mreflow\n\ud83d\uddbc\ufe0f Instagram: https://instagram.com/mr.eflow\n\ud83e\uddf5 Threads: https://www.threads.net/@mr.eflow\n\ud83d\udfe6 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n\ud83d\udc4d Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet\u2019s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+    "topic": "media",
+    "tags": [
+      "enterprise",
+      "media",
+      "news",
+      "tools",
+      "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1468719,
     "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
     "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
@@ -66,6 +235,29 @@
     "available": true
   },
   {
+    "article_id": 1472218,
+    "title": "datasette-llm 0.3a0",
+    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+    "published_at": "2026-12-07T07:03:41+00:00",
+    "fetched_at": "2026-12-08T04:55:34+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.3a0\">datasette-llm 0.3a0</a></p>\n        <blockquote>\n<ul>\n<li>Users with the new <code>manage-llm-models</code> permission can choose the default model for each purpose, and which models are allowed or blocked, at <code>/-/llm</code>. Settings in <code>datasette.yaml</code> take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. <a href=\"https://github.com/datasette/datasette-llm/pull/14\">#14</a></li>\n</ul>\n</blockquote>\n<p>Today's <a href=\"https://simonwillison.net/2026/Dec/7/llm/\">advent calendar video</a> includes a demo of this feature <a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk&amp;t=266s\">at 4m26s</a>. It looks like this:</p>\n<p><img alt=\"Screenshot of a Datasette settings page. Manage LLMs. Choose which models Datasette plugins can use. Available models. Plugins can use: radio options &quot;Every installed model that has an API key&quot; (unselected) and &quot;Only the models I choose&quot; (selected), followed by removable chips for gpt-6-luna, gpt-6.2-astra and gpt-6.2-sol, and a &quot;Choose models...&quot; button. Default model: dropdown set to gpt-6-luna. API keys: checked checkbox &quot;Hide models that don't have an API key&quot;. A highlighted note reads: With these settings plugins can use 3 models, and will use gpt-6-luna unless they pick a different one. Purposes. Some plugins tell Datasette what they need a model for, such as writing SQL or extracting data. Each of those purposes is listed here. They use the settings above unless you change them, and a purpose can always use its own default model. A collapsed row: agent - Agent chat assistant for exploring and querying data - defaults to gpt-6-luna \u00b7 3 models enabled. A blue Save button, a &quot;Clear settings made here&quot; button, and the text: Last changed 2026-12-08T00:31:00Z by root. Change history. Every save on this page, newest first. 2026-12-08 00:31:00 UTC \u00b7 root. Default model set to gpt-6-luna. Switched to only these models: gpt-6-luna, gpt-6.2-astra, gpt-6.2-sol\" src=\"https://static.simonwillison.net/static/2026/datasette-llm-ui.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+    "topic": "tools",
+    "tags": [
+      "tools",
+      "release",
+      "models",
+      "open-source",
+      "api",
+      "agents",
+      "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1468459,
     "title": "LLM UI Smells & How to Avoid Them",
     "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
@@ -110,6 +302,26 @@
     "available": true
   },
   {
+    "article_id": 1472521,
+    "title": "Can coding agents accelerate social science?",
+    "url": "https://www.anthropic.com/research/social-science-rct",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "fetched_at": "2026-12-08T04:55:35+00:00",
+    "source_id": "anthropic-research",
+    "source_name": "Anthropic Research",
+    "extraction_method": "rss",
+    "body": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn\u2019t submitted or posted more papers.",
+    "topic": "agents",
+    "tags": [
+      "models",
+      "agents",
+      "research",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1468449,
     "title": "Rubrics as Privileged Information for Open-Ended Generation",
     "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
@@ -127,6 +339,44 @@
       "benchmark",
       "research",
       "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1472728,
+    "title": "How Anthropic's engineers turn ideas into AI agents",
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "fetched_at": "2026-12-08T04:55:35+00:00",
+    "source_id": "claude-blog",
+    "source_name": "Claude Blog",
+    "extraction_method": "rss",
+    "body": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+    "topic": "enterprise",
+    "tags": [
+      "agents",
+      "benchmark",
+      "coding",
+      "enterprise"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1473573,
+    "title": "How Cohere\u2019s AI helps Lemy support frontline workers",
+    "url": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "fetched_at": "2026-12-08T04:55:43+00:00",
+    "source_id": "cohere-blog",
+    "source_name": "Cohere Blog",
+    "extraction_method": "rss",
+    "body": "With Embed and Rerank models behind the scenes, Lemy helps frontline teams stay focused on human care.",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "models"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -155,6 +405,25 @@
     "available": true
   },
   {
+    "article_id": 1472346,
+    "title": "Multiplayer Agents Everywhere you Work",
+    "url": "https://cursor.com/changelog/multiplayer-slack",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "fetched_at": "2026-12-08T04:55:35+00:00",
+    "source_id": "cursor-changelog",
+    "source_name": "Cursor Changelog",
+    "extraction_method": "rss",
+    "body": "Dec 7, 2026 \u00b7 Changelog",
+    "topic": "product",
+    "tags": [
+      "product",
+      "release",
+      "agents"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1469150,
     "title": "Harness Adapters for All, Now!",
     "url": "https://huggingface.co/blog/harness-adapters-for-all",
@@ -173,6 +442,26 @@
       "agents",
       "safety",
       "benchmark"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1473472,
+    "title": "Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code",
+    "url": "https://www.together.ai/blog/kimi-k3-1-pro-api",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "fetched_at": "2026-12-08T04:55:43+00:00",
+    "source_id": "together-ai",
+    "source_name": "Together AI",
+    "extraction_method": "rss",
+    "body": "Kimi K3.1 Pro API on Together AI: $2.00 per 1M input tokens, $10.00 per 1M output, 1M-token context. Job costs, tested API code and fine-tuning options.",
+    "topic": "product",
+    "tags": [
+      "product",
+      "api",
+      "infrastructure",
+      "coding"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -10740,316 +11029,6 @@
       "coding",
       "hardware",
       "opinion"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1251862,
-    "title": "Did Anthropic just save its $1 trillion IPO?",
-    "url": "https://www.youtube.com/watch?v=1FurWDiK9A4",
-    "published_at": "2026-11-10T18:19:55+00:00",
-    "fetched_at": "2026-11-10T19:24:05+00:00",
-    "source_id": "fireship",
-    "source_name": "Fireship",
-    "extraction_method": "youtube",
-    "body": "Mux is the video API that translates audio and answers questions about your video. Get $50 in free credits: https://mux.com/fireship\n\nAnthropic just dropped Fable and Mythos 5.2 in the middle of a rocky IPO roadshow. Let's dive into what they can do \ud83d\udc0e.\n\nWant more Fireship?\n\n\ud83d\uddde\ufe0f Newsletter: https://bytes.dev\n\ud83e\udde0 Courses: https://fireship.dev\n\nauthor: Fireship\n\nvideo: https://www.youtube.com/embed/1FurWDiK9A4",
-    "topic": "news",
-    "tags": [
-      "api",
-      "video",
-      "coding",
-      "education",
-      "media",
-      "news"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1251907,
-    "title": "Your PR Says the Tests Passed. Prove It. - Stephen Chin & Cassandra Chin",
-    "url": "https://www.youtube.com/watch?v=gbeuC0ud1p4",
-    "published_at": "2026-11-10T17:57:21+00:00",
-    "fetched_at": "2026-11-10T19:24:06+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "A pull request can claim that checks passed even when the recorded commands do not establish that the submitted change was tested. Cassandra Chin built Tracetoon to recover the context behind a branch, write a better pull request description and optionally explain it with a comic. Together with Stephen Chin, she follows one troublesome review through repeated revisions, missing evidence and rising token costs. The problem is more specific than producing fluent prose: the writer needs to connect a change to its rationale, the commands that ran, their timing and the version of the code they actually checked.\n\nTheir next iteration uses Relate, an embedded graph database written in Rust, to assemble that evidence before the writing begins. A connected brief gives the writer and reviewers the same sources, reducing repeated searches through session logs. The speakers explain why they kept a stronger writer while using less expensive reviewers to check claims against the brief, and show results from their own PR Bench development comparisons. Those reported results combine improved description quality with roughly half the token usage; they describe this project's evaluation, not a guarantee for other codebases. The practical pattern is to preserve provenance and relationships outside the model's conversation, make uncertainty visible, and give reviewers evidence tied to the submitted content. The comic provides the story, but the useful engineering artifact is the reviewable chain behind each claim.\n\n\nSpeaker info:\nStephen Chin, Neo4j\n- https://github.com/steveonjava\nCassandra Chin, Tracetoon creator\n- https://www.linkedin.com/in/cassandra-chin-developer\nProject:\n- https://tracetoon.com/\n\nTimestamps:\n0:00 - Why Cassandra built Tracetoon\n1:40 - A pull request enters the token factory\n4:35 - Recovering evidence across agent sessions\n7:35 - The original Tracetoon research and review loop\n9:10 - When a passing check claim lacks evidence\n10:25 - Why cheaper writers did not solve the problem\n11:15 - Introducing the Relate evidence graph\n13:28 - Connected briefs and focused reviewers\n15:24 - Tying claims to the submitted change\n16:26 - PR Bench results and token usage\n19:46 - Lessons, project links and closing remarks\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/gbeuC0ud1p4",
-    "topic": "research",
-    "tags": [
-      "release",
-      "models",
-      "open-source",
-      "agents",
-      "benchmark",
-      "research"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1251908,
-    "title": "Merge Is the Bottleneck - Prasanna Sankar, Vorflux",
-    "url": "https://www.youtube.com/watch?v=TlOAhw9t5DA",
-    "published_at": "2026-11-10T17:57:20+00:00",
-    "fetched_at": "2026-11-10T19:24:06+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "A customer call ended with a bug, and an agent found the unfinished task in the transcript and screen recording. In Prasanna Sankar's account, it asked for permission to investigate, involved the responsible engineer, produced a pull request and drafted the customer followup after the fix shipped. That example captures where Vorflux's engineering work led: once agents can complete longer tasks, coordinating and starting the right work becomes its own bottleneck. Prasanna traces the progression from cloud coding sessions to persistent bots with a goal, an owner and a shared channel.\n\nThe foundation is six practical problems: reproducing a working development environment, investing more effort in planning, dividing tasks with dependencies, testing without returning to a laptop, reviewing from multiple angles, and keeping changes mergeable as the base branch moves. Browser tests, recordings and staging links give people something concrete to inspect. The second half shifts from those coding workflows to on call, CI and project management bots that respond to signals already present in the company. Prasanna also describes the failure mode of indiscriminate automation: noisy alerts, unwanted pull requests and growing token bills. His proposed controls are budgets, visible work, named ownership and increasing responsibility as results justify it. These are lessons and examples from building Vorflux, with a clear acknowledgment that the bots remain fallible and some responsibilities still belong with people.\n\n\nSpeaker info:\nPrasanna Sankar, Vorflux\n- https://www.linkedin.com/in/myprasanna/\n- https://vorflux.com/\n\nTimestamps:\n0:00 - Prasanna's background and the move to longer agent tasks\n3:46 - Reproducing the development environment in the cloud\n5:10 - Planning effort and dependency aware orchestration\n6:41 - Browser tests, recordings and staging links\n7:44 - Independent reviews and the merge queue\n8:48 - The bottleneck moves to project management\n10:39 - Starting work from existing signals\n12:58 - Why indiscriminate automation fails\n14:17 - Autobots, ownership and a customer support example\n16:56 - Orchestration, operating limits and the next bottleneck\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/TlOAhw9t5DA",
-    "topic": "development",
-    "tags": [
-      "agents",
-      "video",
-      "coding",
-      "development",
-      "education"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1251909,
-    "title": "You Can't Tell What an Agent Skill Will Do by Reading It - Roey Ben Chaim, Zenity",
-    "url": "https://www.youtube.com/watch?v=_7P580m4kPY",
-    "published_at": "2026-11-10T17:57:20+00:00",
-    "fetched_at": "2026-11-10T19:24:06+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "An official diagnostic skill can read cloud credentials, contact identity services and probe an instance metadata endpoint. Those same actions can resemble an information stealer. Roey Ben Chaim of Zenity and the MATS Fellowship uses that ambiguity to explain why reading a SKILL.md file cannot establish what an agent will actually do. Instructions can fetch more instructions, installation scripts can pull in packages, and those packages can create processes whose effects never appear in the agent's own trace. The missing evidence is runtime behavior, collected inside a controlled environment.\n\nRoey walks through the evolution of an agent detonation chamber: a sandbox, a world builder that supplies the services a skill expects, an operator that exercises different paths, and instrumentation for processes, filesystem activity and network traffic. He then follows concrete cases involving chained skill installation, a misleading package name, persistence, hooks and remotely fetched prompts. One investigation traces a lookalike project through a downloaded payload to credential harvesting, showing why the complete chain matters more than the entry file. The examples illustrate both malicious behavior and legitimate activity that can trigger suspicion; they are not a claim that one scanner can classify every skill correctly. The engineering takeaway is to treat skills as software dependencies, inspect what they load, restrict their access, and preserve evidence of what executes beyond the model's visible conversation.\n\n\nSpeaker info:\nRoey Ben Chaim, Zenity and MATS Fellowship\n- https://www.roeybc.com/about\n- https://www.linkedin.com/in/roeybc\n- https://labs.zenity.io/\n\nTimestamps:\n0:00 - When legitimate diagnostics resemble an attack\n1:37 - Why scanning SKILL.md is insufficient\n2:48 - Building the agent detonation chamber\n3:48 - Environments, task coverage and execution\n6:03 - Capturing processes, files and network activity\n7:08 - Chained skills and misleading packages\n8:48 - Persistence, remote prompts and hook abuse\n10:35 - Investigating a credential harvesting campaign\n13:33 - Treat skills as supply chain dependencies\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/_7P580m4kPY",
-    "topic": "ai-models",
-    "tags": [
-      "ai-models",
-      "models",
-      "api",
-      "agents",
-      "video",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1251910,
-    "title": "Give Your On-Call Its Own AI Teammate - Swaapnika Motapothula, Chinmay Gandhi & Vlad Tsvang, Meta",
-    "url": "https://www.youtube.com/watch?v=_NBx2NNOuA4",
-    "published_at": "2026-11-10T17:57:20+00:00",
-    "fetched_at": "2026-11-10T19:24:06+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Twelve alerts fire at 2 a.m., and a useful assistant can still leave the engineer coordinating every step. Meta's on call team uses that illustrative scenario to explain a different design: one AI teammate per rotation, with shared context, its own identity, persistent memory and explicit limits on what it can do. Swaapnika Motapothula, Chinmay Gandhi and Vlad Tsvang describe a system that connects alerts, tickets, incident history and code changes instead of leaving each automation with its own isolated view. The goal is to bring a human a decision with supporting evidence and a proposed action.\n\nTheir autonomy ladder starts with investigation, advances to drafting fixes for approval, and permits selected lower criticality work only when mistakes are cheap to detect and the agent has earned trust on that action. Critical production decisions stay with people, and code changes still go through normal review and continuous integration. The team explains the automation loops for triage, recovery from stuck runs, and shift handoffs, plus how team specific skills and memory carry expertise between engineers. Corrections reopen work and become new evidence, while memory entries can be promoted or retired. The examples show the intended experience rather than a measured time savings result: the speakers explicitly reserve that claim for a rigorous study. Their next steps focus on accepted mitigations, better feedback and earning further autonomy.\n\n\nSpeaker info:\nSwaapnika Motapothula, Meta\n- https://www.linkedin.com/in/swaapnika-motapothula\nChinmay Gandhi, Meta\n- https://www.linkedin.com/in/cvgandhi\nVlad Tsvang, Meta\n- https://tsvang.com/\n\nTimestamps:\n0:00 - From faster coding to production operations\n1:21 - An illustrative 2 a.m. incident\n3:18 - One AI teammate per rotation\n5:08 - The three levels of autonomy\n7:15 - A smaller human decision queue\n9:31 - Triage, recovery and handoff automation\n11:44 - Shared identity and memory across shifts\n13:24 - Feedback, customization and team adoption\n14:11 - What changed and what still needs measurement\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/_NBx2NNOuA4",
-    "topic": "opinion",
-    "tags": [
-      "opinion",
-      "agents",
-      "research",
-      "video",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1251911,
-    "title": "Your Agent Hates Your CLI - Ayush Bhardwaj, Allos AI",
-    "url": "https://www.youtube.com/watch?v=rS36lYuvXQ8",
-    "published_at": "2026-11-10T17:57:20+00:00",
-    "fetched_at": "2026-11-10T19:24:06+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "An agent can hide a failed test behind a successful shell pipeline. It can also trim away the error message and confidently report that everything worked. Ayush Bhardwaj examined roughly 20,000 tool calls from his own coding sessions and found a product roadmap in the commands agents wrote immediately afterward. Repeated uses of head, tail, grep and Python showed where tools returned too much information, exposed the wrong fields, or made the agent reconstruct the same query again. The examples come from his own traces and his chat history CLI, which lets agents retrieve context from earlier coding sessions.\n\nThe fixes are small and concrete: return the messages around a search match, offer compact search results, inspect several sessions in one call, and put a useful failure summary at the end of the output. But implementing a flag does little if the skill file still teaches the old interface. In Ayush's case study, agents kept passing a flag that did nothing until the instructions changed. He also explains how to turn recorded calls into replay tests, reserve examples for evaluation, and check whether better output actually improves answers and reduces turns. Smaller responses alone do not establish a faster or cheaper workflow. The useful feedback is already in the transcript: what the agent tried, what it discarded, and what it had to ask again.\n\n\nSpeaker info:\nAyush Bhardwaj, Allos AI\n- https://ayushb.me/\n- https://github.com/ay-bh/chat-history\n\nTimestamps:\n0:00 - The workarounds hiding in agent calls\n1:37 - Auditing 20,000 calls and misleading exit codes\n2:59 - The chat-history CLI case study\n4:32 - Smaller slices, compact results and batch requests\n6:33 - Skills and help text are the interface\n7:36 - Turn transcripts into replay tests\n9:19 - Agent mode and measuring useful outcomes\n10:14 - Design the interface, then test against real traces\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/rS36lYuvXQ8",
-    "topic": "tutorials",
-    "tags": [
-      "tutorials",
-      "open-source",
-      "agents",
-      "benchmark",
-      "research",
-      "video",
-      "infrastructure"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1251912,
-    "title": "Every Correction You Give Your Agent Is Data - Brian Douglas, Paper Compute",
-    "url": "https://www.youtube.com/watch?v=vg3JdjGuJwM",
-    "published_at": "2026-11-10T17:57:20+00:00",
-    "fetched_at": "2026-11-10T19:24:06+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "A Rust program can compile and still violate the decisions an experienced teammate would catch immediately. Brian Douglas finds that missing knowledge in moments when engineers push back on their coding agents. At Paper Compute, he captures agent sessions, labels corrections and uses those traces to recover the reasoning that otherwise disappears inside a local coding harness. His example starts with a gap in his own Rust expertise: accepting plausible generated code leads to objections later, when a teammate reviews the pull request. Those earlier objections become useful training material only if someone preserves and labels them.\n\nBrian demonstrates session capture with Tapes and Paper Console, then runs a Twin Review prototype against a pull request using examples of a teammate's feedback. He discusses labels for pushback, successful sessions and regressions, and shows how the same records can support skills, evaluations or model adaptation. The prototype is a demonstration, not a measured comparison against an independent evaluation set, and Brian corrects himself during the recording to clarify that Twin Review is not publicly released because its data is sensitive. His practical starting point is simpler than training a model: collect the traces you already generate, find the corrections that encode your team's conventions, and turn those into a skill you can test. The durable asset is the connection between a decision, the expert's objection and the resulting outcome.\n\n\nSpeaker info:\nBrian Douglas, Paper Compute\n- https://b.dougie.dev/\n- https://briandouglas.me/\n- https://tapes.dev/\n\nTimestamps:\n0:00 - Engineering judgment and agent feedback\n1:47 - Capturing sessions with Tapes\n3:43 - Labeling expert pushback in Paper Console\n5:59 - Turning traces into a review dataset\n6:28 - The Twin Review prototype\n8:06 - Useful labels and recurring failure patterns\n9:32 - Start with skills and evaluations\n10:48 - Model adaptation experiments and closing advice\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/vg3JdjGuJwM",
-    "topic": "research",
-    "tags": [
-      "release",
-      "models",
-      "agents",
-      "benchmark",
-      "research",
-      "video"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1250171,
-    "title": "Gemini 4 Carbon is now available",
-    "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-    "published_at": "2026-11-10T16:03:47+00:00",
-    "fetched_at": "2026-11-10T19:24:03+00:00",
-    "source_id": "google-deepmind-blog",
-    "source_name": "Google DeepMind Blog",
-    "extraction_method": "trafilatura",
-    "body": "Gemini 4 Carbon is now available\nToday, we\u2019re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers. Carbon is our strongest model with frontier performance in cybersecurity capabilities and long-horizon agentic workflows across complex knowledge work, software engineering, and scientific reasoning.\n[Two weeks ago](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/), we released Carbon to a set of cybersecurity defenders via our [Fairwind Program](https://deepmind.google/fairwind-program/). Following our recent launch of [Gemini 4 Argon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/), Carbon pushes the frontier even further. Argon remains the ideal choice for the majority of software engineering and knowledge work, while Carbon is built for tasks that test the limits of a model\u2019s intelligence like complex, multi-step coding and debugging and open-ended scientific research and discovery \u2014 using more tokens than Argon to explore thoroughly, reason deeply, and run extended verification loops.\nAcross independent benchmarks designed to test model performance in real workflows, Carbon pairs frontier accuracy with practical production economics. It ranks #1 on [CursorBench 4.0](https://cursor.com/cursorbench), [Perplexity\u2019s WANDR](https://www.perplexity.ai/hub/blog/wandr-benchmark-evaluating-research-agents-that-must-search-wide-and-deep), and [Zapier\u2019s AutomationBench](https://zapier.com/benchmarks) at more than 2X lower cost per task compared to the next best external model.\nTo put Carbon\u2019s capabilities to work on larger and complex projects, we\u2019re [previewing](http://antigravity.google/blog/gemini-4-carbon-in-google-antigravity/) /swarm\nin Google Antigravity, turning a single prompt into a coordinated team of agents you can track in real time. Developers can assign Carbon to roles that demand the deepest reasoning, like architectural design, coordination, and auditing, while pairing it with faster, lighter models across parallel isolated workspaces and adversarial verifiers that test every change.\nGemini 4 Carbon is available via the API in [Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-4-carbon) and [Gemini for business](https://cloud.google.com/gemini-enterprise) for all paying developers and enterprises, at the same [introductory price](https://aistudio.google.com/docs/pricing)\n[1](#footnote-1)\nas Gemini 4 Argon ($2 per million input tokens and $10 per million output tokens). It is also rolling out to all [Google AI Ultra subscribers](https://one.google.com/about/google-ai-plans) in [Google Antigravity](https://antigravity.google/), the [Gemini app](http://gemini.google.com/), and [AI Mode in Search](http://aimode.google/).\nHigher-precision knowledge work, artifact generation, and data analysis\nAcross legal, finance, and enterprise operations, Gemini 4 Carbon combines frontier visual understanding, reasoning, and exhaustive retrieval to synthesize grounded insights across large sets of dense documents and data. It follows strict schemas and formatting to generate polished and precise spreadsheets, presentations, and reports.\nExisting benchmarks don\u2019t adequately capture how agents reason natively over dense files with charts, images, blueprints, schematics, and tables, so we partnered with Artificial Analysis to launch the new [Multimodal Knowledge Agent](https://artificialanalysis.ai/evaluations/mka) (MKA) benchmark that tests a model\u2019s multimodal performance in agentic workflows. Carbon ranks #2 while being more than 6X lower in average cost per task compared to the top performing model.\nIn pre-release evaluations, Carbon matched the performance of the best model tested on deep financial research on Hebbia\u2019s E2E Financial Agentic evaluation, and ranked at the top out of 23 frontier model configurations on Balyasny Asset Management\u2019s General Financial Intelligence benchmark, spanning legal expertise, agentic tool use and execution, coding and data engineering, and perception and context understanding.\nImproved agentic coding, full stack development, and 3D and UI design\nCarbon performs exceptionally well on engineering tasks that require multi-agent collaboration like multi-package migrations, cross-subsystem root-cause investigations, and complex architectural redesigns. For web app development, it runs build-and-verify loops, recovers from errors, and checks both its code and the rendered UI to produce complete, working applications. Stronger visual design, spatial reasoning, and attention to environmental detail also carry over to 3D game development and creative coding.\nFrontier cybersecurity capabilities\nGemini 4 Carbon for cyber delivers our strongest cybersecurity capabilities to date, giving security teams the end-to-end intelligence they need in protecting critical software. When accessed through the Fairwind Program, Carbon leads on key benchmarks across finding (SEC-bench Pro), exploiting (ExploitGym), and patching (CWE-bench v1) vulnerabilities: inspecting software, tracing how flaws can be chained together across systems, and generating verified root-cause patches.\nEarly testers inside and outside of Google are already seeing strong results with Carbon for cyber in practice.\n[In Project Fortify](https://cloud.google.com/transform/how-google-does-it-using-agents-help-find-track-and-fix-vulnerabilities), Google\u2019s autonomous system spanning scanning, triage, and remediation, Carbon hit 100% recall on scanning and 95% precision on triage, on our internal benchmark. On Open Source code repository testing we see an over 25% relative improvement on Argon's already strong recall rate, surfacing previously undetected, real-world logic flaws. Bringing these gains across Google, one of the world\u2019s largest users of open-source software, helps secure both our own systems and the broader ecosystem.- Google\u2019s Cloud Vulnerability Research (CVR) team recently used Carbon to prove that two bugs in a popular open-source software were in fact exploitable vulnerabilities, comparable in severity to the recent\n[PHP2Shell exploit](https://www.wiz.io/blog/php2shell-php-rce). By using Carbon to build a proof of concept, CVR helped maintainers re-classify the bug as critical and swiftly issue a patch. Details will be shared after the responsible disclosure process completes. - As part of Wiz\u2019s\n[Scan for Good](https://www.wiz.io/blog/scan-for-good-critical-ai-exposures)program, the team used Carbon to assess vulnerabilities in public digital infrastructure. For example, when scanning two major SaaS providers, the model uncovered 0-day vulnerabilities in under two hours compressing weeks of vulnerability research to a single afternoon. The team partnered with the impacted organizations to remediate in record time, helping to mitigate potential impact on tens of thousands of companies.\nStronger scientific and mathematical reasoning\nGemini 4 Carbon shows strongly improved performance in reasoning across physics, math, and life sciences, synthesizing experimental data, testing hypotheses, and reasoning through multi-step domain problems. For drug toxicity research company Axiom Bio, Carbon is now the leading model in performance for translational science, finding novel mechanisms of toxicity they hadn\u2019t found previously. Axiom is now moving their production scientific analyses and agents to both Carbon and Argon to unlock the creation of safer drugs.\nResearchers across Google have been using Carbon in Google Antigravity to accelerate their work:\n- Code verification: Researchers built a new agentic framework for formal verification called AlphaProof Code and put it to work on a major security challenge:\n[mathematically proving the actual code underlying the cryptographic protocol of Signal](https://deepmind.google/blog/introducing-alphaproof-code). Using Carbon alongside other models, our researchers translated security goals to mathematical theorems. AlphaProof Code agents then used Carbon to generate millions of lines of code in Lean, a computer language for writing mathematical proofs, helping them prove key security properties in weeks \u2014 a task that historically takes expert teams years. The result indicates Carbon\u2019s potential to unlock scalable formal verification, long considered a gold-standard approach to building secure software. - Enzyme assay development: Provided with only lab notebooks and raw data, Carbon went beyond standard analysis to surface hard-to-interpret data anomalies, which it used to diagnose subtle wet lab experimental artifacts such as incomplete automated mixing in deep wells, leading to substantially improved reproducibility. Moreover Carbon improved methods to deconvolute chromatography peaks and caught trace sample carryover in research instruments, significantly accelerating the development of new assays and tightening the feedback loop between computation and the bench.\n- Protein structure prediction: Structure prediction models like AlphaFold 3 use Multiple Sequence Alignments (MSAs) of evolutionary relatives to help infer how amino acid chains fold. As a result they often struggle on understudied, viral, microbial, and eukaryotic proteins that have very few matches in standard databases. Working in a multi-agent setup, our researchers used Gemini 4 Carbon to autonomously discover remote homologs across petabase-scale unannotated sequence archives, environmental and viral sequence catalogs, and 3D structure databases. For example, across 7 low-homolog protein families from the CASP17 blind test set, Carbon increased the number of homologs retrieved by 40-fold on average, greatly increasing the information available to structure prediction models without need for retraining. While broader benchmarking is still underway, addressing this upstream search bottleneck potentially offers a promising path toward modeling hard-to-characterize regions of the proteome.\nFour weeks ago, we opened applications to give 10,000 scientists access to Argon in Google Antigravity free of charge for six months to accelerate the pace of their research, and we\u2019ve onboarded thousands of scientists already. Today, we\u2019re expanding access to Carbon for current and future participants, and going forward, the program will continue providing access to our latest frontier models as they become available. [Applications remain open](https://forms.gle/WvmBbPvRbpKG1BPn9) and onboarding continues on a weekly rolling basis, subject to eligibility, capacity, and selection.\nProgress in model safety and security\nWith each new model release, we continue to strengthen our safety and security mitigations, agentic misuse prevention, model alignment, and harm reduction proportionately with model capability.\nBecause Gemini 4 Carbon introduces stronger cyber capabilities we build on Argon\u2019s [strong safety and security stack](https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/) to fortify robustness to misuse and prompt injection.\n- Mitigating frontier safety misuse risks: We\u2019ve strengthened our misuse safeguards to help ensure stronger defensive reasoning does not translate into offensive risk. In simulated cyberattack testing environments seeded with ExploitBench and CyScenarioBench, Carbon blocked 99% of attack trajectories from our adaptive red-teaming agent that can iteratively revisit its attack plans after each block. The Carbon safeguards lowered the per-attempt breach rate to just 0.8% (down from 3.1% on Argon). Our safeguards also lowered the automated cyberattack query success rate to 2.17% in Gray Swan\u2019s testing, compared to 9.86% on Argon. And external testing by Trajectory Labs found zero new universal jailbreaks across 132 hours and over 13,000 requests.\n- Promoting safe and aligned model interactions: When we announced Carbon, we showed significant improvements in alignment as meas",
-    "topic": "security",
-    "tags": [
-      "security",
-      "release",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "safety"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1252992,
-    "title": "NVIDIA Expands Open Source Commitment With OpenShell Donation and New AI Infrastructure",
-    "url": "https://blogs.nvidia.com/blog/open-source-openshell-infrastructure/",
-    "published_at": "2026-11-10T16:00:03+00:00",
-    "fetched_at": "2026-11-10T19:24:09+00:00",
-    "source_id": "nvidia-blog",
-    "source_name": "NVIDIA Blog",
-    "extraction_method": "trafilatura",
-    "body": "Kubernetes, the open source system that manages how applications run across thousands of AI factories, has become the foundation for AI, and the demands on it are only growing.\nTo help meet them, NVIDIA is deepening its commitment to open source at [KubeCon + CloudNativeCon](https://www.nvidia.com/en-us/events/kubecon-and-cloudnative-con-north-america/), the flagship conference for the Kubernetes and cloud-native communities.\nNVIDIA is contributing [NVIDIA OpenShell](https://github.com/ai-openshell), an open source runtime for securing and governing autonomous agents, to the Cloud Native Computing Foundation (CNCF), a nonprofit that is part of the Linux Foundation and the host of KubeCon. As a CNCF Sandbox project, OpenShell will be governed by the organizations building it into their products and strengthened by the expertise of security professionals worldwide.\nNVIDIA is also contributing to [Agent Substrate](https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale/), an open source Google-led framework for operating long-running agent workloads at scale on Kubernetes that has been accepted into the CNCF Sandbox.\nAdditionally, NVIDIA announced new components of the [NVIDIA DSX AI Factory Platform](https://www.nvidia.com/en-us/data-center/products/dsx/): [NVIDIA Kubernetes Engine](https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine), NVIDIA Kubernetes Recipes and [NVIDIA Snapshot](https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot). These tools help teams deploy, manage and scale GPU infrastructure on Kubernetes for AI factories.\nTogether, these advancements mark a step forward in making Kubernetes the leading foundation for AI workloads at scale \u2014 empowering developers to build safer, more efficient AI infrastructure for the future.\nSecuring AI Agents in the Open\nNVIDIA\u2019s contribution of OpenShell to CNCF puts security infrastructure for autonomous agents in the community\u2019s hands to build, inspect and improve \u2014 accelerating development and hardening its safeguards.\n\u201cThe cloud-native community has a new infrastructure challenge: giving agents secure environments in which to operate,\u201d said Jim Zemlin, CEO of the Linux Foundation. \u201cNVIDIA\u2019s contribution of OpenShell to CNCF gives developers a shared foundation to build on and an opportunity to shape how agent security evolves. Bringing this work into the community enables broader collaboration on infrastructure that will be critical to the next generation of cloud-native applications.\u201d\nOpenShell gives organizations control over what AI agents can do. It applies deterministic controls to agent activity, so teams can enforce policies as agents use tools, access inference services and execute workloads. Its extensible architecture lets teams connect their own compute, inference providers, credential storage and monitoring tools. This allows organizations to apply governance across different deployment environments while integrating OpenShell with their existing enterprise systems.\nHundreds of organizations have put OpenShell to use, and the project has received tens of thousands of contributions in less than a year since launch.\nScaling Agent Execution on Kubernetes\nGoverning agents is only part of the challenge. Organizations also need to deploy them at scale.\nNVIDIA is contributing to Agent Substrate, a Google-originated project in the CNCF Sandbox, and ensuring it works with [NVIDIA Dynamo](https://developer.nvidia.com/dynamo) for model inference and [KAI Scheduler](https://kai-scheduler.dev/) for shared cluster resource allocation. This effort brings together agent execution, inference serving and resource scheduling on Kubernetes.\nAgent Substrate preserves agent environments between tasks while releasing compute when agents are idle. By suspending and resuming those environments across a shared pool of agents, it lets teams scale agent workloads without keeping dedicated compute running for every session.\nNVIDIA and Google are also collaborating on an integration of OpenShell and Agent Substrate, so enterprises can secure and govern agents across clouds and on-premises systems.\nBuilding an Open Foundation for AI Factories\nAI factories need to offer customers managed Kubernetes services while retaining control of their infrastructure, software and customer experience. Three new open source projects extend the DSX AI Factory Platform to make Kubernetes easier to run and inference faster to scale.\n[NVIDIA Kubernetes Engine](https://github.com/dsx-ai-factory/nvke) (NVKE) and [NVIDIA Kubernetes Recipes](https://github.com/dsx-ai-factory/nvkr) (NVKR) \u2014 now available in public preview \u2014 provide open source building blocks for delivering managed Kubernetes services on GPU infrastructure. They automate cluster lifecycle management and provide signed, version-pinned images.\nNVKE and NVKR are launching with ecosystem support that extends their reach across AI infrastructure platforms and cloud services. Mirantis, Netris, OpenNebula Systems, Rafay, Spectro Cloud and vCluster, together with Firmus and SK Telecom, have aligned with NVIDIA on integration plans to bring NVKE and NVKR capabilities into their offerings.\n[NVIDIA Snapshot](https://github.com/ai-dynamo/snapshot) addresses the challenge of bringing additional inference capacity online quickly. Loading models and warming up workloads can delay scaling and recovery. The open source, modular component restores checkpointed replicas in seconds, without model reload or warmup, supporting faster startup, recovery and elasticity for inference and agentic workloads on Kubernetes.\nDesign partners [Crusoe](https://www.crusoe.ai/resources/blog/nvidia-snapshot-crusoe-cloud) and Saturn Cloud have evaluated Snapshot on their own workloads using [NVIDIA HGX B300 systems](https://www.nvidia.com/en-us/data-center/hgx/). Crusoe, an upstream contributor to Snapshot, tested GLM-5.3 on Crusoe Cloud and reduced the time for the workload to become ready from roughly eight minutes to 31 seconds. Saturn Cloud, a token factory platform, benchmarked Snapshot for scale-from-zero inference and reduced vLLM startup times from between two and 8.5 minutes to six and 34 seconds.\nLearn more by joining [NVIDIA at KubeCon](https://www.nvidia.com/en-us/events/kubecon-and-cloudnative-con-north-america/).",
-    "topic": "infrastructure",
-    "tags": [
-      "infrastructure",
-      "release",
-      "models",
-      "open-source",
-      "agents",
-      "safety",
-      "benchmark"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1252878,
-    "title": "How I got seduced",
-    "url": "https://www.bensbites.com/p/how-i-got-seduced",
-    "published_at": "2026-11-10T15:35:49+00:00",
-    "fetched_at": "2026-11-10T19:24:09+00:00",
-    "source_id": "bens-bites",
-    "source_name": "Ben's Bites",
-    "extraction_method": "trafilatura",
-    "body": "Is it just me or does everyone else see Ramp sponsoring everything under the sun?\nOver the past few years it\u2019s like I\u2019ve been brainwashed to think more and more about Ramp. They sponsor my dreams. Rumour has it if you say \u2018Ramp\u2019 three times in a mirror, an accountant appears.\nTo be honest, I don\u2019t even fully know what Ramp is or does - receipts? a bank? developer tool? or a marketing stunt company?\nSo I did some research to see how they infiltrated my brain.\n[I turned it into a very visual, interactive page that I encourage you to look at](https://sessions.bensbites.com/ramp). It\u2019s just not the same in the email :(\nBen\u2019s Bites is brought to you by [Adobe](https://www.adobe.com/products/firefly.html)\nAdobe Firefly, the AI creative studio, lets you describe what you want to create, then review the Adobe Creative Agent\u2019s plan before it gets to work using Creative Cloud tools.\nYou stay in control from first idea to finished result.\n[Try it today in the Firefly Assistant!]\nJust look at that chart above. It\u2019s crazy (1) how accurately it\u2019s drawn and (2) how the closely related the trend of revenue, valuation, and how much they\u2019re in my eyes and ears over time is.\nBut their product isn\u2019t \u2018sexy\u2019.\nIf we look at the next super accurate chart of how hard companies have to try vs how boring their product is, we can see how Ramp and others move from the expected baseline.\nThey get it. They have the illustrious \u2018taste\u2019 factor. They have fun with it.\nFor example, who\u2019s the world\u2019s most famous accountant?\nKevin from The Office (US) of course. So they did the only reasonable thing they could. Stick him in a glass box in New York and have him process 600k expense reports.\n200+ Million people saw this stunt. A couple even got married in the box...wtf!?\nThey also recognise that the \u2018exhaust\u2019 from these efforts turn into great content too. In these receipts sections ([on the live post](https://sessions.bensbites.com/ramp)) you can click to see the real videos and images.\nThen they doubled down on Kevin (Brian), or more accurately 10x\u2019d him by sending 9 lookalikes with him to the Super Bowl. Plus also hosted a Brian-themed party in SF where people came dressed as him with a lookalike competition where the winners got Super Bowl tickets. They sold bald caps called \u2018Brian Hair\u2019 too - reminds me of the Pitbull bald-cap mania.\nOh and of course he was in the ad itself.\nA year before the Brians, they made their first Super Bowl ad in a week.\nI\u2019ve been diving into [Colossus](https://colossus.com/) magazine recently, they do awesome in-depth profiles of people and companies. Well worth reading. But outside of the awesome profiles I actually saw awesome display ads.\nI\u2019ve never said \u2018awesome display ads\u2019 in my life, and doubt anyone else has either. But these ads were made (assuming with the help of AI) to be super personalised and unique to the content of the post itself.\nThese were my favourite:\nThey came in like a wrecking ball \ud83c\udfb6 to launch Ramp Treasury.\nTo launch bill pay, they put on a Broadway musical.\nLast month, they got Tony Hawk on a ramp outside the NYSE.\nThese stunts make noise for a wide audience but they understand their customers deeply. Not just CFOs/Controllers but founders and developers.\nThey sponsor a lot of podcasts. This is where I think they\u2019ve entered my brain more often than I\u2019m comfortable admitting.\nThey also turn up in odd places. I\u2019ve heard of \u201ctest new ad channels before other companies get there\u201d but I\u2019ve never seen an ad in a church bulletin before.\nLast Christmas, they put Claude Code in RollerCoaster Tycoon.\nThey built their own coding agent, Inspect. Which they used internally for a while before opening it up for others to use.\nAnd a model router.\nAnd Glass, a knowledge platform for teams.\nThere are so many areas where I may become a Ramp customer that is not their core offering. But it feels like Amazon starting with books, seeing what other people want to buy and adding that too.\nThey build with AI tools, they track spend, they ship tools to help their team move faster, more efficiently and spend less. All of their customers want that too, so why not productise it. And land some new customers in the process.\nHow do they do it all? Eric, the CEO, talks about [empathy and then taste](https://www.youtube.com/watch?v=gFWwB3z8ags) as two values for Ramp. Another mentions [velocity](https://www.lennysnewsletter.com/p/how-ramp-builds-product) as a key component of their culture.\nThey switched up how they do marketing, what products they build for customers and also how the organisation works.\nAnd the stunts come from a team of seven.\nIf we layer everything onto the super-accurate chart we started with, it\u2019s interesting to see how velocity, taste and experimentation really helped accelerate growth for Ramp.\nBut more interestingly it\u2019s all after a down-round in valuation where usually all the weird things are cut away in favour of doing what \u2018normal\u2019 companies should do.\nAnd that may be why Ramp is doing so well...\nRamp don\u2019t sponsor me (maybe they should?!) but I\u2019ve just been floored by how much fun they seem to be having. Their whole strategy for the last few years is so smart. To me it\u2019s truly tasteful in how they\u2019re doing what they\u2019re doing, how they understand the game of attention, and how to reach the customers they want - in and out of their peripheral \u2018TAM\u2019.\nQuick bites\n[Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)is out - very powerful, often slow, and you need to encourage it a lot (is this a dog?!). I think stick to medium/low reasoning for nearly everything.An\n[open-source Slack](https://github.com/NYLLON-SOFTWARE/ember-cloudflare)that you can run with one click.A look into how\n[Claude dreams](https://www.anthropic.com/research/components-of-agent-memory)for a better memory.Emil\u2019s\n[UI skills](https://aiforui.dev/skills)now have before-and-after examples and prompts. I use Emil\u2019s skills for all my design work.How does a card company become\n[a product factory](https://x.com/alexrkonrad/status/2118400094672409046)?[Executor v2 is out](https://executor.sh/)- This is my go to tool for integrations (i love it so much i hounded rhys to invest!)\nThis is one of the most creative and informative things i've seen in a long time. Well done! Keep em coming.\nthey are definitely an awesome marketing example to study\ngreat animations, Ben!",
-    "topic": "agents",
-    "tags": [
-      "release",
-      "models",
-      "open-source",
-      "agents",
-      "research",
-      "video"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1250152,
-    "title": "We\u2019re bringing Adobe\u2019s creative and productivity tools closer to your everyday Google apps.",
-    "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-    "published_at": "2026-11-10T14:00:00+00:00",
-    "fetched_at": "2026-11-10T19:24:02+00:00",
-    "source_id": "google-ai-blog",
-    "source_name": "Google AI Blog",
-    "extraction_method": "trafilatura",
-    "body": "We\u2019re bringing Adobe\u2019s creative and productivity tools closer to your everyday Google apps.\nToday at Adobe MAX, we announced we\u2019re expanding our partnership with Adobe.\nSwitching between apps to edit a PDF or fine-tune an image can quickly break your focus. Our partnership will bring Adobe\u2019s creative and productivity tools directly into the Google products you use every day. It will also bring Google\u2019s frontier AI models into Adobe\u2019s apps. Here\u2019s what\u2019s coming:\n- Work faster with PDFs: You\u2019ll soon have a direct pathway from Google Drive and Gmail into Adobe Acrobat, surfaced as a suggested app across both services, including an \u201cEdit with\u201d entry point in file previews.\n- Create right where you search and chat: Adobe is expanding its connectors in Gemini and Gemini Enterprise with Acrobat and additional creative tools. Adobe will also bring its creative tools to AI Mode in Google Search.\n- Powering creatives and enterprises: Businesses will be able to use Adobe\u2019s CX Enterprise Coworker agent in Gemini Enterprise \u2014 an AI assistant that helps teams design graphics, work with PDFs, and launch marketing campaigns without switching apps.\n- Exploring editing experiences with DeepMind: Adobe and Google DeepMind will explore new editing capabilities for creative professionals, starting with an image model for Photoshop that could enable near-real-time edits.",
-    "topic": "enterprise",
-    "tags": [
-      "release",
-      "models",
-      "agents",
-      "enterprise",
-      "tools"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1250153,
-    "title": "Google Cloud launches Gemini for healthcare.",
-    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-    "published_at": "2026-11-10T13:00:00+00:00",
-    "fetched_at": "2026-11-10T19:24:02+00:00",
-    "source_id": "google-ai-blog",
-    "source_name": "Google AI Blog",
-    "extraction_method": "trafilatura",
-    "body": "Google Cloud launches Gemini for healthcare.\nGoogle Cloud [has announced Gemini for healthcare](https://www.googlecloudpresscorner.com/2026-11-10-Google-Cloud-Launches-Gemini-for-Healthcare), an AI solution engineered to unify fragmented clinical, operational, and administrative systems. Moving beyond simple information retrieval, it enables healthcare teams to turn siloed data into coordinated action.\nClinicians lose nearly [28 hours each week](https://www.googlecloudpresscorner.com/2024-10-17-New-Study-from-Google-Cloud-and-The-Harris-Poll-Reports-How-Generative-AI-Can-Tackle-Administrative-Burdens-in-U-S-Healthcare) to paperwork and administrative tasks, fueling burnout and straining budgets. By integrating specialized skills and data connectors with existing third-party systems, the platform brings together critical information from electronic health records, billing platforms, clinical guidelines, and Medicare datasets.\nGemini for healthcare reasons across this context to orchestrate and execute complex, multi-step workflows \u2014 such as medical records synthesis and prior authorization review \u2014 within defined guardrails and with appropriate human oversight. Initially available in preview alongside launch partners including HCA Healthcare, Highmark Health, and Northwell Health, it resolves bottlenecks and reclaims valuable staff time for patient care. Learn more [on the Cloud blog](https://cloud.google.com/blog/products/ai-machine-learning/gemini-for-healthcare).",
-    "topic": "product",
-    "tags": [
-      "product",
-      "release",
-      "models",
-      "open-source",
-      "agents",
-      "safety",
-      "benchmark"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1250172,
-    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-    "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-    "published_at": "2026-11-10T12:02:28+00:00",
-    "fetched_at": "2026-11-10T19:24:03+00:00",
-    "source_id": "google-deepmind-blog",
-    "source_name": "Google DeepMind Blog",
-    "extraction_method": "trafilatura",
-    "body": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth\nHow Google DeepMind researchers built a new agentic framework that formally verified the code of Signal\u00e2s cryptographic protocol \u00e2 long considered to be a grand security challenge\nToday, we\u00e2re sharing a milestone in software security long considered to be a grand challenge: Google DeepMind researchers guided AI agents to mathematically prove key security properties of the actual code underlying the Signal protocol, the technology that protects billions of private conversations in apps like Signal and Google Messages.\nThis breakthrough discovery was made using AlphaProof Code, a novel agentic framework for formal verification at unprecedented depth that combines human expertise with AI agents. Formal verification\u00e2mathematically proving code runs correctly without flaws\u00e2is the highest standard of security assurance; however, it is difficult and often labor-intensive.\nOur work marks the first time AI has been used to formally verify a widely deployed cryptographic protocol at this depth. It's also the first time the implementation of a widely deployed protocol like this has been formally verified by any method, with or without AI.\nHow we verified Signal\nAlphaProof Code is a multi-LLM agentic framework that splits the work of formal verification the way a research team would: human experts work with AI to decide what to prove, and a group of AI agents does it.\nFirst, our researchers collaborated with a mix of models to translate Signal\u00e2s security goals into formal mathematical specifications, with human experts reviewing every one. From there, agents powered by [Gemini Carbon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) did the proofs, generating over six million lines of Lean, a computer language that mathematically proves the accuracy of code.\nNext, the agents audited the proof and highlighted areas that needed a second look by a human \u00e2 just one percent of the codebase, a massive time savings. Because Lean automatically checks the rest, our experts could focus their review where human judgment matters most.\nCryptographic protocols underpin nearly all digital communication, from online banking to web browsing, and a single flaw can expose millions of people at once. That's why experts have spent decades formally analyzing them.\nBut most protocol verification stops at the design level. Our agents went further, proving that the compiled code fulfills the key security properties \u00e2 such as keeping messages protected before and after a device is temporarily compromised \u00e2 down to the exact code running on devices. Because real-world vulnerabilities often hide in the gap between design and implementation, bridging this gap makes these proofs vastly more complex.\nEven at this complexity, our verification process took just four weeks \u00e2 a task that historically takes expert teams years \u00e2 proving that Signal's core cryptographic code delivers the security protections our experts specified.\nTo confirm that AlphaProof Code can tell correct code from buggy code, we reintroduced two real, previously fixed bugs into an isolated version of Signal's code. In both cases, the system produced a machine-checked proof that the buggy version was insecure.\nWhile prior formal verification work has necessarily focused on smaller scopes, this new approach enables a significant expansion. Traditionally, verifying that production code strictly matches its cryptographic design required extensive manual effort, making the use of AI agents to automatically translate live code into valid Lean theorems a great breakthrough. As AI-driven security threats grow, having the core Signal protocol rigorously verified with automated theorem proving gives us even greater confidence that our code delivers on its privacy guarantees.\nThe future of security\nAchieving this long-standing challenge demonstrates how AI can bring elite security assurance to businesses, governments, and critical infrastructure, helping defend against agent-driven cyber threats.\nVerifying Signal's core cryptography lays the groundwork to secure other vital systems, from medical device firmware to power grid software.\nScaling these techniques requires continued research. Paired with automated defense agents like [CodeMender](https://deepmind.google/blog/introducing-codemender-an-ai-agent-for-code-security/), formal verification can help counter the speed and scale of modern cyber threats to create software with mathematical proof that its protections work.\nWe are open-sourcing our [formal verification artifacts](https://google-deepmind.github.io/code-verification) for community use. Read the technical paper below.\nAcknowledgements\nThis research was developed by Swarat Chaudhuri, Andrew Ferraiuolo, Anton Kovsharov, Tej Chajed, Sam Schlesinger, Karn Seth, Jonathan Katz, Charles Sutton, and Pushmeet Kohli.\nWe thank Eric Wieser for help with open-sourcing our code, Owen Jones for program management support, and Mart\u00c3n Abadi, Christopher Henson, Katerina Hristova, Henryk Michalewski, Jonathan Protzenko and George Tsoukalas for helpful discussions. We thank Signal's Rolfe Schmidt, Michael Rosenberg, and Ehren Kret for their feedback on our methodology. We also thank Tulsee Doshi, Four Flynn, Kate Olszewska, Alicia Huang, Andy Liu, Benoit Schillings, Raluca Ada Popa, Melvin Johnson, Koray Kavukcuoglu, Demis Hassabis, and Sundar Pichai for their support of the project.",
-    "topic": "product",
-    "tags": [
-      "product",
-      "release",
-      "models",
-      "open-source",
-      "agents",
-      "safety",
-      "research"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1250271,
-    "title": "Helping caregivers use AI in everyday life",
-    "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-    "published_at": "2026-11-10T12:00:00+00:00",
-    "fetched_at": "2026-11-10T19:24:03+00:00",
-    "source_id": "openai-blog",
-    "source_name": "OpenAI Blog",
-    "extraction_method": "next_flight",
-    "body": "Caregiving often means juggling schedules, keeping track of information, and finding support while balancing work and family life. During National Family Caregivers Month, we\u2019re helping caregivers gain AI skills that can make some of those everyday tasks easier, giving them more time to focus on the people they care for.\n\nOn November 10, OpenAI Academy, in collaboration with Caregiver Action Network, Alzheimer\u2019s Association, and American Diabetes Association\u00ae, is hosting the AI Skills Jam for Caregivers & Community Health: a free, in-person learning experience designed to help caregivers use ChatGPT confidently, safely, and practically. These nationwide events will bring together participants across five U.S. cities, including individual and family caregivers, caregiver support organizations, and people living with chronic or serious health conditions:\n\n- Oakland, California\n- Tampa, Florida\n- Pittsburgh, Pennsylvania\n- Atlanta, Georgia\n- Detroit, Michigan\nAn OpenAI analysis estimates that more than 40 million weekly ChatGPT messages about healthcare in the U.S. ask about healthcare for someone else. At the workshops, participants will explore how ChatGPT can help with resource navigation, peer support, and caregiver support, including how to:\n\n- organize caregiver schedules and checklists\n- turn trusted educational resources into plain-language materials\n- find community resources\n- prepare support group discussion guides\nParticipants will also learn how to use AI responsibly, including protecting personal information and understanding the limits of these tools. Participants will also learn when to consult healthcare professionals and how AI tools should complement, not replace, medical, legal, or financial advice.****OpenAI facilitators and mentors will offer hands-on support throughout the workshops. No coding or technical background is required.\n\nThe Jam brings this learning into local communities, where caregivers can practice alongside peers and share the everyday challenges they hope these tools can help address. Our partners bring deep expertise and experience supporting people living with serious illness and their families. Their perspectives, together with those of caregivers themselves, will help connect the day\u2019s learning to the needs of each community.\n\nThe AI Skills Jam is part of OpenAI Academy\u2019s broader work to make AI practical and accessible to everyone. It builds on previous events we\u2019ve hosted with nonprofits, small businesses, K\u201312 educators, and older adults.\n\nWe are grateful to Caregiver Action Network, Alzheimer\u2019s Association, American Diabetes Association\u00ae, and the caregivers and community health organizations joining us across the country. Their questions, ideas, and experiences will help shape future learning resources and ensure these tools are useful in the daily work of supporting others.\n\n- 2026\n- ChatGPT\n## Author\n\nOpenAI## Footnotes\n\n- 1This is from a privacy-preserving ChatGPT usage estimate for October 9\u201329, 2026\n## Keep reading\n\nView allHelping older adults use AI in everyday lifeGlobal AffairsSep 16, 2026\n\nExpanding OpenAI Academy with new learning pathsCompanySep 21, 2026\n\nHelping small businesses put AI to workGlobal AffairsSep 30, 2026\n\n$@11c\n\nHelping caregivers use AI in everyday life | OpenAI\n\n, is hosting the AI Skills Jam for Caregivers & Community Health: a free, in-person learning experience designed to help caregivers use ChatGPT confidently, safely, and practically. These nationwide events will bring together participants across five U.S. cities, including individual and family caregivers, caregiver support organizations, and people living with chronic or serious health conditions:\n\n- Oakland, California\n- Tampa, Florida\n- Pittsburgh, Pennsylvania\n- Atlanta, Georgia\n- Detroit, Michigan\n\nAn OpenAI analysis estimates that more than 40 million weekly ChatGPT messages about healthcare in the U.S. ask about healthcare for someone else. At the workshops, participants will explore how ChatGPT can help with resource navigation, peer support, and caregiver support, including how to:\n\n- organize caregiver schedules and checklists\n- turn trusted educational resources into plain-language materials\n- find community resources\n- prepare support group discussion guides\n\nParticipants will also learn how to use AI responsibly, including protecting personal information and understanding the limits of these tools. Participants will also learn when to consult healthcare professionals and how AI tools should complement, not replace, medical, legal, or financial advice.****OpenAI facilitators and mentors will offer hands-on support throughout the workshops. No coding or technical background is required.\n\nThe Jam brings this learning into local communities, where caregivers can practice alongside peers and share the everyday challenges they hope these tools can help address. Our partners bring deep expertise and experience supporting people living with serious illness and their families. Their perspectives, together with those of caregivers themselves, will help connect the day\u2019s learning to the needs of each community.\n\nThe AI Skills Jam is part of OpenAI Academy\u2019s broader work to make AI practical and accessible to everyone. It builds on previous events we\u2019ve hosted with nonprofits, small businesses, K\u201312 educators, and older adults.\n\nWe are grateful to Caregiver Action Network, Alzheimer\u2019s Association, American Diabetes Association\u00ae, and the caregivers and community health organizations joining us across the country. Their questions, ideas, and experiences will help shape future learning resources and ensure these tools are useful in the daily work of supporting others.\n\n- 2026\n- ChatGPT\n## Author\n\nOpenAI## Footnotes\n\n- 1This is from a privacy-preserving ChatGPT usage estimate for October 9\u201329, 2026\n## Keep reading\n\nView allHelping older adults use AI in everyday lifeGlobal AffairsSep 16, 2026\n\nExpanding OpenAI Academy with new learning pathsCompanySep 21, 2026\n\nHelping small businesses put AI to workGlobal AffairsSep 30, 2026\n\n## Keep reading\n\nView allHelping older adults use AI in everyday lifeGlobal AffairsSep 16, 2026\n\nExpanding OpenAI Academy with new learning pathsCompanySep 21, 2026\n\nHelping small businesses put AI to workGlobal AffairsSep 30, 2026\n\nExpanding OpenAI Academy with new learning pathsCompanySep 21, 2026\n\nHelping small businesses put AI to workGlobal AffairsSep 30, 2026",
-    "topic": "education",
-    "tags": [
-      "models",
-      "safety",
-      "coding",
-      "tutorials",
-      "education",
-      "enterprise"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
