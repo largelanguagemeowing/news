@@ -1,8 +1,105 @@
 [
   {
+    "run_id": "95fa340fdbf1",
+    "started_at": "2026-12-08T16:08:18+00:00",
+    "ended_at": "2026-12-08T16:08:36+00:00",
+    "status": "success",
+    "error_message": null,
+    "github_run_id": "48101988980",
+    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/48101988980",
+    "stage_stats": [
+      {
+        "stage_name": "enrich",
+        "started_at": "2026-12-08T16:08:18+00:00",
+        "ended_at": "2026-12-08T16:08:36+00:00",
+        "status": "success",
+        "metrics": {
+          "attempted": 16,
+          "enriched": 15,
+          "updated": 15,
+          "unchanged": 1,
+          "misses": 0,
+          "markdown_new_used": 0,
+          "markdown_new_rate_limited": false,
+          "stopped_early": false,
+          "method_counts": {
+            "trafilatura": 12,
+            "youtube": 3,
+            "rss": 1
+          },
+          "per_source": {
+            "simon-willison": {
+              "attempted": 3,
+              "enriched": 3,
+              "failed": 0
+            },
+            "nvidia-blog": {
+              "attempted": 2,
+              "enriched": 2,
+              "failed": 0
+            },
+            "fireship": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "ai-engineer": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "google-ai-blog": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "matt-wolfe": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "cursor-changelog": {
+              "attempted": 2,
+              "enriched": 2,
+              "failed": 0
+            },
+            "anthropic-research": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "claude-blog": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "together-ai": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "cohere-blog": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "marios-rec-reading": {
+              "attempted": 1,
+              "enriched": 0,
+              "failed": 1
+            }
+          },
+          "flush_batches": 1,
+          "defuddle_enabled": true,
+          "duration_ms": 18107.96
+        }
+      }
+    ]
+  },
+  {
     "run_id": "c784894c296e",
     "started_at": "2026-12-08T04:55:32+00:00",
-    "ended_at": "2026-12-08T04:55:44+00:00",
+    "ended_at": "2026-12-08T04:55:59+00:00",
     "status": "success",
     "error_message": null,
     "github_run_id": "47990100491",
@@ -887,125 +984,6 @@
           "defuddle_enabled": false,
           "skipped_entries": 0,
           "duration_ms": 10289.91
-        }
-      }
-    ]
-  },
-  {
-    "run_id": "03f7a4457203",
-    "started_at": "2026-12-01T23:22:50+00:00",
-    "ended_at": "2026-12-01T23:23:36+00:00",
-    "status": "success",
-    "error_message": null,
-    "github_run_id": "46769016647",
-    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/46769016647",
-    "stage_stats": [
-      {
-        "stage_name": "enrich",
-        "started_at": "2026-12-01T23:22:50+00:00",
-        "ended_at": "2026-12-01T23:23:23+00:00",
-        "status": "success",
-        "metrics": {
-          "attempted": 38,
-          "enriched": 37,
-          "updated": 37,
-          "unchanged": 1,
-          "misses": 0,
-          "markdown_new_used": 0,
-          "markdown_new_rate_limited": false,
-          "stopped_early": false,
-          "method_counts": {
-            "trafilatura": 26,
-            "youtube": 7,
-            "jina": 1,
-            "next_flight": 3,
-            "rss": 1
-          },
-          "per_source": {
-            "bens-bites": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "ai-engineer": {
-              "attempted": 3,
-              "enriched": 3,
-              "failed": 0
-            },
-            "mistral-ai": {
-              "attempted": 2,
-              "enriched": 2,
-              "failed": 0
-            },
-            "nvidia-blog": {
-              "attempted": 9,
-              "enriched": 9,
-              "failed": 0
-            },
-            "marios-rec-reading": {
-              "attempted": 2,
-              "enriched": 1,
-              "failed": 1
-            },
-            "huggingface-blog": {
-              "attempted": 5,
-              "enriched": 5,
-              "failed": 0
-            },
-            "fireship": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "simon-willison": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "hugging-face": {
-              "attempted": 2,
-              "enriched": 2,
-              "failed": 0
-            },
-            "google-ai-blog": {
-              "attempted": 2,
-              "enriched": 2,
-              "failed": 0
-            },
-            "microsoft-commandline": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "matt-wolfe": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "openai-blog": {
-              "attempted": 3,
-              "enriched": 3,
-              "failed": 0
-            },
-            "claude-blog": {
-              "attempted": 3,
-              "enriched": 3,
-              "failed": 0
-            },
-            "cohere-blog": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "apple-machine-learning": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            }
-          },
-          "flush_batches": 2,
-          "defuddle_enabled": true,
-          "duration_ms": 32416.1
         }
       }
     ]
