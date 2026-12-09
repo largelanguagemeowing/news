@@ -1,5 +1,92 @@
 [
   {
+    "article_id": 1483213,
+    "title": "AFK Engineering (Part 1): From Terminal to Remote Agents \u2014 Ivan Leo, Google DeepMind",
+    "url": "https://www.youtube.com/watch?v=GURwzKssTnk",
+    "published_at": "2026-12-09T14:00:10+00:00",
+    "fetched_at": "2026-12-09T14:39:43+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "Repeatedly pasting context into a coding agent is work you can turn into a system. Ivan Leo demonstrates an Antigravity workflow built around raw context, clear definitions of good work and reusable tools. He shows how skills, command line interfaces, browser access and recurring retrospectives help agents handle everyday tasks, while keeping human judgment focused on goals, verification and improving the process.\n\nSpeaker info:\n- https://ivanleo.com/\n- https://github.com/ivanleomk\n- https://antigravity.google/\n\nTimestamps:\n0:00 - Introduction to AFK Engineering\n1:34 - Ivan Leo and the agent workflow\n4:24 - Invest in process and reusable tools\n5:53 - Antigravity app, CLI and shared state\n8:04 - Local and remote projects\n10:09 - Daily automations\n11:39 - Give agents context and clear goals\n14:05 - Build tools around existing APIs\n16:27 - A writing skill from real examples\n17:56 - Find blockers and automate checks\n20:36 - Grow scripts into reusable tooling\n22:36 - Verify the slide conversion workflow\n24:06 - Browser extension demo\n26:29 - Where to start this week",
+    "topic": "agents",
+    "tags": [
+      "open-source",
+      "api",
+      "agents",
+      "coding",
+      "tools",
+      "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1482923,
+    "title": "datasette 1.0a48",
+    "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+    "published_at": "2026-12-09T05:52:48+00:00",
+    "fetched_at": "2026-12-09T14:39:41+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a48\">datasette 1.0a48</a></p>\n        <p>Another substantial feature release for the Datasette alpha series:</p>\n<ul>\n<li>A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo <a href=\"https://github.com/simonw/datasette/pull/3174\">in the PR</a>.</li>\n<li>A much improved UI for creating restricted API tokens. I <a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo&amp;t=157s\">demonstrated that one</a> in yesterday's advent calendar video.</li>\n<li>Users with the <code>trust-query</code> permission can now created <a href=\"https://docs.datasette.io/en/latest/sql_queries.html#trusted-stored-queries\">trusted stored queries</a> through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permission to interact with the underlying tables.</li>\n<li>Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. <a href=\"https://github.com/simonw/datasette/pull/3184\">Video in PR</a>.</li>\n<li>You can now configure Datasette to <a href=\"https://docs.datasette.io/en/latest/configuration.html#configuration-reference-cors\">allow CORS requests</a> from a specific list of domains.</li>\n</ul>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/cors\">cors</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/annotated-release-notes\">annotated-release-notes</a></p>",
+    "topic": "tools",
+    "tags": [
+      "release",
+      "open-source",
+      "api",
+      "video",
+      "coding",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1482924,
+    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "published_at": "2026-12-09T04:01:29+00:00",
+    "fetched_at": "2026-12-09T14:39:41+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><a href=\"https://dbshare.town/\">dbshare.town</a> by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's <a href=\"https://atproto.com\">AT Protocol</a> distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. <strong>dbshare.town</strong> uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new <a href=\"https://atproto.com/guides/spaces\">Spaces mechanism</a>, which entered public beta <a href=\"https://atproto.com/blog/the-spaces-public-beta-is-now-live\">on December 1st</a>.</p>\n<p>Here's what I see when I'm signed in:</p>\n<p><img alt=\"Screenshot of the dbshare.town web app. Top navigation: dbshare.town logo, Explore, a &quot;+ New database&quot; button and a user avatar menu. Heading: Publish SQLite databases to your PDS. Text: dbshare.town is a place to share databases you create or curate: city budgets, bird counts, side-project scrapers. Your databases live in your own ATProto account (highlighted), under the handle you already use. Find what others have published, like the ones you love, and open any of them in the browser to start digging. To the right is a large blue circle logo showing a building with a flag. Tabs: Explore, Your databases 2 (selected), Liked 0. A filter bar reads: All 2 \u00b7 Public 1 \u00b7 Private 1. First database: 2018 Central Park Squirrel Census, with a green &quot;listed&quot; badge - From https://github.com/mine-cetinkaya-rundel/nycsqui (truncated) - 616.0 KB \u00b7 CC0 1.0 Universal \u00b7 Created just now - with links Open in, Edit, Delete. The &quot;Open in&quot; menu is expanded showing: lite.datasette.io Datasette Lite, pdsls.dev the raw record, Blob URL downloads the file. Second database: fitness-data, with a padlock &quot;private&quot; badge - 956.0 KB \u00b7 Created 4 days ago - with links Edit, Delete.\" src=\"https://static.simonwillison.net/static/2026/dbshare-squirrels.webp\" /></p>\n<p>I've shared a copy of the <a href=\"https://github.com/mine-cetinkaya-rundel/nycsquirrels18\">NYC squirrel census</a>, compiled into a SQLite database. You can see the <a href=\"https://dbshare.town/@simonwillison.net/3n46v7zz7ud2d\">dbshare.town page for that here</a>, but note that the actual data is stored in my PDS. If you click the \"Open in Datasette Lite\" link you'll get a URL like this one:</p>\n<p><a href=\"https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db\">https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db</a></p>\n<p>Which decodes to:</p>\n<p><code>...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&amp;cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&amp;name=/3n46v7zz7ud2d.db</code></p>\n<p>That URL for retrieving the SQLite database file from my PDS is stable - the <code>?did=</code> is my identity, the <code>&amp;cid=</code> is a content hash. I'm not sure what <code>&amp;name=</code> is for, it's not <a href=\"https://atp.readthedocs.io/en/latest/models/com/atproto/sync/getBlob/\">listed in the getBlob documentation</a> - maybe it's there just to ensure the URL ends in <code>.db</code>?</p>\n<p>Bluesky's PDS serves open CORS headers (confirmed by my <a href=\"https://tools.simonwillison.net/cors-fetch#url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db\">CORS fetch tester tool</a>), which means client-side web apps <a href=\"https://simonwillison.net/2026/Nov/17/datasette-lite/\">like Datasette Lite</a> can directly access files that are hosted there.</p>\n<h4 id=\"outsourcing-file-hosting-to-someone-else\">Outsourcing file hosting to someone else</h4>\n<p>Hosting files for other people is a risky business, especially as a free, volunteer-run service. <a href=\"https://denise.dreamwidth.org/91757.html\" title=\"A guide to potential liability pitfalls for people running a Mastodon instance\">A guide to potential liability pitfalls for people running a Mastodon instance</a> is a handy description of some of the challenges involved.</p>\n<p>A neat thing about hosting files in a PDS is that the complexity and liability of handling content moderation and DMCA takedown notices is outsourced to the user's own provider of choice.</p>\n<p>Apps like <code>dbshare.town</code> work as tools and aggregators, but are not responsible for hosting the content themselves. This makes it feasible for way more people to build interesting file storage and sharing applications without having to engage a lawyer before they launch their service!</p>\n<h4 id=\"a-bit-more-on-how-it-works\">A bit more on how it works</h4>\n<p>You sign into <code>dbshare.town</code> using your AT Protocol handle (mine is <code>simonwillison.net</code>) - which redirects you to your host (likely Bluesky itself) and presents the following authorization dialog:</p>\n<p><img alt=\"Screenshot of a Bluesky authorization dialog. Below the blue Bluesky butterfly logo: Authorize. Grant access to your account: @simonwillison.net. https://dbshare.town/client-metadata.json wants to access your account. Repository: Publish changes. Spaces: town.dbshare.vault spaces you own, with three permission badges: Read own data, Write, Manage. A yellow warning box reads: Spaces can hold private data. Use caution when granting apps access. Subject to the app's terms of service and privacy policy. Two buttons: Deny access and a blue Authorize button.\" src=\"https://static.simonwillison.net/static/2026/atproto-dbshare.webp\" /></p>\n<p>Note that it's requesting Spaces access to <strong>town.dbshare.vault</strong>.</p>\n<p>If you view that <a href=\"https://dbshare.town/client-metadata.json\">dbshare.town/client-metadata.json</a> file you can see the encoded scopes it's requesting, pretty-printed here:</p>\n<pre><code>atproto\nrepo:town.dbshare.database\nrepo:town.dbshare.like\nrepo:town.dbshare.profile\nblob:application/x-sqlite3\nblob:image/*\nspace:town.dbshare.vault\n  ?collection=town.dbshare.database\n  &amp;action=read_self\n  &amp;action=create\n  &amp;action=update\n  &amp;action=delete\n  &amp;manage=create\n</code></pre>\n<p>Those <code>repo:town.dbshare.</code> scopes define collections in the user's repository (a \"content-addressed Merkle-tree\", <a href=\"https://atproto.com/specs/repository\">for what it's worth</a>) that the application will be able to write to. This is where your public shared databases will be stored - on your own PDS, not on the <code>dbshare.town</code> service.</p>\n<p>The <code>blob:</code> scopes define the types of files that can be uploaded by the app - here that's SQLite database files and any type of image.</p>\n<p>The <code>space:town.dbshare.vault</code> bit is <a href=\"https://github.com/bluesky-social/proposals/tree/main/0016-permissioned-data#oauth-scopes\">documented here</a>. A space is effectively a namespace within your PDS that you can control access to, so it's private by default but specific AT Protocol users (or groups of users) can be granted permission to access it.</p>\n<h4 id=\"cors-enabled-file-uploads\">CORS-enabled file uploads</h4>\n<p>I uploaded a new file through the <code>dbshare.town</code> UI and used \"copy as curl\" to grab the request made by my browser. The uploaded data went directly to my PDS via the <code>com.atproto.repo.uploadBlob</code> method:</p>\n<pre><code>curl 'https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.repo.uploadBlob' \\\n  -X 'POST' \\\n  -H 'Content-Type: application/x-sqlite3' \\\n  -H 'Accept: */*' \\\n  -H 'Authorization: DPoP eyJ0e...' \\\n  -H 'Sec-Fetch-Site: cross-site' \\\n  -H 'Sec-Fetch-Mode: cors' \\\n  -H 'Origin: https://dbshare.town' \\\n  -H 'Content-Length: 835584' \\\n  -H 'DPoP: eyJhb...' \\\n  -H 'Priority: u=3, i' \\\n  -H 'atproto-accept-labelers: did:plc:ar7c4by46qjdydhdevvrndac;redact' \\\n  --data-raw $'SQLite format 3\\x00\\x10\\x00...'\n</code></pre>\n<p>Being able to sign in with Bluesky / AT Protocol to any web application and then have that application push file uploads directly to your PDS (via a CORS-enabled API, so no need for the application to proxy the file upload) feels like a really useful capability.</p>\n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex-garcia</a>, <a href=\"https://simonwillison.net/tags/cors\">cors</a>, <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a></p>",
+    "topic": "tools",
+    "tags": [
+      "tools",
+      "release",
+      "models",
+      "open-source",
+      "api",
+      "safety",
+      "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1483614,
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "fetched_at": "2026-12-09T14:39:48+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "extraction_method": "rss",
+    "body": "",
+    "topic": "product",
+    "tags": [
+      "product",
+      "release",
+      "agents",
+      "benchmark"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1479148,
     "title": "The Datasette JSON API (Datasette Advent Day 8)",
     "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
@@ -295,6 +382,25 @@
       "agents",
       "coding",
       "funding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1482928,
+    "title": "datasette 0.65.7",
+    "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+    "published_at": "2026-12-08T03:34:43+00:00",
+    "fetched_at": "2026-12-09T14:39:41+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/0.65.7\">datasette 0.65.7</a></p>\n        <blockquote>\n<ul>\n<li>Fixed an exception caused by a POST to a non-write canned query. (<a href=\"https://github.com/simonw/datasette/issues/3172\">#3172</a>)</li>\n</ul>\n</blockquote>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+    "topic": "tools",
+    "tags": [
+      "release",
+      "open-source",
+      "tools"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -10898,115 +11004,6 @@
       "video",
       "coding",
       "tutorials"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1264277,
-    "title": "He Built an AI System That Runs His Entire Business",
-    "url": "https://www.youtube.com/watch?v=pvl3z_GyU2Y",
-    "published_at": "2026-11-11T16:00:07+00:00",
-    "fetched_at": "2026-11-11T21:49:46+00:00",
-    "source_id": "matt-wolfe",
-    "source_name": "Matt Wolfe",
-    "extraction_method": "youtube",
-    "body": "What if you could use AI agents to manage your emails, organize your schedule, create content, and help run your entire business?\n\nI sat down with Peter Yang to explore the personal AI system he uses to run his one-person business. He walks me through his AI chief of staff, a personal advisor that keeps him focused on his goals, and the automated workflows he uses for podcast research, video editing, content creation, and everyday tasks.\n\nWe dive into how he connects ChatGPT, Claude Code, and GroqBot using reusable AI skills, how he keeps those skills improving over time, and how you can build your own versions of these workflows. I also walk through setting up a few of these automations myself so you can follow along.\n\nCheck out Peter Yang for more AI workflows, and explore his courses and AI skills at Behind the Craft:\n\ud83c\udfacYouTube: https://www.youtube.com/@PeterYangYT\n\ud83d\udcbbBehind the Craft: https://behindthecraft.com\n\n\nSharing the latest news and advancements in AI\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n\u274c Twiter/X: https://x.com/mreflow\n\ud83d\uddbc\ufe0f Instagram: https://instagram.com/mr.eflow\n\ud83e\uddf5 Threads: https://www.threads.net/@mr.eflow\n\ud83d\udfe6 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n\ud83d\udc4d Facebook: https://www.facebook.com/mattrwolfe\n\nLet\u2019s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AIAutomation #AIAgents #ClaudeCode\n\nTime Stamps:\n00:00 Peter Yang\u2019s AI Workflow\n01:57 Building a Personal AI System\n04:30 Choosing the Right AI Tools\n06:33 Building an AI Chief of Staff\n07:58 Building an AI Advisor\n10:56 Automating Your Daily Briefing\n12:48 Improving Skills With a Skill Editor\n16:17 AI Video Editing and Feedback\n18:04 Podcast Prep and Thumbnails\n20:28 Scheduled Bots for Work and Life\n24:25 Finding Video Ideas Before They Trend\n25:58 Keeping Human Judgment in the Loop\n\nauthor: Matt Wolfe\n\nvideo: https://www.youtube.com/embed/pvl3z_GyU2Y",
-    "topic": "enterprise",
-    "tags": [
-      "enterprise",
-      "models",
-      "agents",
-      "research",
-      "video",
-      "coding",
-      "education"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1262537,
-    "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-    "published_at": "2026-11-11T16:00:00+00:00",
-    "fetched_at": "2026-11-11T21:49:44+00:00",
-    "source_id": "google-ai-blog",
-    "source_name": "Google AI Blog",
-    "extraction_method": "trafilatura",
-    "body": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.\nWhether you\u2019re planning a family trip, running a rec league or hosting a potluck, coordinating as a group is easier when everyone can pitch in, build and decide together in one place.\nToday, we\u2019re introducing [Tabletop](https://tabletop.google/), a new Google Labs experiment built for real-time collaboration.\nJust add in your links, files, and ideas, then prompt @tabletop \u2014 or pick a starter template \u2014 to generate custom interactive trip itineraries, dinner polls, expense splitters, and tournament brackets. Once your space is ready, drop the invite link in your group chat to let everyone jump in and use it at the same time, like in a Google Doc.\nTabletop is rolling out in the U.S. (18+) via waitlist. Pull up a chair and sign up at [labs.google/tabletop](http://labs.google/tabletop).",
-    "topic": "product",
-    "tags": [
-      "product",
-      "release",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1264050,
-    "title": "Anthropic's IPO roadshow video",
-    "url": "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/",
-    "published_at": "2026-11-11T15:11:59+00:00",
-    "fetched_at": "2026-11-11T21:49:45+00:00",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "extraction_method": "trafilatura",
-    "body": "11th November 2026 - Link Blog\n[Anthropic's IPO roadshow video](https://ipo.anthropic.com/us/#roadshow-video). Anthropic kicked off their IPO roadshow yesterday, and their roadshow video has some previously unreleased information about how their business works.\nThe section on \"Approach to compute\" with co-founder Tom Brown is particularly interesting, describing how Anthropic train and serve Claude across AWS Trainium, Google TPUs, NVIDIA GPUs, and AMD GPUs.\nI'm not sure why there's no official video transcript, but here's [one that I extracted](https://gist.github.com/simonw/9806757fe8acec6221cb0a5cce4d720d) using MacWhisper. Highlights below:\nWe train and serve Claude now across all four major chip families. That's only possible because early on we made an unconventional bet on a multi-chip strategy. At the time, many people thought that running AI models on different chips wasn't worth the effort. Each chip needs its own tailored software stack and inference stack, which is expensive and difficult to build. We've now been doing it for years, and we've gotten incredibly good at it. [...]\nAs an example, this year, we started working with AMD GPUs for the first time. In the past, bringing on a new chip platform took dozens of engineers months of work This time, we had Mythos try it out. It got Claude running on AMD in just three days, with basically no human intervention. Claude ported or wrote almost 100% of the kernels. [...]\nThe second driver of our compute advantage is our rate of discovery of compute multipliers. We focus on total effective compute, which is the multiplicative product of physical capacity times the compute multipliers that we discover. Each one we discover makes our pool of total effective compute bigger. For example, say you need 100 units of compute to train a model of a certain intelligence. A 4x compute multiplier means you can use 25 units of compute to train the exact same model. Or you can use those hundred physical units to train an even more intelligent model that would have previously required 400 units.\nCompute multipliers create a competitive advantage for us that's hard to replicate. They build on each other. Each new multiplier we discover has a positive effect on the multipliers before it. They stack. We believe that this can accelerate even further as we approach recursive self-improvement. Claude will be able to discover compute multipliers entirely by itself, allowing the number of compute multipliers to grow faster and faster.\nWe got a hint at Anthropic's multi-chip strategy last September in their [postmortem of three recent issues](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues), where they described bugs that affected just their TPU deployments.\nRecent articles\n[Locating the source of a mysterious beep with Claude](/2026/Nov/9/mysterious-beeps/)- 9th November 2026[Hide your slop PR descriptions behind <details><summary>](/2026/Nov/9/details-summary/)- 9th November 2026[Qwen 3.8 27B on my laptop can interpret model weights, too](/2026/Nov/3/qwen-can-interpret-model-weights/)- 3rd November 2026[The U.S. Census Bureau and \u201cSuper Intelligence\u201d](/2026/Nov/2/census-bureau-super-intelligence/)- 2nd November 2026",
-    "topic": "infrastructure",
-    "tags": [
-      "release",
-      "models",
-      "open-source",
-      "research",
-      "video",
-      "infrastructure"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1264841,
-    "title": "From custom infrastructure to hosted agents",
-    "url": "https://commandline.microsoft.com/from-custom-infrastructure-to-hosted-agents/",
-    "published_at": "2026-11-11T15:07:19+00:00",
-    "fetched_at": "2026-11-11T21:49:52+00:00",
-    "source_id": "microsoft-commandline",
-    "source_name": "Microsoft Commandline",
-    "extraction_method": "jina",
-    "body": "Final URL: https://commandline.microsoft.com/from-custom-infrastructure-to-hosted-agents/\n\nPublished Time: 2026-11-11T15:07:19+00:00\n\nMarkdown Content:\nClinical research rarely ends with the questions defined in a trial protocol. Medical experts also explore the data from new angles: testing a hypothesis, comparing patient populations, visualizing a trend, or identifying a promising direction for further research.\n\nAs part of a [forward-deployed engineering](https://commandline.microsoft.com/thinking-about-the-evolution-of-forward-deployed-engineers-over-the-last-24-months/) engagement, a joint Microsoft and [Novo Nordisk](https://www.novonordisk.com/) development team built an agent that helps medical experts perform this kind of secondary analysis of clinical trial data. We described the original project in a [Microsoft customer story](https://www.microsoft.com/en/customers/story/26569-novo-nordisk-as-azure). More recently, we reimplemented the solution as a [hosted agent in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents).\n\nThe move gave us a simpler operating model, stronger session isolation, and a direct path into Foundry\u2019s tracing, evaluation, experimentation, optimization, and governance capabilities. It also taught us practical lessons about infrastructure planning, observability, and preserving the learning loop that already made the agent better over time.\n\nHere\u2019s what changed, what we measured, and what we would recommend to teams making a similar move.\n\n## An agent for questions that don\u2019t have a fixed workflow\n\nSecondary analysis of clinical data is a great task for an agent because the execution path depends heavily on the question. The agent interprets the request, inspects the available data, writes and executes analysis code, examines the result, and often revises its approach before returning a summary and visualization.\n\n> \u201cRearchitecting the solution helped us focus on what matters: enabling our medical experts to explore clinical data and generate insights that support pharmaceutical development. With managed scaling and isolated analysis sessions, we could deliver a reliable, secure agentic experience to thousands of researchers faster without building and operating all the infrastructure ourselves.\u201d\n\n\u2013 Sid Prabhu, Senior Director, Head of FounData AI Application, Novo\n\nThis isn\u2019t just attaching a chat interface to a single API. The agent needs a reasoning loop, access to domain-specific skills, and tools for working with data. In our implementation, code execution is the central tool. The agent can generate analysis code and visualizations inside a controlled environment while the surrounding application manages the conversation and presents the result to the user.\n\nOur first production architecture ran the agent in [Azure Container Apps](https://azure.microsoft.com/en-us/products/container-apps). We used PostgreSQL for conversation storage and Azure Container Apps dynamic sessions for sandboxed code execution. That architecture gave us explicit control over every component, and it proved the value of the use case.\n\nIt also meant that our team owned much of the platform around the agent: container scaling, session lifecycle, conversation persistence, execution isolation, networking, telemetry, and the integration among them. Foundry hosted agents offered a simpler division of responsibility.\n\n## Moving the runtime boundary into Foundry\n\nA hosted agent is our code, packaged as a container, running on infrastructure managed by [Foundry Agent Service](https://azure.microsoft.com/en-us/products/ai-foundry/agent-service). We retain control of the orchestration logic, models, tools, and runtime behavior. Foundry manages the endpoint, agent identity, session compute, state persistence, scaling, and lifecycle around it.\n\nAt runtime, each session gets its own VM-isolated sandbox. Foundry provisions compute on demand, keeps it active while the session is in use, and de-provisions it after the configured idle period. Session files can persist and be restored when the session resumes. Scaling follows active sessions rather than a replica count that we have to predict and configure.\n\nFor Novo\u2019s workload, that model aligned well with the unit of work we were building for: one expert conducting one analysis session. It also changed the architecture in four important ways:\n\n1.   **Scaling became session-native.** We no longer needed to connect application-level session creation to a separately scaled pool of execution environments. The platform owns that lifecycle.\n2.   **Isolation became the default unit of execution.** Each session runs in a VM-isolated sandbox rather than sharing a process or general-purpose application container with other sessions. That matters when the workload includes model-generated code operating on sensitive clinical data.\n3.   **Network isolation became part of the service architecture.** Foundry Agent Service supports private networking, including virtual network integration and private access to dependent Azure resources. This lets us design controls for both ingress and egress around the agent environment. Those controls are especially important for data that must remain inside an approved network boundary.\n4.   **The agent joined a broader development lifecycle.** Traces, evaluations, experiments, monitoring, and optimization can now be connected through the same platform. [Microsoft Agent 365 integration](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-365-integration) also provides a path to enterprise inventory, identity, access control, and lifecycle governance.\n\nUsing Foundry hosted agents didn\u2019tt remove our responsibility for security or quality. We still had to define access controls, minimize and protect telemetry, test the agent for our use case, and review every system it can call. What changed is that several controls we previously assembled ourselves are now platform capabilities we can configure and operate consistently.\n\n> \u201cFor us, agent quality is paramount and must be measurable. We can now connect tracing and evaluation, so we can diagnose failures, measure quality against expert-validated answers, and continuously improve the agent. Data protection is equally fundamental: session isolation and private networking provide key controls. Together, these capabilities give us a more systematic way to keep improving the agent based on our in-house intelligence while leveraging our existing strong data controls.\u201d\n\n\u2013 Rasmus S Andersen, Associate Director, Products and AI, FounData, Novo\n\n## Lessons learned\n\nHere are the top lessons we learned during this project\u2014and some practical advice for your own hosted agents projects in Foundry:\n\n### Lesson 1: Treat infrastructure choices as product decisions\n\nPrivate networking should be an early architecture decision, not a production hardening task left until the end.\n\nHosted agents consume network capacity according to sessions. The Foundry account, its projects, hosted agents, concurrent sessions, and agent revisions all contribute to IP usage. Because the assigned subnet is an immutable reference at the account level, an undersized range can turn a capacity adjustment into a broader infrastructure migration.\n\nOur advice is to estimate peak concurrent sessions across the account, include headroom for deployments and growth, and involve the network team before creating the Foundry resource. The current [networking guidance](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/networking-options) recommends a /24 subnet for production hosted agent deployments and documents /27 as the supported minimum for smaller deployments.\n\nWe used Azure Verified Modules as the foundation for repeatable environments. That gave us a strong starting point, but infrastructure as code doesn\u2019t remove the need to inspect generated dependencies. Throughput for resources like Azure Cosmos DB should reflect expected concurrency and data access patterns. Where a setting requires an operational adjustment, capture it in the deployment process or operator runbook rather than leaving it as unwritten production knowledge.\n\nSubnet sizing, database throughput, private endpoints, DNS, and concurrency aren\u2019t separate infrastructure details. Together, they shape the scale ceiling and reliability of the product.\n\n### Lesson 2: Make traces easy to navigate\n\nFoundry tracing uses OpenTelemetry and stores telemetry in Azure Monitor Application Insights. It can capture user inputs, agent outputs, model calls, tool activity, token usage, and latency. That gives us the raw material to understand both reliability and agent behavior.\n\nDuring the migration, we sent agent traces to both Application Insights and Langfuse. Keeping the existing telemetry path available gave the team continuity while we connected the agent to Foundry\u2019s observability capabilities.\n\nAn engineer needs to move quickly from a reported problem to the relevant interaction: what the user asked, what the agent returned, how many operations the run produced, how long it took, and how many tokens it consumed. Stable user, session, conversation, agent-version, and trace identifiers make those views searchable and connect activity across the frontend, backend, agent, and tools.\n\nBe equally deliberate about what not to record. [Foundry\u2019s tracing guidance](https://learn.microsoft.com/en-us/azure/foundry/observability/concepts/trace-agent-concept) notes that traces can include prompts, outputs, tool arguments, and tool results. For clinical workloads, telemetry needs the same access control, minimization, redaction, and retention discipline as other sensitive production data.\n\n### Lesson 3: Preserve the learning loop during migration\n\nWe kept the backend contracts stable, which made the migration significantly easier. Our evaluation framework could call the Foundry-hosted implementation through the same interface it used before, so moving the runtime didn\u2019t require us to rebuild the quality system around it.\n\nWe could continue to run the same evaluation set against the agent and apply the same graders to its output. Those graders included comparisons with golden answers supplied by subject matter experts. The resulting scores gave us a baseline for the migration, guarded against regressions, and pointed to areas where changes to instructions, tools, or orchestration improved the system.\n\nThis is where the broader Foundry lifecycle becomes especially useful. Traces explain what happened in a run. Evaluations measure the result. Experiments compare alternatives. Optimization turns that evidence into candidate improvements. Bringing those capabilities closer together creates a shorter path from a production observation to a tested change.\n\n**CONTINUOUS LEARNING LOOP**\n\n**01 / TRACE****02 / EVALUATE****03 / EXPERIMENT****04 / OPTIMIZE**\n\n  \nKeep contracts stable. Run the same evaluation set and SME-backed graders, compare versions, then turn the evidence into tested improvements.\n\n## The takeaway\n\nOur original architecture gave Novo a working agent for a valuable and demanding research scenario. Moving it to hosted agents let us keep control of the agent logic while transferring more of the undifferentiated runtime work to Foundry. The result is not only a different place to run a container. It\u2019s a cleaner platform boundary: isolated compute per session, managed scaling and identity, private networking, durable state, and an integrated path from tracing to evaluation and optimization.\n\nFor teams deciding how to take an agent from prototype to production, that boundary is worth evaluating early. Build the part that makes your agent distinct. Let the platform carry more of what every production agent needs.",
-    "topic": "education",
-    "tags": [
-      "education",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "safety",
-      "benchmark"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1264278,
-    "title": "The New Ring Camera Flies Around Your House",
-    "url": "https://www.youtube.com/shorts/Xtb3Pua0e8s",
-    "published_at": "2026-11-11T15:00:23+00:00",
-    "fetched_at": "2026-11-11T21:49:46+00:00",
-    "source_id": "matt-wolfe",
-    "source_name": "Matt Wolfe",
-    "extraction_method": "youtube",
-    "body": "Sharing the latest news and advancements in AI\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n\u274c Twiter/X: https://x.com/mreflow\n\ud83d\uddbc\ufe0f Instagram: https://instagram.com/mr.eflow\n\ud83e\uddf5 Threads: https://www.threads.net/@mr.eflow\n\ud83d\udfe6 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n\ud83d\udc4d Facebook: https://www.facebook.com/mattrwolfe\n\nLet\u2019s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence\n\nauthor: Matt Wolfe\n\nvideo: https://www.youtube.com/embed/Xtb3Pua0e8s",
-    "topic": "media",
-    "tags": [
-      "video",
-      "coding",
-      "enterprise",
-      "media",
-      "news",
-      "tools"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
