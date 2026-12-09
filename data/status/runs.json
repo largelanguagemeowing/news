@@ -1,8 +1,38 @@
 [
   {
+    "run_id": "1ad857c5c31c",
+    "started_at": "2026-12-09T02:00:22+00:00",
+    "ended_at": "2026-12-09T02:00:31+00:00",
+    "status": "success",
+    "error_message": null,
+    "github_run_id": "48209376276",
+    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/48209376276",
+    "stage_stats": [
+      {
+        "stage_name": "fetch",
+        "started_at": "2026-12-09T02:00:22+00:00",
+        "ended_at": "2026-12-09T02:00:31+00:00",
+        "status": "success",
+        "metrics": {
+          "inserted_articles": 14,
+          "duplicate_articles": 3781,
+          "dead_letters": 0,
+          "failed_sources": 1,
+          "skipped_sources": 1,
+          "not_modified_sources": 11,
+          "auto_disabled_sources": 1,
+          "defuddle_enriched_articles": 0,
+          "defuddle_enabled": false,
+          "skipped_entries": 0,
+          "duration_ms": 8105.9
+        }
+      }
+    ]
+  },
+  {
     "run_id": "f9ffb5fa78b2",
     "started_at": "2026-12-08T16:16:08+00:00",
-    "ended_at": "2026-12-08T16:16:19+00:00",
+    "ended_at": "2026-12-08T16:16:33+00:00",
     "status": "success",
     "error_message": null,
     "github_run_id": "48103561973",
@@ -900,90 +930,6 @@
           "defuddle_enabled": false,
           "skipped_entries": 0,
           "duration_ms": 11893.23
-        }
-      }
-    ]
-  },
-  {
-    "run_id": "45f0cb3e5dd2",
-    "started_at": "2026-12-03T04:31:01+00:00",
-    "ended_at": "2026-12-03T04:31:41+00:00",
-    "status": "success",
-    "error_message": null,
-    "github_run_id": "47035690514",
-    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/47035690514",
-    "stage_stats": [
-      {
-        "stage_name": "enrich",
-        "started_at": "2026-12-03T04:31:01+00:00",
-        "ended_at": "2026-12-03T04:31:28+00:00",
-        "status": "success",
-        "metrics": {
-          "attempted": 23,
-          "enriched": 22,
-          "updated": 22,
-          "unchanged": 1,
-          "misses": 0,
-          "markdown_new_used": 0,
-          "markdown_new_rate_limited": false,
-          "stopped_early": false,
-          "method_counts": {
-            "trafilatura": 18,
-            "jina": 1,
-            "youtube": 2,
-            "next_flight": 1,
-            "rss": 1
-          },
-          "per_source": {
-            "nvidia-blog": {
-              "attempted": 5,
-              "enriched": 5,
-              "failed": 0
-            },
-            "simon-willison": {
-              "attempted": 8,
-              "enriched": 8,
-              "failed": 0
-            },
-            "microsoft-ai-blog": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "ai-engineer": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "hugging-face": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "google-deepmind-blog": {
-              "attempted": 2,
-              "enriched": 2,
-              "failed": 0
-            },
-            "marios-rec-reading": {
-              "attempted": 2,
-              "enriched": 1,
-              "failed": 1
-            },
-            "openai-blog": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "huggingface-blog": {
-              "attempted": 2,
-              "enriched": 2,
-              "failed": 0
-            }
-          },
-          "flush_batches": 1,
-          "defuddle_enabled": true,
-          "duration_ms": 26891.66
         }
       }
     ]

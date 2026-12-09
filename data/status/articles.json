@@ -1,5 +1,205 @@
 [
   {
+    "article_id": 1479148,
+    "title": "The Datasette JSON API (Datasette Advent Day 8)",
+    "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+    "published_at": "2026-12-08T23:58:28+00:00",
+    "fetched_at": "2026-12-09T02:00:24+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong><a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo\">The Datasette JSON API (Datasette Advent Day 8)</a></strong></p>\nA video introduction to the <a href=\"https://docs.datasette.io/en/latest/json_api.html\">Datasette 1.0 alpha JSON API</a>, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/json\">json</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+    "topic": "tools",
+    "tags": [
+      "api",
+      "video",
+      "coding",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1479149,
+    "title": "Earshot: speech to text that stays on your device",
+    "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+    "published_at": "2026-12-08T22:38:00+00:00",
+    "fetched_at": "2026-12-09T02:00:24+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong><a href=\"https://robert.wittams.com/posts/earshot/\">Earshot: speech to text that stays on your device</a></strong></p>\nI <a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">wrote about Cohere Transcript 2 Nano</a> yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...</p>\n<p>... or so I thought. Robert Wittams used Opus 5.5 to help <a href=\"https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4\">port the model to ONNX</a> and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's <a href=\"https://huggingface.co/spaces/rjwittams/earshot\">the Hugging Face Spaces demo</a>, which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone!\n\n    <p><small></small>Via <a href=\"https://twitter.com/rjwittams/status/2130394749550924055\">@rjwittams</a></small></p>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/cohere\">cohere</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/speech-to-text\">speech-to-text</a></p>",
+    "topic": "hardware",
+    "tags": [
+      "models",
+      "agents",
+      "video",
+      "hardware"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1480408,
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "published_at": "2026-12-08T20:06:21+00:00",
+    "fetched_at": "2026-12-09T02:00:30+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "extraction_method": "rss",
+    "body": "",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "benchmark"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1479438,
+    "title": "Build Your Own Agent Harness with eve and Vercel \u2014 Owen Kephart, Vercel",
+    "url": "https://www.youtube.com/watch?v=8ySD9XA19_Y",
+    "published_at": "2026-12-08T20:00:05+00:00",
+    "fetched_at": "2026-12-09T02:00:25+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "Getting an agent to answer a question is easier than giving it a safe place to work. Owen Kephart builds a harness with eve and Vercel, connecting chat, user permissions, durable execution and isolated sandboxes. The workshop walks through tools, skills, approval policies and evaluations, then tests a Slack bot against the practical failures that appear when agents leave the local development loop.\n\nSpeaker info:\n- https://www.linkedin.com/in/owenkephart\n- https://github.com/OwenKephart\n- https://github.com/vercel/eve\n\nTimestamps:\n0:00 - Introduction: eve and company agents\n4:47 - The agent loop and filesystem layout\n6:50 - Connecting agents through channels\n10:11 - Permissions tied to the person asking\n13:20 - Durable workflows and serverless compute\n17:12 - Separate the harness from sandboxed code\n20:11 - Testing changes to tools and skills\n22:57 - Workshop setup and questions\n26:28 - Initialize eve and add a custom tool\n28:55 - Connect Slack and deploy the bot\n31:50 - Build a multiplayer flag quiz\n38:02 - Enforce human approval policies\n41:24 - Local testing, evaluations and Slack simulation\n44:14 - Questions about sandbox architecture\n46:34 - Ambient listening and a live search outage\n53:32 - Handle errors before they reach users\n55:11 - Session durability and trace deletion\n58:21 - Credentials through a sandbox proxy",
+    "topic": "agents",
+    "tags": [
+      "open-source",
+      "agents",
+      "benchmark",
+      "infrastructure",
+      "coding",
+      "funding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1479150,
+    "title": "Quoting Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+    "published_at": "2026-12-08T19:17:25+00:00",
+    "fetched_at": "2026-12-09T02:00:24+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<blockquote cite=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\"><p>Starting today, our <a href=\"https://www.anthropic.com/legal/aup\">Usage Policy</a> will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\">Anthropic</a>, Updates to our Usage Policy and cyber safeguards for cryptanalysis</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/ai-security-research\">ai-security-research</a>, <a href=\"https://simonwillison.net/tags/cryptography\">cryptography</a></p>",
+    "topic": "opinion",
+    "tags": [
+      "release",
+      "models",
+      "safety",
+      "research",
+      "coding",
+      "opinion"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1477688,
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "published_at": "2026-12-08T18:00:00+00:00",
+    "fetched_at": "2026-12-09T02:00:23+00:00",
+    "source_id": "openai-blog",
+    "source_name": "OpenAI Blog",
+    "extraction_method": "rss",
+    "body": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "topic": "agents",
+    "tags": [
+      "agents",
+      "safety",
+      "coding",
+      "education"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1477568,
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "published_at": "2026-12-08T17:00:00+00:00",
+    "fetched_at": "2026-12-09T02:00:23+00:00",
+    "source_id": "google-ai-blog",
+    "source_name": "Google AI Blog",
+    "extraction_method": "rss",
+    "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "models",
+      "api"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1477569,
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "published_at": "2026-12-08T17:00:00+00:00",
+    "fetched_at": "2026-12-09T02:00:23+00:00",
+    "source_id": "google-ai-blog",
+    "source_name": "Google AI Blog",
+    "extraction_method": "rss",
+    "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\" />Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "models",
+      "api"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1480390,
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+    "published_at": "2026-12-08T16:12:03+00:00",
+    "fetched_at": "2026-12-09T02:00:30+00:00",
+    "source_id": "nvidia-blog",
+    "source_name": "NVIDIA Blog",
+    "extraction_method": "rss",
+    "body": "Perplexity is extending agents from the cloud to users\u2019 local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.\u00a0 Inside NVIDIA, Perplexity\u2019s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [&#8230;]",
+    "topic": "research",
+    "tags": [
+      "models",
+      "agents",
+      "research",
+      "infrastructure",
+      "coding",
+      "policy"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1477588,
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "published_at": "2026-12-08T14:20:38+00:00",
+    "fetched_at": "2026-12-09T02:00:23+00:00",
+    "source_id": "google-deepmind-blog",
+    "source_name": "Google DeepMind Blog",
+    "extraction_method": "rss",
+    "body": "",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "general"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1476578,
     "title": "I dunno why I make some things",
     "url": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
@@ -61,6 +261,25 @@
     "available": true
   },
   {
+    "article_id": 1477689,
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "published_at": "2026-12-08T08:00:00+00:00",
+    "fetched_at": "2026-12-09T02:00:23+00:00",
+    "source_id": "openai-blog",
+    "source_name": "OpenAI Blog",
+    "extraction_method": "rss",
+    "body": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "topic": "agents",
+    "tags": [
+      "models",
+      "agents",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1474148,
     "title": "Millennium expands access to OpenAI models and expertise",
     "url": "https://openai.com/index/millennium-expands-openai-access",
@@ -81,6 +300,43 @@
     "available": true
   },
   {
+    "article_id": 1479453,
+    "title": "A new dwarf planet, hidden in public data",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "fetched_at": "2026-12-09T02:00:25+00:00",
+    "source_id": "anthropic-research",
+    "source_name": "Anthropic Research",
+    "extraction_method": "rss",
+    "body": "Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "models"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1479663,
+    "title": "Claude Tag is now generally available in Slack",
+    "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "fetched_at": "2026-12-09T02:00:25+00:00",
+    "source_id": "claude-blog",
+    "source_name": "Claude Blog",
+    "extraction_method": "rss",
+    "body": "Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "models",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1475871,
     "title": "Bringing QuickBooks Financial Platform into Claude",
     "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
@@ -96,6 +352,24 @@
       "models",
       "enterprise",
       "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1479661,
+    "title": "Workload Authorization Grant: an open standard for secure agent access",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "fetched_at": "2026-12-09T02:00:25+00:00",
+    "source_id": "claude-blog",
+    "source_name": "Claude Blog",
+    "extraction_method": "rss",
+    "body": "Workload Authorization Grant: an open standard for secure agent access",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "agents"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -10733,315 +11007,6 @@
       "media",
       "news",
       "tools"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1262556,
-    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-    "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-    "published_at": "2026-11-11T15:00:15+00:00",
-    "fetched_at": "2026-11-11T21:49:44+00:00",
-    "source_id": "google-deepmind-blog",
-    "source_name": "Google DeepMind Blog",
-    "extraction_method": "trafilatura",
-    "body": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease\nOur next-generation DNA sequence model bridges single-cell biology and human genetics, predicting how genetic variants affect hundreds of human cell types.\nToday, we are announcing AlphaGenome 2, our next-generation model that predicts how DNA sequences and their variations impact specific human cell types, giving scientists a powerful new tool to uncover the cellular drivers of disease.\nCells are the building blocks of life. Every cell in our body carries the same DNA blueprint, yet each cell type and state\u00e2like a heart muscle cell or an immune cell fighting an infection\u00e2switches different genes on or off to do its job. Global efforts like the Human Cell Atlas are mapping this gene expression for millions of cells, but it is still an unsolved challenge to predict how subtle DNA variations affect this expression in cells, which is a key driver of human traits and disease.\nLast year, we launched [AlphaGenome](https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/) to predict how DNA variants affect molecular activity across broad tissues. We expanded its reach with [AlphaGenome Atlas](https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/), a platform containing predictions for all 9 billion possible single-letter changes in the human genome. These tools help researchers prioritize and interpret variant effects, driving discoveries in rare diseases, complex traits, and fundamental biology.\nBy zooming in from broad tissue averages to individual cell types and cell states, and redesigning the model\u00e2s architecture, [AlphaGenome 2](https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf) represents a step-change improvement in variant predictive performance. Importantly, it allows researchers to predict variant effects in disease-relevant cells that would be missed in broad-tissue models, as well as predictions for cell and disease states that the model hasn\u00e2t seen before.\nAlphaGenome 2 identifies nearly twice as many variants that change gene expression in cells, compared to our previous state-of-the-art model. Trained on more than 100 million individual cell profiles across 68 tissues, the model turns static cell atlases into a predictive engine for human genetics. AlphaGenome 2 is available today for non-commercial research via the AlphaGenome API, and in private preview for commercial research.\nRedesigning AlphaGenome for specific cell types\nThe first AlphaGenome model took a million-letter DNA sequence and predicted properties across thousands of experiments from many tissues all at once. While efficient, this parallel approach spread the model\u00e2s capacity thin and made it hard to capture subtle differences between closely related cell types.\nTo improve this, we fundamentally redesigned how cell types are treated by the model. Instead of predicting in parallel, AlphaGenome 2 is a conditional model that predicts DNA effects for one condition - defined as a tissue, cell type or state - at a time. Alongside the million-letter DNA sequence, it uses the target biological condition as input at every stage of its architecture. This allows it to learn how the same stretch of DNA is read differently across cell types.\nA conditional model also allows cross-modality imputation, enabling AlphaGenome 2 to predict missing experimental data. The model separates a cell\u00e2s biological state from its outputs, so if a scientist inputs just one measurement, like single-cell gene activity, AlphaGenome 2 can then predict unmeasured properties, such as chromatin accessibility. This can then help researchers prioritize which experiments to do next.\nWe trained AlphaGenome 2 on both bulk and single-cell data from human and mouse samples, including over 107 million individual cell profiles. Moving beyond the bulk tissue averages of the original model, AlphaGenome 2 can resolve activity inside specialized cells\u00e2such as distinct heart muscle or blood immune cells\u00e2to help uncover crucial DNA variants that act only in specific cell types.\nThe model predicts the same core experimental readouts of DNA function as AlphaGenome \u00e2 such as gene expression, histone modifications and chromatin accessibility \u00e2 but also DNA methylation, a widely requested readout.\nState-of-the-art cell-type predictions and variant recall\nAlphaGenome 2 is significantly better at predicting gene regulation in specific cells, helping researchers pinpoint disease-relevant variants.\n- Improved cell type specificity On genome regions outside its training data, AlphaGenome 2 explains significantly more of how gene expression differs across cell types within a tissue\u00e2tracking continuous changes in gene expression, such as when human blood stem cells mature into red blood cells and immune lineages.\n- Improved variant effect prediction On the TenK10K dataset, a large single-cell map of 28 primary immune cell types, AlphaGenome 2 reliably identified nearly twice as many causal variants (30% vs. 16%) and directional gene effects (43% vs. 23%) as the original AlphaGenome fine-tuned on single-cell data and other specialized tools. This precision helps researchers find overlooked candidate variants for new discoveries.\n- Pinpointing disease-relevant variants A recent\n[landmark study](https://www.nature.com/articles/s41586-024-07501-1)showed that a variant in a distant regulatory switch drives IBD by overactivating the ETS2 gene in gut immune cells (macrophages). Making predictions across various immune cell types in the gut, AlphaGenome 2 reproduced this finding computationally. It singled out the causal variant and showed that it selectively boosts the ETS2 gene in gut macrophages, leaving other cell types and genes largely unaffected.\nAnalyzing new cell types and states without retraining\nAlphaGenome 2 can also generalize to entirely new single-cell experiments without needing to be retrained. Scientists can upload a single-cell RNA-seq snapshot of gene activity from just a few dozen cells; this gene activity is then compressed into a cell state representation, before being used to condition the model on unseen states. AlphaGenome 2 can match or outperform models trained or fine-tuned directly on those datasets.\nThis enables AlphaGenome 2 to predict variant effects and gene regulation for new cell states, such as those that occur from disease or vaccination. For example, given unseen single-cell data from a COVID-19 mRNA vaccine study, AlphaGenome 2 distinguished vaccine-activated immune T cells from resting ones. It also revealed that a variant linked to severe COVID-19 disrupts gene activity more strongly when cells are in this activated state \u00e2 an effect that would be missed in unactivated cells.\nBridging human genetics and single-cell biology\nOne way to better understand disease is by linking human genetics to cell biology. An important part of building this link requires connecting the thousands of trait and disease-associated variants found in genome-wide association studies (GWAS) to the growing single-cell maps of the human body.\nTo help researchers make these connections without running large-scale computations themselves, we precomputed AlphaGenome 2 predictions for trait-associated variants across hundreds of human cell and tissue conditions, tackling two major challenges:\n- Mapping enhancer\u00e2gene links in real human cell types: Many disease-linked variants sit in distant regulatory switches called enhancers, making their effects hard to trace. Because experimental CRISPR screens mostly use stable, lab-grown cell lines, scientists often lack these wiring diagrams for specific cells in the human body. AlphaGenome 2 extends enhancer-gene mapping to primary human cell types \u00e2 such as brain astrocytes, which support and protect neurons \u00e2 helping researchers connect regulatory variants to their target genes in the specific cells where disease unfolds.\n- Pinpointing causal GWAS variants and the cells where they act: Genome-wide association studies flag broad stretches of DNA linked to disease, but researchers can\u00e2t always then find the exact causal variant, target gene, and cell type with high confidence. Across a number of complex traits, ranging from height to type 2 diabetes, AlphaGenome 2\u00e2s precomputed variant scores help pinpoint the specific variants and cell types most likely to be involved. When confident, the model also accurately predicts whether a variant turns a gene\u00e2s activity up or down \u00e2 a critical clue for understanding how that gene contributes to disease.\nLooking ahead with the scientific community\nAs scientists map more of the human body at the single-cell level, AI models will continue to become more powerful. Through our ongoing collaborations, including with researchers at the Wellcome Sanger Institute, we are working to profile an even wider spectrum of human cell types, developmental lineages, and perturbed cellular states. We look forward to seeing how researchers from across the community use AlphaGenome 2 and its improved cell-type specific predictions to uncover how genetic variants act across cells,\u00c2 and what that reveals about basic biology and disease.\nAlphaGenome 2, and interactive Colab tutorials for expression conditioning are available today for non-commercial research via the AlphaGenome API and in private preview for commercial research. And soon, we will release AlphaGenome 2 Skills in Google Antigravity, our agentic development platform. The combination of specialized models, like AlphaGenome 2, with powerful agentic science tools like Gemini 4 in Antigravity, will help scientists accelerate research and make new discoveries.\nWe are hugely grateful to our community of trusted testers for their feedback on AlphaGenome 2, as well as the many individuals and researchers that helped create the datasets used to train it. We'd love to spotlight interesting AlphaGenome 2 use cases the community can learn from. Get in touch via this [form](https://forms.gle/ftBfHGH7NUrCZEjN6) by 30 November; selected projects may be eligible for additional quota and credits. We also want to be guided by community input to shape our future roadmap, please share your feedback and ideas in our[ community forum.](https://www.alphagenomecommunity.com/)\nPlease note that AlphaGenome and AlphaGenome 2 are intended for research use only and have not been validated or approved for clinical or diagnostic purposes.\nAcknowledgements\nThe core research work was done thanks to the contributions of Adam Gayoso, Anne Mottram, Alexander Karollus, Guido Novati, Pavol Drot\u00c3\u00a1r, John Reid, Laetitia Meng-Papaxanthos, Adam Kosiorek, Eirini Arvaniti, Vincent Dutordoir, Soham De, Tom Ward, Lai Hong Wong, Matteo Perino, Kyle Taylor, Jun Cheng, Natasha Latysheva, Joshua Pan, Dhavanthi Hariharan, Clare Bycroft, Lauren Nicolaisen, Demis Hassabis, Pushmeet Kohli and \u00c5\u00bdiga Avsec\nWe wish to thank the following people for their support and feedback including Gabriella Stanton, Charlie Taylor, Raina Thomas, Lucas Ten\u00c3\u00b3rio, Antonio Garc\u00c3a, Joseph Powell, Angli Xue, Trygve Bakken, Nelson Johansen, Junyue Cao, Ziyu Lu, Jacob Hepkema, Leopold Parts, Irina Voineagu, Souradeep Basu, Michal Zielinski, Jeff Cao, Ioannis Sarropoulos, Sarah Teichmann, Amanda Stafford, Eliseo Papa.\nFinally we wish to thank Evie Gray, Adriana Fernandez Lara, Alex Wilkins, Danielle Breen, Dimple Vijaykumar, Muinat Abdul, Chris Kwaku-Abdullahi, Kathryn Seager, Ryan Smith, Ross West and Gaby Pearl for their expertise in communicating this work.",
-    "topic": "research",
-    "tags": [
-      "release",
-      "models",
-      "api",
-      "agents",
-      "benchmark",
-      "research"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1259450,
-    "title": "Experience the art and legacy of Dr. Esther Mahlangu",
-    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
-    "published_at": "2026-11-11T09:00:00+00:00",
-    "fetched_at": "2026-11-11T14:58:15+00:00",
-    "source_id": "google-ai-blog",
-    "source_name": "Google AI Blog",
-    "extraction_method": "trafilatura",
-    "body": "Experience the art and legacy of Dr. Esther Mahlangu\nToday we\u2019re sharing the [first online retrospective of artist Dr. Esther Mahlangu](https://artsandculture.google.com/project/esther-mahlangu) on Google Arts & Culture, honoring her pioneering spirit on her 91st birthday. More than 45 stories and a rich archive covering her [art](https://artsandculture.google.com/story/_QVhsTxpEWbtnQ), [life](https://artsandculture.google.com/story/TQWRPyjN0Luu_g), and [legacy](https://artsandculture.google.com/story/AQUxh9rtUMe9mQ) are now accessible to a global audience.\nFor many years, I have worked closely with Esther and her family. It\u2019s a relationship built on years of research and a deep admiration for her as both an artist and a person. It was out of this long-standing connection that the vision for \u201c\u2018[Then I Knew I Was Good at Painting\u2019: Esther Mahlangu, a Retrospective](https://artsandculture.google.com/story/cAVhFwrQ8k2kag),\u201d was born.\nMy goal has always been to present a comprehensive exploration of her life and work, contributing to my long-standing research on South African women artists who have made an impact on the arts since the early 20th century.\nThrough my research, I gathered a rich collection of her work, including [large-scale murals](https://artsandculture.google.com/story/9wWRh4woZhmiOg), [intimate pieces](https://artsandculture.google.com/story/kgVhZwuHYWhn1g), and [rare archival materials](https://artsandculture.google.com/story/9AUB-bLz0QU8DQ). But the archives didn\u2019t include anything from her life before 1980, so crucial pieces of her history were missing. This void challenged us to find new ways to tell her full story.\nA collaboration session with Esther Mahlangu, Nontobeko Ntombela, and the Google team.\nIn collaboration with Google Arts & Culture, we used [AI to visually recreate Esther\u2019s undocumented memories](https://youtu.be/FWhQt-NfIKw). The process brought us closer to her work and prompted further recollections from Esther herself.\nThis project brought our curatorial and archival work together with the technical expertise of Google DeepMind and Google Arts & Culture Lab, alongside research and design studio Domestic Data Streamers\u2019 synthetic memories initiative. Through a series of [workshops and interviews](https://artsandculture.google.com/story/OwUBQR258WOrrw), we were able to [document a missing period](https://artsandculture.google.com/story/iQUxnW9XyhhFQg) of Mam' Esther's history, from when she started painting at age 10 until her first documented works in 1980. These stories \u2014 such as [the moment she discovered her talent for painting as a 10-year-old](https://artsandculture.google.com/story/JwXRghigf-9lOw) using feathers instead of a brush \u2014 became the source material for our work. Following the methodology from the [synthetic memories initiative](https://artsandculture.google.com/story/synthetic-memories/ewVh6MMjnKk7Yg) and using archival material, the team generated still images based on Esther\u2019s memories. They then used [Veo](https://deepmind.google/models/veo/) to turn the images into videos that brought Esther's early days to life.\nThe stories also contribute to the online archive of Esther\u2019s life on Google Arts & Culture. More than [45 exhibitions](https://artsandculture.google.com/search/exhibit?project=esther-mahlangu), curated in collaboration with Art of Contemporary Africa, Iziko Museums of South Africa, the British Museum, the Jean Pigozzi Collection, the National Museum of Women in the Arts, and Serpentine, tell the story of [how she came to be known](https://artsandculture.google.com/story/CwXRnb-h-CMBpA) in the world, through her [artwork](https://artsandculture.google.com/search/asset?project=esther-mahlangu-explore-artworks), archives, [Street View](https://artsandculture.google.com/search/streetview?project=esther-mahlangu), and more.\nThis project demonstrates a new way to approach the preservation of cultural heritage, with technology that\u2019s guided at every step by a respect for personal memory and historical accuracy.\nIt is my hope that this retrospective cements Esther\u2019s place as a pivotal voice in global contemporary art, invites audiences to reimagine the possibilities of her archive, and ensures her story and her artistic vision can inspire generations to come.\nExplore the exhibition at [goo.gle/esther-mahlangu](https://goo.gle/esther-mahlangu).",
-    "topic": "research",
-    "tags": [
-      "models",
-      "research",
-      "video",
-      "coding",
-      "tutorials",
-      "media"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1256461,
-    "title": "ChatGPT Plus for veterans and servicemembers",
-    "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-    "published_at": "2026-11-11T08:00:00+00:00",
-    "fetched_at": "2026-11-11T06:56:33+00:00",
-    "source_id": "openai-blog",
-    "source_name": "OpenAI Blog",
-    "extraction_method": "markdown_new",
-    "body": "[Skip to main content](#main)\n\n[OpenAI Home](https://openai.com/)\n\n- [Research](https://openai.com/research/index/)\n- Products\n- [Business](https://openai.com/business/)\n- [Developers](https://openai.com/api/)\n- [Company](https://openai.com/about/)\n- [Foundation(opens in a new window)](https://openaifoundation.org)\n\nLog in [Try ChatGPT(opens in a new window)](https://chatgpt.com/)\n\n- Research\n- Products\n- Business\n- Developers\n- Company\n- [Foundation(opens in a new window)](https://openaifoundation.org)\n\n[Try ChatGPT(opens in a new window)](https://chatgpt.com/)Login\n\nOpenAI\n\nNovember 11, 2026\n\n[Company](https://openai.com/news/company-announcements/)\n\n# ChatGPT Plus for veterans and servicemembers\n\nLoading\u2026\n\nShare\n\n20,000 veterans are using ChatGPT to build what comes next\n\n- [20,000 veterans are using ChatGPT to build what comes next](#000-veterans-are-using-chatgpt-to-build-what-comes-next)\n- [Preparing for civilian careers](#preparing-for-civilian-careers)\n- [Learning to use ChatGPT, together](#learning-to-use-chatgpt-together)\n- [What\u2019s next](#whats-next)\n\n- [20,000 veterans are using ChatGPT to build what comes next](#000-veterans-are-using-chatgpt-to-build-what-comes-next)\n- [Preparing for civilian careers](#preparing-for-civilian-careers)\n- [Learning to use ChatGPT, together](#learning-to-use-chatgpt-together)\n- [What\u2019s next](#whats-next)\n\n## 20,000 veterans are using ChatGPT to build what comes next\n\nIn the past year, more than 20,000 transitioning servicemembers and veterans have claimed a year of [ChatGPT Plus at no cost](https://openai.com/index/chatgpt-for-veterans/) after being offered free access by OpenAI. As Veterans Day approaches, that milestone gives us a chance to look at how veterans are using AI to prepare for civilian careers and to figure out what comes next for themselves and their families.\n\nThe effort started with veterans who work here at OpenAI, people who use these tools every day and know firsthand how challenging the transition can be. Beyond the free access, OpenAI Academy and our community partners have hosted more than a dozen trainings for nearly 1,000 members of the military community, [with seven more\u2060(opens in a new window)](https://academy.openai.com/home/events) scheduled before the year ends.\n\n## Preparing for civilian careers\n\nLeaving the military often means stepping into an unfamiliar job market and working out how years of service translate into a civilian role. Many veterans are turning to ChatGPT to organize their job search, rehearse for interviews, and explore paths they hadn\u2019t considered.\n\nAir Force veteran [Tilak Bhatnagar \u2060(opens in a new window)](https://www.linkedin.com/in/ACoAACLpKeMBgVdc2b2nami8B_Wr_EecZXqRfDY) used his free year to prepare for a dozen interviews, find the right words to describe his military experience to civilian employers, and weigh competing job offers. Along the way, those conversations helped him clarify what he actually wanted from life after active duty.\n\nHe ultimately took a role at a tech company. What he valued most was being able to pick up where he left off, returning to the same thread about his background, goals, and constraints. As he put it, \u201ceach conversation built on the last.\u201d\n\n[Sadarian Bell \u2060(opens in a new window)](https://www.linkedin.com/in/ACoAAFDy8p8BLQADQImjs514hHT6yRuJ2ym1r6k), also an Air Force veteran, started planning more than a year before he left the service. He used ChatGPT to map out his transition and to turn nearly a decade of military healthcare experience into a civilian r\u00e9sum\u00e9.\n\nTo prepare for interviews, he practiced out loud using ChatGPT voice mode, working through one question at a time until his answers felt natural. \u201cIt has genuinely become my career coach,\u201d Sadarian said, though he also learned to recognize when he\u2019d had enough help and could trust his own judgment.\n\nFor Navy veteran [Kelli Ramirez \u2060(opens in a new window)](https://www.linkedin.com/in/kelliann-ramirez-hart-540a475a/), the transition was a chance to chase a long-held dream: becoming a published author. She\u2019d already invested in a book-writing course to sharpen her craft, and ChatGPT filled in the gaps. \u201cChatGPT helped me organize ideas, ask questions about publishing, and work through the Amazon Kindle Direct Publishing process,\u201d she said.\n\nKelli has since published two books, which she says \u201creflect my desire to help women approach technology with confidence and, for those who share my Christian faith, with wisdom grounded in that faith.\u201d\n\n## Learning to use ChatGPT, together\n\nNot everyone arrives confident about using AI tools, which is why OpenAI Academy gives veterans, transitioning servicemembers, and military spouses a place to learn alongside people who understand what they\u2019re going through.\n\nOpenAI recently wrapped our first six-event Academy series with [Veterans Forge\u2060(opens in a new window)](https://veteransforge.org/), focused on helping veterans and military families use ChatGPT to work toward their goals. That pilot, together with workshops alongside AI Collective Hampton Roads and NPower, is shaping what we offer veterans next.\n\nAt one [workshop in Reston, Virginia\u2060(opens in a new window)](https://academy.openai.com/en/public/events/openai-academy-for-veterans-w8zz8dfrts), nearly [100 veterans and active-duty servicemembers\u2060(opens in a new window)](https://www.linkedin.com/posts/erinrosemarie_veterans-ai-aicommunity-activity-7440044135958384640-j7S-) explored ways to put AI to work. Participant [Ryan Kaono-Wedemeyer\u2060(opens in a new window)](https://www.linkedin.com/in/ryan-kaono-wedemeyer) learned to start by writing out a detailed account of his military experience, then asking AI to help shape it into a civilian r\u00e9sum\u00e9.\n\nInstructor [Erin Marie\u2060(opens in a new window)](https://www.linkedin.com/posts/erinrosemarie_veterans-ai-aicommunity-activity-7440044135958384640-j7S-) helped participants build custom GPTs to support their transitions, and watched people who walked in skeptical begin finding ways the tools could genuinely help them.\n\nIn Louisville, Kentucky, [more than 80 Legionnaires\u2060(opens in a new window)](https://www.linkedin.com/posts/veterans-forge_theamericanlegion-veteransforge-veterans-activity-7499820737151541248-PqzY) attended three AI training sessions at the American Legion\u2019s national convention. For those who can\u2019t make it to an event, our [online veterans collection\u2060(opens in a new window)](https://academy.openai.com/public/collections/veterans) and [100 chats for veterans\u2060(opens in a new window)](https://chatgpt.com/use-cases/veterans) offer examples to try on your own.\n\n## What\u2019s next\n\nWe\u2019re continuing this work with partners across the country through the rest of the year:\n\n- November 12: [NPower event in St. Louis\u2060(opens in a new window)](https://academy.openai.com/public/events/chatgpt-for-whats-next-st-louis-mo-0khw38ivta)\n- November 14: [Nashville event with Veterans Forge and Wounded Warrior Project\u2060(opens in a new window)](https://academy.openai.com/public/events/chatgpt-for-veterans-nashville-tn-dix3h7movo)\n- November 17: [30-minute virtual session\u2060(opens in a new window)](https://academy.openai.com/public/events/chatgpt-for-veterans-explore-your-next-career-move-9ogzt3abfx)\n- November 19: [NPower event in Dallas\u2060(opens in a new window)](https://academy.openai.com/public/events/chatgpt-for-whats-next-dallas-tx-n6del7j00o)\n- November 21: [NPower event in San Antonio\u2060(opens in a new window)](https://academy.openai.com/public/events/chatgpt-for-whats-next-san-antonio-tx-x48nh426r8)\n\nOur goal is to help veterans and military families carry the skills they built in service into whatever work they choose next. We\u2019re grateful to [ID.me\u2060(opens in a new window)](http://ID.me) for helping servicemembers and veterans access the free-year offer, and to our community partners for making these events possible.\n\nThis Veterans Day, OpenAI thanks veterans for their service and for contributing to their communities.\n\n[See if you\u2019re eligible for a free year of ChatGPT Plus.\u2060(opens in a new window)](https://chatgpt.com/veterans-claim)\n\n- [2026](https://openai.com/news/?tags=2026)\n- [Community](https://openai.com/news/?tags=community)\n\n## Author\n\nOpenAI\n\n## Keep reading\n\n[View all](https://openai.com/news/)\n\n\n\n[Helping caregivers use AI in everyday lifeCompanyNov 10, 2026 Helping caregivers use AI in everyday life - Company - Nov 10, 2026](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life/)\n\n\n\n[Closing the AI guidance gap in educationCompanyNov 10, 2026 Closing the AI guidance gap in education - Company - Nov 10, 2026](https://openai.com/index/closing-ai-guidance-gap-education/)\n\n\n\n[Work at the Frontier: AI\u2019s effect on freelance workCompanyNov 10, 2026 Work at the Frontier: AI\u2019s effect on freelance work - Company - Nov 10, 2026](https://openai.com/index/ai-effect-on-freelance-work/)\n\nResearch\n\n- [Research Index](https://openai.com/research/index/)\n- [Research Overview](https://openai.com/research/)\n- [Economic Research](https://openai.com/signals/)\n\nLatest Advancements\n\n- [GPT-6.1 Sol](https://openai.com/index/introducing-gpt-6-1-sol/)\n- [GPT-6 Astra](https://openai.com/index/gpt-6-astra/)\n- [GPT-5.6](https://openai.com/index/gpt-5-6/)\n- [GPT-5.5](https://openai.com/index/introducing-gpt-5-5/)\n\nSafety\n\n- [Safety Approach](https://openai.com/safety/)\n- [Deployment Safety(opens in a new window)](https://deploymentsafety.openai.com/)\n- [Security & Privacy](https://openai.com/security-and-privacy/)\n- [Trust & Transparency](https://openai.com/trust-and-transparency/)\n\nProducts\n\n- [ChatGPT(opens in a new window)](https://chatgpt.com/)\n- [ChatGPT Business(opens in a new window)](https://chatgpt.com/business/)\n- [ChatGPT Enterprise(opens in a new window)](https://chatgpt.com/business/enterprise/)\n- [ChatGPT for Education(opens in a new window)](https://chatgpt.com/business/education/)\n- [Codex](https://chatgpt.com/codex/)\n- [Dots(opens in a new window)](https://chatgpt.com/features/dots)\n- [Release Notes](https://openai.com/products/release-notes/)\n\nAPI Platform\n\n- [Overview](https://openai.com/api/)\n- [API Log In(opens in a new window)](https://platform.openai.com/login)\n- [Docs(opens in a new window)](https://developers.openai.com/api/docs)\n\nBusiness\n\n- [Overview](https://openai.com/business/)\n- [Solutions](https://openai.com/solutions/)\n- [Resources](https://openai.com/business/learn/)\n- [Plugins](https://openai.com/business/plugins/)\n- [Customer Stories](https://openai.com/business/customer-stories/)\n- [Partner Network](https://openai.com/business/partners/)\n- [Contact Sales](https://openai.com/contact-sales/)\n\nDevelopers\n\n- [Plugins(opens in a new window)](https://developers.openai.com/plugins)\n- [Models(opens in a new window)](https://developers.openai.com/api/docs/models)\n- [Docs(opens in a new window)](https://developers.openai.com/)\n- [Resources(opens in a new window)](https://developers.openai.com/learn)\n- [Developer Forum(opens in a new window)](https://community.openai.com/)\n\nCompany\n\n- [About Us](https://openai.com/about/)\n- [Our Charter](https://openai.com/charter/)\n- [Careers](https://openai.com/careers/)\n- [News](https://openai.com/news/)\n\nSupport\n\n- [Help Center(opens in a new window)](https://help.openai.com/)\n- [OpenAI Status(opens in a new window)](https://status.openai.com)\n\nMore\n\n- [Stories](https://openai.com/stories/)\n- [Academy](https://openai.com/academy/)\n- [Supply Co.](https://openai.com/supply/)\n- [Livestreams](https://openai.com/live/)\n- [Podcast](https://openai.com/podcast/)\n- [RSS](https://openai.com/news/rss.xml)\n\nTerms & Policies\n\n- [Terms of Use](https://openai.com/policies/terms-of-use/)\n- [Privacy Policy](https://openai.com/policies/privacy-policy/)\n- [Other Policies](https://openai.com/policies/)\n\n[(opens in a new window)](https://x.com/OpenAI) [(opens in a new window)](https://www.youtube.com/OpenAI) [(opens in a new window)](https://www.linkedin.com/company/openai) [(opens in a new window)](https://github.com/op",
-    "topic": "product",
-    "tags": [
-      "product",
-      "release",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "safety"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1261195,
-    "title": "Local AI 301: Quantization",
-    "url": "https://www.youtube.com/watch?v=il0dgxjpoC0",
-    "published_at": "2026-11-11T06:39:06+00:00",
-    "fetched_at": "2026-11-11T14:58:18+00:00",
-    "source_id": "hugging-face",
-    "source_name": "Hugging Face",
-    "extraction_method": "youtube",
-    "body": "Learn about quantization in this livestream and get started with quantization using llama.cpp and vLLM.\nProgram: \n-  Introduction to Quantization, Merve Noyan, Hugging Face\n- Calibration based quantization, Colin Kealty (aka bartowski), RedHat\n- Quantization Aware Distillation, Maxime Labonne, Aditya Tadimeti, LiquidAI\n- Fast Microscaling Formats on Any GPU with vLLM, Michael Goin, RedHat\n\nauthor: Hugging Face\n\nvideo: https://www.youtube.com/embed/il0dgxjpoC0",
-    "topic": "infrastructure",
-    "tags": [
-      "models",
-      "video",
-      "infrastructure",
-      "coding",
-      "education"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1258432,
-    "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-    "url": "https://huggingface.co/blog/qvac/botpsy",
-    "published_at": "2026-11-11T05:01:16+00:00",
-    "fetched_at": "2026-11-11T06:56:51+00:00",
-    "source_id": "huggingface-blog",
-    "source_name": "Hugging Face Blog",
-    "extraction_method": "trafilatura",
-    "body": "[\n](#botpsy-on-device-personal-assistant-with-a-sub-billion-parameter-agentic-language-model)\nBotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model\n[Team Article](/blog)\nFrontier cloud LLMs carry high operational costs that can fluctuate unexpectedly, and relying on such third-party models introduces vulnerabilities, as providers can modify, deny, or deprecate access at any time. Furthermore, proprietary models offer limited customization for specific workflows, while posing risks to privacy, data control, and transparency. Besides, not every task demands frontier-level intelligence: small, specialized agents can be equally capable on specific tasks and significantly cheaper to run, since many routine or smaller workloads can be processed efficiently on-device. As intelligence per parameter continues to improve rapidly, we aim to stand at the forefront of this shift toward performant, privacy-focused, self-hosted models.\nTether AI Research introduces BotPsy, a 0.8B-parameter model introduce BotPsy, a 0.8B-parameter model designed for function calling and agentic workflows, built on top of Qwen3.5-0.8B and suitable for on-device deployment. BotPsy is a \"personal assistant\" that uses tools to perform a variety of simple tasks for the user, in domains such as web search & research, travel & lifestyle, commerce & finance, business & customer operations, device & vehicle control, files & documents, calendar, and email & messaging. Due to its small parameter count, it is best suited to tasks of low to medium difficulty. BotPsy achieves state-of-the-art (SOTA) tool-use and agentic performance for its size, outperforming every model of up to 1.2B parameters that we tested (Figures 1 and 2). Designed for secure on-device workflows, it provides exceptional instruction-following reliability and efficiency while keeping user data private. As a small model, BotPsy still makes mistakes and is not intended for high-stakes use; please read the [Intended Use and Limitations](#intended-use-and-limitations) for more information.\n\ud83e\udd17 [Model (safetensors)](https://huggingface.co/qvac/BotPsy-0.8B) | \ud83d\udce6 [GGUFs (bf16, Q8, Q4)](https://huggingface.co/qvac/BotPsy-0.8B-GGUFs)\n[\n](#copyright-complaints)\nCopyright Complaints\nWe will take appropriate actions in response to notice of copyright infringement. If you believe your work has been used or copied in a manner that infringes upon your intellectual property rights, please email [data-apps@tether.io](mailto:data-apps@tether.io) identifying and describing both the copyrighted work and alleged infringing content to file a notice of infringement.\n[\n](#key-highlights)\nKey Highlights\n[\n](#benchmark-results)\nBenchmark results\n- Twice the performance of its base model: BotPsy roughly doubles the agentic capability of Qwen3.5-0.8B-Think on key benchmarks: BFCL v4 rises from 23.4 to 44.0, ACEBench from 30.1 to 58.7, and \u03c4-bench from 23.2 to 51.5 (mean of the retail, telecom and banking subsets).\n- Best agent in its category: BotPsy outperforms leading models in the \u22641.2B-parameter weight class (Qwen3.5-0.8B-Think, LFM2.5-1.2B-Think, MiniCPM5-1B-Think) on all six tool-use and agentic benchmarks: BFCL v4, ACEBench, \u03c4-bench, ToolSandbox, Claw-Eval and BrowseComp-Plus.\n- Outperforms its larger sibling: BotPsy has the highest score of all models tested on five of the six benchmarks, beating Qwen3.5-2B-Think, a model 2.5\u00d7 its size, on BFCL v4 (44.0 vs 37.7), ACEBench (58.7 vs 55.4), \u03c4-bench (51.5 vs 46.5), ToolSandbox (64.6 vs 41.2) and BrowseComp-Plus (4.5 vs 2.8). Only on Claw-Eval does Qwen3.5-2B-Think lead (48.9 vs 46.5).\n[\n](#model-capabilities)\nModel capabilities\n- More reliable in multi-turn workflows: On \u03c4\u00b2-bench, where the agent must hold a long customer conversation, follow a strict policy, and act on the customer's behalf, it scores 82.5 in telecom, ahead of Qwen3.5-2B-Think (69.3). On BFCL v4's multi-turn tasks, it rises from 7.5 to 46.1 over its base, nearly double Qwen3.5-2B-Think (23.8). Grouped by application, its multi-step scores lead all models tested in commerce and services (58.3 vs 47.4 for the next best, Qwen3.5-2B-Think) and in device and system management (46.1 vs 31.9).\n- Knows when (not) to call tools: An agent that acts must also know when not to act. On BFCL v4's hallucination tests, which check that the model declines when no appropriate tool exists, BotPsy scores 86.1, the highest of all models tested. On ACEBench's special cases, where the request is incomplete, contains wrong parameters, or cannot be served by the given tools, it scores 51.3, up from 13.7 for its base model.\n- Follows instructions while preserving knowledge: BotPsy specializes in tool use while preserving general skills. Instruction following improves sharply, with IFEval rising from 59.7 to 90.8 and IFBench from 22.0 to 55.9, the highest IFBench score of all models tested. General knowledge also improves, with GPQA Diamond rising from 33.2 to 38.1 and MMLU-Pro from 41.6 to 48.9. On all four benchmarks, BotPsy outperforms every other model of 1.2B parameters or fewer that we tested.\n[\n](#safety-efficiency-and-deployment)\nSafety, efficiency and deployment\n- Safer than leading models in its category: In automated red-teaming across six harm categories, BotPsy produces unsafe responses 21% of the time, compared with 36% for its base model. This is the lowest rate of all models of up to 1.2B parameters (LFM2.5-1.2B-Think: 35%; MiniCPM5-1B-Think: 47%). Under prompt-injection attacks, which matter most for agents that read untrusted tool outputs, the unsafe rate drops from 46% for its base model to 31%.\n- More efficient reasoning and less looping: On questions that all five models answer correctly, BotPsy reaches the answer with about 3\u00d7 fewer reasoning tokens than its base model on GPQA Diamond (3,690 vs 11,563) and 2.7\u00d7 fewer on MMLU-Pro (1,912 vs 5,105). Across all IFBench attempts, its rate of getting stuck in repetitive reasoning loops falls from 22.9% to 1.4%, and runs that hit the 32k-token limit fall from 28.3% to 0.2%. Shorter, more decisive reasoning should reduce latency on-device.\n- Open-source and ready to use: BotPsy will be released with open weights under the Apache 2.0 license for research and educational use. It will be available in three precisions (bf16, Q8, Q4), as Hugging Face safetensors and as GGUF files for the QVAC SDK and llama.cpp.\n[\n](#broader-vision)\nBroader Vision\nBuilding upon the foundation of BotPsy, future development by Tether Data, S.A. de C.V. (\u201cTether AI Research\u201d, \u201cwe\u201d, \u201cour\u201d) will focus on expanding on-device agentic capabilities to seamlessly integrate with an even broader array of hardware and local services. Tether's Hypersearch will evolve to support more robust decentralized peer-to-peer (P2P) queries, further ensuring private, encrypted web searches that bypass corporate trackers. QVAC Fabric local fine-tuning mechanisms will be optimized to adapt more deeply to individual user preferences, workflows, and specialized tool environments. Future iterations will allow the smartphone interface to smoothly delegate heavy computational tasks to home PCs or trusted secure P2P nodes during offline-online transitions. Privacy protocols will be continuously strengthened to guarantee that all personal data, credentials, and decisions remain strictly on local hardware. Collaborative features will be introduced to allow secure agent-to-agent communication across trusted local networks without compromising user confidentiality. Ultimately, these advancements will solidify BotPsy as a fully autonomous, highly capable personal AI ecosystem that keeps users entirely in control of their digital lives.\n[\n](#methodology)\nMethodology\nBotPsy is based on Qwen3.5-0.8B and is post-trained in four sequential stages: Supervised Fine-Tuning (SFT), Multi-teacher On-Policy Distillation (MOPD), and two rounds of Reinforcement Learning (RL). Each stage uses the previous stage's best checkpoint as its starting point and benefits from a different learning signal: imitation of reference trajectories, the token distributions of much larger teacher models, and rule-based tool-calling rewards (see Figure 3).\n[\n](#training-procedure-four-stages-three-types-of-feedback)\nTraining procedure: four stages, three types of feedback\nOur approach uses four stages of training, which learn from three types of signal: demonstrations, specialist teachers, and verifiable rewards.\nLearning from demonstrations (SFT)\nWe first perform full-parameter supervised fine-tuning on tool-use conversations. These include multi-turn agent trajectories from simulated environments, replayed single, parallel and multi-step calls, and cases where no tool should be called.\nLearning from teachers (MOPD)\nNext, the student is trained with on-policy distillation (OPD): it generates its own responses, and a specialist teacher provides feedback on every token, using the per-token reverse KL divergence as the training signal. To build the teachers, we first RL-trained three Qwen3.5-4B models to specialize in tool use, general reasoning, and instruction following. During training, every prompt is routed to one of these teachers. This stage mainly aims to recover knowledge and instruction following, which degraded during the SFT stage, although the tool-use metrics also increase (see Figure 4).\nLearning from rules and environments (RL stages)\nFinally, the model is trained with reinforcement learning using DAPO [1], learning only from rewards computed by rules and verifiers. The first round focuses on tool calling, accompanied by instruction following and STEM multiple-choice questions. As in Tool-N1 [2], the tool-calling reward first checks the reasoning and tool-call format. Instead of Tool-N1's binary correctness reward, however, it gives fine-grained partial credit in the spirit of ToolRL [3], matching the predicted tool names, argument names, and argument values against the ground truth.\nThe second round widens the training mix to general-domain verifiable tasks: math, code, knowledge (multiple-choice) questions, instruction following, structured outputs, and multi-step tool use in a simulated workplace environment. Although this mix contains no multi-turn conversations, it further improves multi-turn function calling.\n[\n](#data-composition)\nData composition\nEach stage of training uses a different data mixture (Figure 5). The SFT stage focuses mainly on tool use and prepares the ground for the subsequent stages. The MOPD mixture combines tool-use, knowledge and instruction-following data, both to further improve function calling and to recover the general-domain regressions from the SFT stage. The first RL stage again focuses mainly on tool use, while the second RL stage shifts the balance toward general-domain data (instruction following, knowledge, math and code), keeping a smaller share of tool use.\n[\n](#results)\nResults\n[\n](#tool-use--agents)\nTool use & agents\nBotPsy roughly doubles the tool-use performance of its Qwen3.5-0.8B base and is the strongest of the five models on five of the six agentic benchmarks: BFCL v4 (44.0 vs 23.4), ACEBench (58.7 vs 30.1), \u03c4-bench (51.5 vs 23.2), BrowseComp-Plus (4.5 vs 1.9) and ToolSandbox (64.6 vs 30.5). On all five, it is also ahead of Qwen3.5-2B-Think, a model 2.5\u00d7 its size (37.7, 55.4, 46.5, 2.8 and 41.2 respectively; see Table 1). On Claw-Eval, Qwen3.5-2B-Think leads (48.9 vs 46.5).\n| Benchmark | BotPsy-0.8B ours |\nQwen3.5-0.8B-Think base \u00b7 1\u00d7 |\nQwen3.5-2B-Think 2.5\u00d7 |\nLFM2.5-1.2B-Think 1.5\u00d7 |\nMiniCPM5-1B-Think 1.25\u00d7 |\n|---|---|---|---|---|---|\n| BFCL v4\u00b9 | 44.0 | 23.4 | 37.7 | 28.1 | 22.8 |\n| ACEBench\u00b2 | 58.7 | 30.1 | 55.4 | 39.4 | 24.5 |\n| \u03c4-bench\u00b3 | 51.5 | 23.2 | 46.5 | 6.5 | 28.8 |\n| Claw-Eval\u2074 | 46.5 | 39.3 | 48.9 | 31.6 | 31.0 |\n| BrowseComp-Plus\u2075 | 4.5 | 1.9 | 2.8 | 0.2 | 0.8 |\n| ToolSandbox\u2076 | 64.6 | 30.5 | 41.2 | 45.7 | 28.1 |\n| Average | 45.0 | 24.7 | 38.8 | 25.3 | 22.7 |\nTable 1: Tool-use and agentic benchmarks",
-    "topic": "agents",
-    "tags": [
-      "release",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "safety"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1261150,
-    "title": "Fable 5.2 Is Quite Insane!",
-    "url": "https://www.youtube.com/shorts/Mt54ez7xsiI",
-    "published_at": "2026-11-11T04:59:41+00:00",
-    "fetched_at": "2026-11-11T14:58:18+00:00",
-    "source_id": "matt-wolfe",
-    "source_name": "Matt Wolfe",
-    "extraction_method": "youtube",
-    "body": "Sharing the latest news and advancements in AI\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n\u274c Twiter/X: https://x.com/mreflow\n\ud83d\uddbc\ufe0f Instagram: https://instagram.com/mr.eflow\n\ud83e\uddf5 Threads: https://www.threads.net/@mr.eflow\n\ud83d\udfe6 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n\ud83d\udc4d Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet\u2019s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence\n\nauthor: Matt Wolfe\n\nvideo: https://www.youtube.com/embed/Mt54ez7xsiI",
-    "topic": "media",
-    "tags": [
-      "video",
-      "coding",
-      "enterprise",
-      "media",
-      "news",
-      "tools"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1258414,
-    "title": "How AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
-    "url": "https://blogs.nvidia.com/blog/ai-recycling-startups/",
-    "published_at": "2026-11-11T03:00:20+00:00",
-    "fetched_at": "2026-11-11T06:56:51+00:00",
-    "source_id": "nvidia-blog",
-    "source_name": "NVIDIA Blog",
-    "extraction_method": "trafilatura",
-    "body": "[NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum](https://blogs.nvidia.com/blog/korean-startup-investments-msit/)\nAs world leaders gather for COP31 in T\u00fcrkiye, the event\u2019s [emphasis on zero waste](https://cop.sifiratikvakfi.org/en/news/president-erdogans-cop31-call-zero-waste-movement-is-the-strongest-bridge/) puts a practical challenge in focus: how to keep products and materials in use for longer. Globally, [less than 7%](https://circularity-gap.world/updates-collection/global-circularity-rate-fell-to-6-9---despite-growing-recycling) of the materials entering the economy come from recycled or reused sources. Municipal solid waste generation accounts for over [2 billion tons](https://www.unep.org/en/publications/report/global-waste-management-outlook-2024) of trash per year \u2014 a figure that could [nearly double by 2050](https://www.weforum.org/stories/nature-and-biodiversity/circular-economy-waste-management-unep).\nAI and robotics are helping change this trajectory, as innovators around the globe improve sorting to recover resources that would otherwise end up in landfills.\n\u201cA more circular economy relies on making better use of what we already have,\u201d said Josh Parker, head of sustainability at NVIDIA. \u201cAI can help us understand what\u2019s in a waste stream, identify what can be recovered and automate the work of sorting it. We\u2019re giving innovators the computing tools to make those processes more effective and bring them to more places.\u201d\nSee how four members of the [NVIDIA Inception](https://www.nvidia.com/en-us/startups/) program for startups are applying AI to keep valuable materials in circulation.\nRecycled plastic is only used if its cost and quality can compete with new material. Too often it can\u2019t: Incoming waste is of inconsistent quality, sorting depends on hard-to-find manual labor and mixed scrap ends up downcycled into low-grade products.\nThe founders of AIRECO, a Taiwan-based startup, believe that AI sorting can cut down the cost and improve the quality of recycling to make these materials more commercially useful. The company uses vision AI to sort plastics more finely, enabling materials to be plucked out of mixed scrap piles for closed-loop recycling, where used items are reprocessed into new versions of the same product.\n\u201cThe finer you sort, the more you can recycle,\u201d said Chun-Feng Liu, founder and CEO of AIRECO. \u201cWith finely sorted material, it\u2019s more likely that an item can stay in the loop \u2014 a plastic bottle recycled back into a bottle again and again, rather than ending up in other products that are hard to recycle further.\u201d\nThe company uses [NVIDIA Jetson Orin NX](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/) modules to run inference across its pilot line at a recycling plant in Tainan, including to drive robotic arms that pick targets off a conveyor belt. Recognition accuracy on the test line tops 95%.\nIn a full production line planned for next year, the team aims to nearly triple annual waste processing capacity from 18,000 to 48,000 tons while cutting operating costs by 85%.\nAt material recovery facilities, the plants that separate household recyclables, sorting must be done in real time at fast-moving conveyor belts \u2014 requiring rapid analysis to identify and sort items.\nEverestLabs AI, a U.S. startup, deploys computer vision-guided robots on those sorting lines. About 150 robots are currently deployed in facilities across North America and Australia.\n\u201cOther robots have infinite time to finish their tasks,\u201d said R. Paul Singh, CEO of EverestLabs AI. \u201cWe don\u2019t have that luxury because our conveyor belts are going to come in at a certain speed, and we have to act at a fast clip before the material moves. It\u2019s a real-time game.\u201d\nEverestLabs runs AI inference on NVIDIA RTX GPUs at the edge and trains its models on [NVIDIA data center GPUs](https://www.nvidia.com/en-us/data-center/technologies/rubin/), optimized using NVIDIA CUDA. The company estimates its deployed systems have so far identified about 40 billion objects, recycled roughly 25,000 tons of material and avoided about 30,000 metric tons of carbon dioxide emissions.\nTheir team is constantly working to improve its models to correctly classify and pick every kind of object while capturing metadata about the material type, brand and packaging of each. They\u2019re also shipping agentic AI tools to provide actionable data to recycling facility staff, from floor managers to executives responsible for multiple facilities \u2014 and are looking to extend that capability to adjacent industries.\nRecycling plants can process tens of thousands of tons of waste a day, yet operators have long judged what\u2019s on the belt by manually sampling less than 1% of it.\nU.K. startup Greyparrot built its Analyzer platform to change that. Mounted above conveyor belts, it uses computer vision to identify each passing object by material and brand, even in dusty environments or poor lighting on belts moving up to 4 meters a second.\n\u201cWaste changes all the time. It shifts by hour, by season, by supplier,\u201d said Ambarish Mitra, cofounder of Greyparrot. \u201cBefore, operators guessed based on a tiny sample, and now they can see exactly what\u2019s on the belt.\u201d\nGreyparrot uses NVIDIA GPUs to train AI models on billions of objects, while NVIDIA Jetson modules run rapid detection at the edge. More than 300 Analyzer systems, operating in over 20 countries, have made over a trillion bounding box detections to date \u2014 reducing the time needed to check 15 tons of waste from 375 hours to just six.\nFacilities using the real-time data from Analyzer report efficiency gains of 10% to 30%. At global packaging company Amcor, the solution helped increase the yield of [food-grade plastics by 12%](https://www.greyparrot.ai/resources/case-studies/amcor-case-study-a-12-lift-in-food-grade-polypropylene-yield). Brands including Coca-Cola, Colgate-Palmolive and Kenvue also use Greyparrot technology to measure how their packaging is recycled in real sorting plants.\nEurope generates [nearly 7 million tons](https://www.eea.europa.eu/en/analysis/publications/management-of-used-and-waste-textiles-in-europes-circular-economy) of used textiles a year. About a quarter of these textiles are collected separately and sorted by hand into hundreds of categories, destined for uses ranging from vintage resale to downcycling as furniture filling or cleaning cloths. The work is slow, costly and hard to staff, which keeps the value of reusable garments buried.\nreverse.fashion, a Berlin-based startup, is helping automate the job with high-resolution computer vision. Its system identifies product type, defects, color, size, brand, fabric construction, season and style and assigns each garment to its most valuable category.\n\u201cCompared to classical waste sorting, our AI models have to run at very high resolution because humans are picky with textiles,\u201d said Karsten Pufahl, cofounder and chief technology officer of reverse.fashion. \u201cThe computer vision pipeline needs to spot small defects to determine the quality and potential value of each garment.\u201d\nAs it moves across a conveyor belt at 3 meters a second, each textile analyzed by Reverse Fashion passes through over a dozen vision AI models optimized with [NVIDIA TensorRT](https://developer.nvidia.com/tensorrt) software and running on [NVIDIA Jetson](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/) modules at the edge. The models are trained on NVIDIA GPUs in workstations and the cloud.\nThe system sorts in an hour what would\u2019ve previously taken a week to sort, Pufahl estimates, and is currently rolling out to facilities in Europe.\nExplore more [NVIDIA-powered sustainability applications](https://www.nvidia.com/en-us/case-studies/?filters=%7B%22Industries%22%3A%5B%22Sustainability%22%5D%7D).\nRelated News",
-    "topic": "infrastructure",
-    "tags": [
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "research",
-      "infrastructure"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1261210,
-    "title": "Pick Problems That Survive When AI Solves Coding - Ara Khan, Cline",
-    "url": "https://www.youtube.com/watch?v=iK9gmxXyBR0",
-    "published_at": "2026-11-11T00:00:32+00:00",
-    "fetched_at": "2026-11-11T14:58:18+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "What will you work on once frontier labs solve coding? Ara Khan traces the rise of coding agents and where recursive self-improvement takes them next, connecting the feedback loops across evals, agent harnesses, inference and training. He separates measured progress from hype to help you find the real bottlenecks and choose problems that will last.\n\nAra Khan, Cline: https://x.com/arafatkatze | https://cline.bot\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/iK9gmxXyBR0",
-    "topic": "infrastructure",
-    "tags": [
-      "agents",
-      "benchmark",
-      "video",
-      "infrastructure",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1430088,
-    "title": "Do Multimodal Models Imagine Electric Sheep?",
-    "url": "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep",
-    "published_at": "2026-11-11T00:00:00+00:00",
-    "fetched_at": "2026-12-01T14:35:59+00:00",
-    "source_id": "apple-machine-learning",
-    "source_name": "Apple ML Research",
-    "extraction_method": "trafilatura",
-    "body": "[content type paper](/research/)published November 2026\nDo Multimodal Models Imagine Electric Sheep?\nAuthorsSanthosh Kumar Ramakrishnan*, Carl Vondrick*, Raja Giryes*, Philipp Kr\u00c3\u00a4henb\u00c3\u00bchl, Vladlen Koltun\nDo Multimodal Models Imagine Electric Sheep?\nAuthorsSanthosh Kumar Ramakrishnan*, Carl Vondrick*, Raja Giryes*, Philipp Kr\u00c3\u00a4henb\u00c3\u00bchl, Vladlen Koltun\nYes. We find that large multimodal models develop mental imagery when solving spatial puzzles, and they do imagine sheep when solving sheep puzzles. We fine-tune a Qwen3.5 VLM to solve twelve diverse visual reasoning tasks \u00e2 including tangram, jigsaw, sokoban, 3D mental rotation, and rush hour \u00e2 that require understanding geometry, spatial relationships, and the consequences of actions. By supervising the model to predict the open-loop sequence of actions to solve a puzzle from an initial state, we show that the model\u00e2s activations after each action encode meaningful visual information about the intermediate state. This finding suggests that an imperfect visual world model begins to form as a byproduct of learning to select correct actions, in the absence of any explicit visual supervision. Building on this observation, we study two techniques to sharpen and use the mental images formed by the model. We find that integrating as few as sixteen visual tokens per step into the chain of thought improves the average solve rate from 83% to 89%, with particularly strong gains on reasoning-heavy tasks such as jigsaw and 3D mental rotation. Code is available at\n[https://github.com/apple-aiml-research/ml-mental-imagery](https://github.com/apple-aiml-research/ml-mental-imagery)\n- * Equal contribution\nSceneScout: Towards AI Agent-driven Access to Street View Imagery for Blind Users\nJuly 7, 2025[research area Accessibility](/research/?domain=Accessibility), [research area Human-Computer Interaction](/research/?domain=Human-Computer%20Interaction)[conference CHI](/research/?event=CHI)\nPeople who are blind or have low vision (BLV) may hesitate to travel independently in unfamiliar environments due to uncertainty about the physical landscape. While most tools focus on in-situ navigation, those exploring pre-travel assistance typically provide only landmarks and turn-by-turn instructions, lacking detailed visual context. Street view imagery, which contains rich visual information and has the potential to reveal numerous\u00e2\u00a6\nDataset and Network Introspection ToolKit (DNIKit)\nAugust 16, 2023[research area Fairness](/research/?domain=Fairness), [research area Tools, Platforms, Frameworks](/research/?domain=Tools%2C%20Platforms%2C%20Frameworks)\nWe introduce the Data and Network Introspection toolkit [DNIKit](https://github.com/apple/dnikit), an open source Python framework for analyzing machine learning models and datasets. DNIKit contains a collection of algorithms that all operate on intermediate network responses, providing a unique understanding of how the network perceives data throughout the different stages of computation.\nWith DNIKit, you can:\n- create a comprehensive dataset\u00e2\u00a6",
-    "topic": "research",
-    "tags": [
-      "models",
-      "open-source",
-      "agents",
-      "research",
-      "infrastructure",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1436321,
-    "title": "TIDE: Every Layer Knows the Token Beneath the Context",
-    "url": "https://machinelearning.apple.com/research/tide-token-embedding",
-    "published_at": "2026-11-11T00:00:00+00:00",
-    "fetched_at": "2026-12-03T15:38:17+00:00",
-    "source_id": "apple-machine-learning",
-    "source_name": "Apple ML Research",
-    "extraction_method": "trafilatura",
-    "body": "[content type paper](/research/)published November 2026\nTIDE: Every Layer Knows the Token Beneath the Context\nAuthorsAjay Jaiswal, Lauren Hannah, Han-Byul Kim, Duc Hoang, Mehrdad Farajtabar, Minsik Cho\nTIDE: Every Layer Knows the Token Beneath the Context\nAuthorsAjay Jaiswal, Lauren Hannah, Han-Byul Kim, Duc Hoang, Mehrdad Farajtabar, Minsik Cho\nWe revisit a universally accepted but under-examined design choice in every modern LLM: a token index is looked up once at the input embedding layer and then permanently discarded. This single-injection assumption induces two structural failures: (i) the Rare Token Problem, where a Zipf-type distribution of vocabulary causes rare-token embeddings are chronically under-trained due to receiving a fraction of the cumulative gradient signal compared to common tokens; and (ii) the Contextual Collapse Problem, where limited parameters models map distributionally similar tokens to indistinguishable hidden states. As an attempt toaddress both, we propose TIDE, which augments the standard transformer with EMBEDDINGMEMORY: an ensemble of K independent MEMORYBLOCKs that map token indices to context-free semantic vectors, computed once and injected into every layer through a depth-conditioned softmax router with a learnable null bank. We theoretically and empirically establish the benefits of TIDE in addressing the issues associated with single-token identity injection as well as _improve performance _across multiple language modeling and downstream tasks.\nVideoFlexTok: Flexible-Length Coarse-to-Fine Video Tokenization\nJuly 2, 2026[research area Computer Vision](/research/?domain=Computer%20Vision)[conference ICML](/research/?event=ICML)\nVisual tokenizers map high-dimensional raw pixels into a compressed representation for downstream modeling. Beyond compression, tokenizers dictate what information is preserved and how it is organized. A de facto standard approach to video tokenization is to represent a video as a spatiotemporal 3D grid of tokens, each capturing the corresponding local information in the original signal. This requires the downstream model that consumes the\u00e2\u00a6\nFlexTok: Resampling Images into 1D Token Sequences of Flexible Length\nFebruary 19, 2025[research area Computer Vision](/research/?domain=Computer%20Vision)\nThis work was done in collaboration with Swiss Federal Institute of Technology Lausanne (EPFL).\nImage tokenization has enabled major advances in autoregressive image generation by providing compressed, discrete representations that are more efficient to process than raw pixels. While traditional approaches use 2D grid tokenization, recent methods like TiTok have shown that 1D tokenization can achieve high generation quality by eliminating grid\u00e2\u00a6",
-    "topic": "research",
-    "tags": [
-      "models",
-      "research",
-      "video",
-      "infrastructure",
-      "coding",
-      "education"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1261593,
-    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-    "url": "https://huggingface.co/blog/token-pooling",
-    "published_at": "2026-11-11T00:00:00+00:00",
-    "fetched_at": "2026-11-11T14:58:20+00:00",
-    "source_id": "huggingface-blog",
-    "source_name": "Hugging Face Blog",
-    "extraction_method": "trafilatura",
-    "body": "Feature Extraction \u2022 0.1B \u2022 Updated \u2022 95\n[\n](#token-pooling-aware-training-for-multi-vector-embedding-models)\nToken Pooling-Aware Training for Multi-Vector Embedding Models\n[Update on GitHub](https://github.com/huggingface/blog/blob/main/token-pooling.md)\nMulti-vector embedding models give each query token its own opportunity to find a match in a document. This makes them wonderfully expressive for search, but those document vectors add up quickly. A corpus with millions of documents can contain hundreds of millions of vectors!\nToken pooling makes these representations smaller by merging similar token vectors. The more aggressively I compress them, however, the easier it becomes to lose something useful. Pooling-aware training teaches the encoder to preserve the information that matters when its vectors are merged, helping you retrieve better from the same storage budget.\nIn this post, I'll explain how pooling works, train a model for compressed retrieval with Sentence Transformers, and explore the resulting quality and storage tradeoff. With pool_factor=4\n, my normally trained model retains 94.6% of its unpooled NanoBEIR nDCG@10, with a 4x reduction in document vectors. Token pooling-aware training raises that retention to 97.8% at the same storage budget! Let's see how.\nThis post builds on pooling-aware training studied in Stefan Josef's\n[Learn to Pool]and[LightOn's pooling regularization study], which also explores targeted training and adaptive budgets. Here, I'll focus on understanding the method and putting it to work with a short, reproducible Sentence Transformers example.\nPooling-aware training improves retrieval quality at the same vector budget. Details below.\n[\n](#table-of-contents)\nTable of Contents\n[Why Multi-Vector Retrieval Needs So Many Vectors](#why-multi-vector-retrieval-needs-so-many-vectors)[Token Pooling](#token-pooling)[Token Pooling-Aware Training](#token-pooling-aware-training)[Using the Trained Model](#using-the-trained-model)[Evaluation Results](#evaluation-results)[Combining Compression Techniques](#combining-compression-techniques)[References](#references)[Code and Models](#code-and-models)\n[\n](#why-multi-vector-retrieval-needs-so-many-vectors)\nWhy Multi-Vector Retrieval Needs So Many Vectors\nA single-vector embedding model compresses an entire document into one vector. [Multi-vector models](https://huggingface.co/blog/multi-vector-encoder) such as ColBERT instead keep a collection of contextual token vectors, allowing different parts of a query to match different parts of a document.\nFor example, a query about a laptop with a long battery life can find evidence about the laptop in one part of a document and battery endurance in another. With MaxSim scoring, each query vector selects its best matching document vector, and those scores are added together:\nEven with the 2-bit or 4-bit residual quantization supported by [Fast-PLAID](https://github.com/lightonai/fast-plaid), storing hundreds of vectors per document adds up. At 4 bits per residual coordinate, 200 vectors of 128 dimensions require 12.8 KB of quantized residuals per document, or 12.8 GB across a million documents. Pooling each document to 50 vectors reduces that to 3.2 GB, at the same dimensionality and precision.\nThe useful observation is that many document vectors can be similar. Several tokens might describe closely related concepts, creating an opportunity to represent them together.\n[\n](#token-pooling)\nToken Pooling\n[HierarchicalTokenPooling](https://sbert.net/docs/package_reference/multi_vector_encoder/modules.html#hierarchicaltokenpooling) groups similar token embeddings using [Ward hierarchical clustering](https://scikit-learn.org/stable/modules/clustering.html#hierarchical-clustering). Starting with one group per token vector, it repeatedly merges the two groups that cause the smallest increase in how spread out the vectors are within their groups. This spread is measured by the sum of squared distances from each vector to its group's mean, so Ward's method favors compact groups of similar vectors.\nThese merges build a hierarchy of progressively larger groups, letting us choose a level of compression that fits our budget. We then represent each group by its mean and normalize the resulting vectors again, ready for MaxSim scoring.\nYou can make compression proportional to document length:\nfrom sentence_transformers.multi_vector_encoder.modules import HierarchicalTokenPooling\npooling = HierarchicalTokenPooling(pool_factor=4)\nWith pool_factor=4\n, documents retain approximately one quarter of their original vectors, so longer documents can keep proportionally more capacity. By default, the first token is protected from merging and pooling applies only to document embeddings, leaving query embeddings unchanged.\n[\n](#choosing-a-pooling-budget)\nChoosing a Pooling Budget\nHierarchicalTokenPooling\noffers three alternative controls:\n| Setting | What it expresses |\n|---|---|\nmax_tokens=16 |\nA maximum of 16 vectors per document, including protected tokens. |\npool_factor=4 |\nApproximately one quarter of each document's original vectors. |\ndistance_threshold=... |\nA shared Ward merge-distance threshold, allowing vector counts to vary with embedding geometry. |\nThis distinction matters when document lengths vary. With pool_factor=4\n, a longer document can retain approximately one quarter of its vectors, allowing its representation to grow with its content. With distance_threshold\n, the vector count can grow when more distinct embeddings need to be preserved.\n[\n](#calibrating-adaptive-pooling)\nCalibrating Adaptive Pooling\nAdaptive pooling uses a shared distance threshold to merge similar embeddings more aggressively while preserving more vectors for documents with distinct content. It can be used with any multi-vector model, including one trained without a pooling-aware objective.\nRather than choosing a threshold manually, you can calibrate it for a target average vector count. Given a representative sample of your corpus in calibration_documents\n:\nfrom sentence_transformers import MultiVectorEncoder\nfrom sentence_transformers.multi_vector_encoder.modules import HierarchicalTokenPooling\nmodel = MultiVectorEncoder(\"lightonai/LateOn\")\ncalibration_embeddings = model.encode_document(calibration_documents)\nthreshold = HierarchicalTokenPooling.calibrate_distance_threshold(calibration_embeddings, target_tokens=16)\npooling = HierarchicalTokenPooling(distance_threshold=threshold)\n# Apply pooling, targeting an average of 16 vectors per document\ndocument_embeddings = model.encode_document(documents_to_index, token_pooling=pooling)\nCalibration only needs document embeddings and returns a threshold you can reuse when indexing. The target is an average, so individual documents can receive more or fewer than 16 vectors. The achieved average can also change on another corpus.\n[\n](#token-pooling-aware-training)\nToken Pooling-Aware Training\nPooling can already be useful on an ordinary multi-vector model. The difficulty appears when a document contains a distinction that matters for retrieval, but merging its vectors makes that distinction harder to recover. The original training objective never required the model to work with these compressed representations. But, you can teach it to do exactly that.\nIf you've used [Matryoshka embeddings](https://huggingface.co/blog/matryoshka), the training principle will feel familiar. Matryoshka applies a retrieval objective at several embedding widths, teaching smaller prefixes to remain useful. Pooling-aware training applies the objective to representations with fewer token vectors.\nFor my example, each training batch contributes two losses:\n- Retrieval using the original document embeddings.\n- Retrieval after compressing documents to approximately one quarter of their original vectors.\nI average them:\nThe first term teaches the model to retrieve with its full representations. The second teaches it to arrange its token embeddings so that useful matches survive pooling. Both objectives update the same encoder, giving it feedback about retrieval before and after compression.\nWard clustering makes discrete decisions about which tokens belong together. During training, HierarchicalTokenPooling\nuses a straight-through estimator to pass gradients from pooled vectors back to their member tokens, without differentiating the cluster assignments. The encoder can then learn from retrieval errors made with its pooled representations.\n[\n](#a-loss-wrapper-in-sentence-transformers)\nA Loss Wrapper in Sentence Transformers\n[ MultiVectorTokenPoolingLoss](https://sbert.net/docs/package_reference/multi_vector_encoder/losses.html#multivectortokenpoolingloss) wraps an existing multi-vector retrieval loss and applies it using your chosen poolers:\nfrom sentence_transformers import MultiVectorEncoder\nfrom sentence_transformers.multi_vector_encoder.losses import (\nCachedMultiVectorMultipleNegativesRankingLoss,\nMultiVectorTokenPoolingLoss,\n)\nfrom sentence_transformers.multi_vector_encoder.modules import HierarchicalTokenPooling\nmodel = MultiVectorEncoder(\"answerdotai/ModernBERT-base\", similarity_fn_name=\"maxsim\")\npooling = HierarchicalTokenPooling(pool_factor=4)\nbase_loss = CachedMultiVectorMultipleNegativesRankingLoss(model, mini_batch_size=64)\nloss = MultiVectorTokenPoolingLoss(\nmodel,\nbase_loss,\ntoken_poolings=[None, pooling],\nweights=[0.5, 0.5],\n)\nCachedMultiVectorMultipleNegativesRankingLoss\nsupplies the retrieval objective. It teaches each query to score its relevant document above the negative documents in the batch. By default, it uses model.similarity\n, using the model's similarity setting (MaxSim in this example) and kernel settings. A model configured with similarity_fn_name=\"meanmaxsim\"\nwould also use MeanMaxSim during training.\nGradient caching allows the encoder to process small mini-batches while retaining a larger set of in-batch negatives. My training script uses mini-batches of 64 with a training batch size of 256.\nMultiVectorTokenPoolingLoss\nadds the compression objective. Here, None\nmeans that one variant uses the original embeddings, while pooling\nsupplies the factor-4 variant. The two weights average their losses. Pooling variants reuse the computed token embeddings, so each additional pooler adds clustering and scoring work without requiring a separate encoder pass for that variant.\nThe poolers can also be custom BaseTokenPooling\nimplementations that preserve gradients through their input embeddings. You can adapt the training objective to the representation you want to deploy.\nReplace the factor-4 pooler with your chosen deployment configuration, or include several poolers and choose weights for their losses.\nThe complete [training script](https://github.com/huggingface/sentence-transformers/blob/main/examples/multi_vector_encoder/training/token_pooling/training_cached_contrastive.py) includes the dataset, trainer, validation loss, and small retrieval evaluations during training. From a checkout of the repository, run both variants locally with [uv](https://docs.astral.sh/uv/getting-started/installation/):\nuv run examples/multi_vector_encoder/training/token_pooling/training_cached_contrastive.py --baseline\nuv run examples/multi_vector_encoder/training/token_pooling/training_cached_contrastive.py\nThe script declares its training and kernel dependencies, so uv installs them for you. Compatible kernels are enabled automatically.\nYou can also train on a cloud GPU with [Hugging Face Jobs](https://huggingface.co/docs/hub/jobs-quickstart). Install the CLI and log in with a token that can run Jobs and upload models:\npip install -U huggingface_hub\nhf auth login\nhf jobs uv run \\\n--flavor a10g-small \\\n--timeout 4h \\\n--secrets HF_TOKEN \\\n-- https://raw.githubusercontent.com/huggingface/sentence-transformers/main/examples/multi_vector_encoder/training/token_pooling/training_cached_contrastive.py\nThis runs the pooling-aware variant on an A10G GPU with a four-hour time limit. Passing HF_",
-    "topic": "research",
-    "tags": [
-      "models",
-      "open-source",
-      "benchmark",
-      "research",
-      "infrastructure",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1262658,
-    "title": "JioStar\u2019s chief architect on AI discovery at 500M-user scale",
-    "url": "https://openai.com/index/jiostar-vijay-seshadri",
-    "published_at": "2026-11-11T00:00:00+00:00",
-    "fetched_at": "2026-11-11T21:49:45+00:00",
-    "source_id": "openai-blog",
-    "source_name": "OpenAI Blog",
-    "extraction_method": "markdown_new",
-    "body": "[Skip to main content](#main)\n\n[OpenAI Home](https://openai.com/)\n\n- [Research](https://openai.com/research/index/)\n- Products\n- [Business](https://openai.com/business/)\n- [Developers](https://openai.com/api/)\n- [Company](https://openai.com/about/)\n- [Foundation(opens in a new window)](https://openaifoundation.org)\n\nLog in [Try ChatGPT(opens in a new window)](https://chatgpt.com/)\n\n- Research\n- Products\n- Business\n- Developers\n- Company\n- [Foundation(opens in a new window)](https://openaifoundation.org)\n\n[Try ChatGPT(opens in a new window)](https://chatgpt.com/)Login\n\nOpenAI\n\nNovember 11, 2026\n\n# JioStar\u2019s chief architect on AI discovery at 500M-user scale\n\nA conversation with Vijay Seshadri, Chief Architect at JioStar.\n\n[Contact sales](https://openai.com/contact-sales/)\n\n\n\nCompany size: Enterprise\n\nRegion: Asia-Pacific & Oceania\n\nIndustry: Media, Entertainment & Sport\n\nProducts: API, Codex\n\nLoading\u2026\n\nShare\n\nWhat convinced you that AI would fundamentally change how people discover content?\n\n- [What convinced you that AI would fundamentally change how people discover content?](#what-convinced-you-that-ai-would-fundamentally-change-how-people-discover-content)\n- [How did you turn that idea into a product in time for a major cricket tournament?](#how-did-you-turn-that-idea-into-a-product-in-time-for-a-major-cricket-tournament)\n- [At JioStar\u2019s scale, what tradeoffs shaped the technical design?](#at-jiostars-scale-what-tradeoffs-shaped-the-technical-design)\n- [What does an effective evaluation system look like in production?](#what-does-an-effective-evaluation-system-look-like-in-production)\n- [How did a small team build and launch the experience in about eight weeks?](#how-did-a-small-team-build-and-launch-the-experience-in-about-eight-weeks)\n- [Looking back, what would you do differently?](#looking-back-what-would-you-do-differently)\n- [What should executives keep in mind as they move from AI experiments to production systems?](#what-should-executives-keep-in-mind-as-they-move-from-ai-experiments-to-production-systems)\n\n- [What convinced you that AI would fundamentally change how people discover content?](#what-convinced-you-that-ai-would-fundamentally-change-how-people-discover-content)\n- [How did you turn that idea into a product in time for a major cricket tournament?](#how-did-you-turn-that-idea-into-a-product-in-time-for-a-major-cricket-tournament)\n- [At JioStar\u2019s scale, what tradeoffs shaped the technical design?](#at-jiostars-scale-what-tradeoffs-shaped-the-technical-design)\n- [What does an effective evaluation system look like in production?](#what-does-an-effective-evaluation-system-look-like-in-production)\n- [How did a small team build and launch the experience in about eight weeks?](#how-did-a-small-team-build-and-launch-the-experience-in-about-eight-weeks)\n- [Looking back, what would you do differently?](#looking-back-what-would-you-do-differently)\n- [What should executives keep in mind as they move from AI experiments to production systems?](#what-should-executives-keep-in-mind-as-they-move-from-ai-experiments-to-production-systems)\n\nOur Executive Function series features perspectives from leaders driving transformation through AI.\n\nJioStar operates entertainment and live-sports platforms used by more than 500 million consumers and has supported as many as 72.5 million concurrent live-sports viewers. At that scale, AI has to be fast, reliable, and ready for production.\n\nUsing the OpenAI API, JioStar built a conversational video and cricket-stat discovery assistant into JioHotstar. Viewers can speak naturally to find movies and shows, historical highlights, live-match moments, or cricket statistics, with results returned through a visual, conversational experience.\n\nAt OpenAI\u2019s Executive Summit in Singapore, Sidharth Sharma, OpenAI\u2019s Head of Go-to-Market for ASEAN, spoke with Vijay Seshadri\u2014Chief Architect, JioStar, about building the experience for more than 15 languages in about eight weeks, and the lessons for leaders taking AI from demo to production.\n\n## What convinced you that AI would fundamentally change how people discover content?\n\nContent discovery has evolved very little in the past 25 years. Recommendations were the last major shift. Much of what followed has been an iteration of the same idea.\n\nBut choosing what to watch is deeply personal. A person might say, \u201cI\u2019m feeling sad. Show me something that will cheer me up.\u201d Even that simple request contains a lot of nuance. What kind of sad? What usually cheers that person up? Do they want comedy, comfort viewing or something completely distracting?\n\nA traditional recommendation system may struggle to understand that moment. Conversation gives the viewer a way to explain it. We call this a voice-visual interface.\n\n> \u201c**Content discovery is inherently visual, but combining those visual options with spoken preferences and conversation creates a powerful new paradigm.**\u201d\n\n*\u2014Vijay Seshadri, Chief Architect, JioStar*\n\nListen\n\n## How did you turn that idea into a product in time for a major cricket tournament?\n\nWe began working through the concept in October and November, with a major cricket tournament coming in February. We had roughly two months and two very different audiences: entertainment viewers and cricket fans.\n\nAn entertainment viewer might say, \u201cIt\u2019s Friday evening\u2014surprise me,\u201d or describe a movie without knowing its title. Sports viewers may want a more specific update, like fall of wickets, a series of sixes, or the match in which a player scored a certain number of runs. Cricket experts may want statistics about every ball.\n\nThese are very different discovery problems. We worked on bringing entertainment, sports moments and detailed cricket statistics into one experience, across multiple languages, in a very short period.\n\n## At JioStar\u2019s scale, what tradeoffs shaped the technical design?\n\nVery early, we framed the problem as a three-way tradeoff among accuracy, latency, and cost. Every engineering decision had to balance all three at once.\n\nVoice made that especially important. More than 60% of our users use voice rather than text: people prefer to say what they want to watch. The response still has to be relevant, fast, and economically viable at scale.\n\n> \u201c**As much of a clich\u00e9 as it may sound, the answer is evals, evals, and evals. If you are building an application like this for the first time, you will probably underestimate the importance of evals even if you think you are prepared.**\u201d\n\n*\u2014Vijay Seshadri, Chief Architect, JioStar*\n\nListen\n\n## What does an effective evaluation system look like in production?\n\nI think about it in two parts: an evaluation framework and a validation layer. Before production, the evaluation framework should prompt changes. In production, a feedback loop should turn customer behavior and failures into new eval cases.\n\nThat flywheel can become self-amplified, but it is extremely difficult to get right.\n\nDomain experts are essential. For sports-statistics evals, we worked with people such as sports-magazine editors who understood what serious fans might ask. You cannot begin with a prompt alone; you need to seed the system with deep human expertise.\n\n## How did a small team build and launch the experience in about eight weeks?\n\nOne thing we got right was the team. We started with a small team of data scientists and engineers around a clear problem statement. OpenAI\u2019s forward-deployed engineers worked alongside us to further identify the few things we absolutely had to get right.\n\nThe first was scope. A voice or text interface lets users ask almost anything, so we began by deciding what the system should not answer. Guardrails came first.\n\nFor evals, we began with a seed dataset and used models to expand it with more variation. We created what you might now call a maker-checker pattern: one model helped determine how to answer a question, while another acted as a validator\u2014an LLM as judge\u2014with a competing objective.\n\nThat raised another question: who tests the judge? Designing the validator was itself an evaluation problem. Codex helped the team accelerate work such as generating eval cases and updating the system, but faster building did not remove the need for judgment and validation.\n\n## Looking back, what would you do differently?\n\nI would invest earlier in production monitoring for model efficacy.\n\nTraditional infrastructure measures such as P99 latency remain important, but they are not enough. You also need to monitor model efficacy in production.\n\n## What should executives keep in mind as they move from AI experiments to production systems?\n\nFirst, there is a large gap between what technology can do and the reality inside an enterprise. If your company has not matched every frontier-model announcement, you are not alone.\n\nSecond, keep focusing on outcomes rather than activity. It is easy to mistake visible motion for meaningful progress, particularly when companies emphasize input metrics. Lines of code generated, for example, do not tell you whether you created meaningful value.\n\n> \u201c**I see AI as a massive simplification hammer for the enterprise. If we do not use it to simplify business processes, workflows, and software-engineering systems, it will be a huge wasted opportunity.**\u201d\n\n*\u2014Vijay Seshadri, Chief Architect, JioStar*\n\nListen\n\nFinally, most enterprises underestimate the human skill and agency required. This cannot be only a generic skilling program. Leaders need people who can apply these tools with judgment. Give a strong engineer a tool like Codex and the impact can multiply; without the judgment to validate production systems, the risk multiplies too.\n\nYou have a rocket in your hands. Especially in production systems, you need validation and guardrails, and you need to give the keys to the right people.\n\n## Join the new era of work\n\nMore than 1 million businesses around the world are achieving meaningful results with OpenAI.\n\n[Contact sales](https://openai.com/contact-sales/)\n\n## Keep reading\n\n\n\n[Gilbert + Tobin rethinks the business of law with AINov 12, 2026 Gilbert + Tobin rethinks the business of law with AI - Nov 12, 2026](https://openai.com/index/gilbert-tobin-sam-nickless/)\n\n\n\n[ChatGPT Plus for veterans and servicemembersCompanyNov 11, 2026 ChatGPT Plus for veterans and servicemembers - Company - Nov 11, 2026](https://openai.com/index/chatgpt-plus-for-veterans/)\n\n\n\n[Helping caregivers use AI in everyday lifeCompanyNov 10, 2026 Helping caregivers use AI in everyday life - Company - Nov 10, 2026](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life/)\n\nResearch\n\n- [Research Index](https://openai.com/research/index/)\n- [Research Overview](https://openai.com/research/)\n- [Economic Research](https://openai.com/signals/)\n\nLatest Advancements\n\n- [GPT-6.1 Sol](https://openai.com/index/introducing-gpt-6-1-sol/)\n- [GPT-6 Astra](https://openai.com/index/gpt-6-astra/)\n- [GPT-5.6](https://openai.com/index/gpt-5-6/)\n- [GPT-5.5](https://openai.com/index/introducing-gpt-5-5/)\n\nSafety\n\n- [Safety Approach](https://openai.com/safety/)\n- [Deployment Safety(opens in a new window)](https://deploymentsafety.openai.com/)\n- [Security & Privacy](https://openai.com/security-and-privacy/)\n- [Trust & Transparency](https://openai.com/trust-and-transparency/)\n\nProducts\n\n- [ChatGPT(opens in a new window)](https://chatgpt.com/)\n- [ChatGPT Business(opens in a new window)](https://chatgpt.com/business/)\n- [ChatGPT Enterprise(opens in a new window)](https://chatgpt.com/business/enterprise/)\n- [ChatGPT for Education(opens in a new window)](https://chatgpt.com/business/education/)\n- [Codex](https://chatgpt.com/codex/)\n- [Dots(opens in a new window)](https://chatgpt.com/features/dots)\n- [Release Notes](https://openai.com/products/release-notes/)\n\nAPI Platform\n\n- [Overview](https://openai.com/api/)\n- [API Log In(opens in a new window)](https://platform.openai.com/login)\n- [Docs(opens in a new window)](https://developers.openai.com/api/docs)\n\nBusiness\n\n- [Overv",
-    "topic": "product",
-    "tags": [
-      "product",
-      "release",
-      "models",
-      "api",
-      "agents",
-      "safety",
-      "benchmark"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1255803,
-    "title": "Fable 5.2: The Self-Improvement Loop Keeps Loopin\u2019 \u2026 (plus Gemini Carbon)",
-    "url": "https://www.youtube.com/watch?v=583ThJIqQ7k",
-    "published_at": "2026-11-10T23:11:36+00:00",
-    "fetched_at": "2026-11-11T00:11:20+00:00",
-    "source_id": "ai-explained",
-    "source_name": "AI Explained",
-    "extraction_method": "youtube",
-    "body": "I\u2019ve read the full Fable 5.2 report at 264 pages, the 30 page METR RSI report, and tested Gemini Carbon and Fable 5.2 hundreds of times. There\u2019s too much to cover in one video, but let\u2019s explore everything from how fast AI is accelerating AI, five benchmarks few others will talk about, why Simple Bench got saturated but meta-simple bench might not have, Internal model 4, remote labour automation and much more\n\nhttps://www.assemblyai.com/aiexplained\n\nExclusive Vids($9!): https://www.patreon.com/AIExplained\n\n00:00 - Introduction\n00:49 - how good are Fable 5.2 and Carbon?\n09:01 - smarter, but still missing some common sense\n15:49 - how fast is AI improving itself?\n23:51 - small gains, big consequences\n26:33 - it knows when you're watching\n\n\n\nIntroducing Claude Fable 5.2 and Mythos 5.2: https://www.anthropic.com/claude-fable-and-mythos-5-2\n\nClaude Fable 5.2 and Mythos 5.2 System Card: https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf\n\nMETR: AI R&amp;D acceleration at Anthropic: https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/\n\nEpoch AI: Fable 5.2 sets a new capabilities record: https://x.com/EpochAIResearch/status/2119903415363113088\n\nSemiAnalysis: Fable 5.2's coding gains and RSI plateau: https://x.com/SemiAnalysis_/status/2119961452496756926\n\nSemiAnalysis GDPx: https://gdpx.semianalysis.com/\n\nRemote Labor Index: https://www.remotelabor.ai/\n\nRemote Labor Index paper: https://arxiv.org/pdf/2510.26787\n\nGreg Burnham on Fable 5.2's Remote Labor Index score: https://x.com/GregHBurnham/status/2120155251240292619/photo/1\n\nAgents' Last Exam leaderboard: https://agents-last-exam.org/leaderboard\n\nAA-Omniscience: Knowledge and hallucination benchmark: https://artificialanalysis.ai/evaluations/omniscience\n\nExploitGym leaderboard: https://benchlm.ai/benchmarks/exploitgym\n\nExploitGym: Turning vulnerabilities into real attacks: https://arxiv.org/pdf/2605.11086\n\nBenchCAD leaderboard: https://benchcad.com/leaderboard\n\nBenchCAD paper: https://arxiv.org/pdf/2605.10865\n\nOpenAI: Accelerating engineering for the physical world: https://openai.com/index/accelerating-engineering-for-the-physical-world/\n\nGoogle: Gemini 4 Carbon is now available: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/\n\nJustin Lo: MaxxBench tests coding robustness: https://x.com/loresjpg/status/2118880329490637049/photo/1\n\nClaude: Fable 5.2 and Mythos 5.2 capabilities and speed: https://x.com/claudeai/status/2119867117642146270/photo/1\n\nWashington Post: Cathedral researchers got inside Anthropic: https://www.washingtonpost.com/technology/2026/10/26/researchers-cybersecurity-start-up-cathedral-got-inside-anthropic/\n\nMax Winga: Dario Amodei's testimony on AI extinction risk: https://x.com/maxwinga/status/2119034229983986049/photo/2\n\nJared Kaplan's testimony on Anthropic's commercial structure: https://x.com/_smitop/status/2119870258919969066/photo/2\n\nAnthropic: AI-driven R&amp;D risk disclosure excerpt: https://pbs.twimg.com/media/HWxojYda4AAu5c9?format=jpg&amp;name=900x900\n\nMrinank Sharma's Anthropic resignation letter: https://x.com/MrinankSharma/status/2020881722003583421/photo/1\n\nChris Olah on Pope Leo XIV's encyclical: https://www.anthropic.com/news/chris-olah-pope-leo-encyclical\n\nLessWrong: Claude 3's launch and GPT-4 performance claims: https://www.lesswrong.com/posts/JbE7KynwshwkXPJAJ/anthropic-release-claude-3-claims-gpt-4-performance\n\nAlex Albert: Bringing Leonardo da Vinci's notebooks to life: https://x.com/alexalbert__/status/2119916954337349737\n\nClaude: Watching subagents work inside a project: https://x.com/claudeai/status/2120174853856821549\n\nIntegrityBench: https://integrity-bench.com/\n\nSimpleBench: https://simple-bench.com/\n\n\n\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/\n\nauthor: AI Explained\n\nvideo: https://www.youtube.com/embed/583ThJIqQ7k",
-    "topic": "research",
-    "tags": [
-      "research",
-      "release",
-      "models",
-      "open-source",
-      "agents",
-      "safety",
-      "benchmark"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1255833,
-    "title": "Your Agent Doesn't Need an LLM for Every Decision - Raymond Weitekamp, OpenProse",
-    "url": "https://www.youtube.com/watch?v=hFNbPmzzcEs",
-    "published_at": "2026-11-10T23:00:07+00:00",
-    "fetched_at": "2026-11-11T00:11:20+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Recursive language models have become a powerful harness pattern for LLMs. Raymond Weitekamp shows how the same idea applies to decision models, the fast classifiers also called System One models, to build far more efficient workflows for coding agents, information retrieval and computer use. He introduces Recursive Decision Models, shares a vision for real-time interfaces he calls Operating System One, and previews oSo, a new computer use decision agent.\n\nRaymond Weitekamp, OpenProse: https://x.com/raw_works | https://openprose.ai\nMore: https://recursivedecisionmodels.com | https://github.com/rawwerks/rdm | https://oSo.computer\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/hFNbPmzzcEs",
-    "topic": "agents",
-    "tags": [
-      "models",
-      "open-source",
-      "agents",
-      "benchmark",
-      "video",
-      "infrastructure"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
