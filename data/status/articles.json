@@ -1,5 +1,317 @@
 [
   {
+    "article_id": 1486268,
+    "title": "PSF Fundraiser campaign for 2026",
+    "url": "https://simonwillison.net/2026/Dec/10/donate/",
+    "published_at": "2026-12-10T01:39:20+00:00",
+    "fetched_at": "2026-12-10T05:30:01+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong><a href=\"https://donate.python.org/\">PSF Fundraiser campaign for 2026</a></strong></p>\nOur Python Software Foundation annual fundraiser page now has a tool for making your own snake!</p>\n<p>Here's mine - I decided to recreate myself as a karaoke snake:</p>\n<p><img alt=\"It's a light purple snake with a dark purple bandana, sunglasses, and a hairstyle that looks like how I want my hair to be - on a dance floor with disco lighting and a mirror ball\" src=\"https://static.simonwillison.net/static/2026/karaoke-snake.webp\" /></p>\n<p>Great work by Cristi\u00e1n Maureira-Fredes, Georgi Ker, and Marie Nordin. You should <a href=\"https://donate.python.org/\">head over there</a>, make your own snake, and donate some money to help support Python and the Python ecosystem!\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/psf\">psf</a></p>",
+    "topic": "tools",
+    "tags": [
+      "coding",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486269,
+    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "published_at": "2026-12-09T23:56:27+00:00",
+    "fetched_at": "2026-12-10T05:30:01+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong><a href=\"https://www.youtube.com/watch?v=_cUd4W6HMXI\">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong></p>\n<a href=\"https://github.com/datasette/datasette-llama-server\">datasette-llama-server</a> is a brand new plugin for Datasette that uses a <code>llama-server</code> subprocess (from <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a>) to serve local models that can then be prompted through <a href=\"https://agent.datasette.io/\">Datasette Agent</a>.</p>\n<p>In this video I demonstrate the new plugin running both <a href=\"https://huggingface.co/Qwen/Qwen3.5-4B\">Qwen 3.5 4B</a> (2.7 GB) and <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">Qwen 4 35B-A3B</a> (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using <a href=\"https://github.com/datasette/datasette-apps\">Datasette Apps</a>.</p>\n<p>Since these are local models, all of this can run entirely offline once the models themselves have been installed.</p>\n<p>Here's the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of <code>llama-server</code>):</p>\n<pre><code>uvx --with datasette-apps \\\n  --with datasette-llama-server-mac \\\n  --with datasette-agent \\\n  datasette content.db --root --internal internal.db\n</code></pre>\n<p>You can grab the <code>content.db</code> database I used with:</p>\n<pre><code>wget https://datasette.io/content.db\n</code></pre>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/local-llms\">local-llms</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/qwen\">qwen</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>",
+    "topic": "tools",
+    "tags": [
+      "models",
+      "open-source",
+      "agents",
+      "video",
+      "coding",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486270,
+    "title": "datasette-llama-server-mac 1.1.1a0",
+    "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+    "published_at": "2026-12-09T22:58:54+00:00",
+    "fetched_at": "2026-12-10T05:30:01+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0\">datasette-llama-server-mac 1.1.1a0</a></p>\n        <p>A cheeky little plugin that bundles the latest complied macOS binary of <code>llama-server</code> from <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a> - I built this so I could include this <code>uvx</code> one-liner in my <a href=\"https://simonwillison.net/2026/Dec/9/running-local-llms/\">demo video</a> and have it start a working Datasette + Datasette Agent + <code>llama-server</code> combination with a single command:</p>\n<pre><code>uvx --with datasette-llama-server-mac \\\n  --with datasette-apps --with datasette-agent \\\n  datasette --root --internal internal.db\n</code></pre>\n<p>Running that command on a Mac should bring up a Datasette server that runs the bundled <code>llama-server</code> binary and provides a UI for installing and running local models.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llama-cpp\">llama-cpp</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/uv\">uv</a></p>",
+    "topic": "tools",
+    "tags": [
+      "tools",
+      "release",
+      "models",
+      "open-source",
+      "agents",
+      "video",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486271,
+    "title": "datasette-llama-server 0.1a0",
+    "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+    "published_at": "2026-12-09T22:49:53+00:00",
+    "fetched_at": "2026-12-10T05:30:01+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0\">datasette-llama-server 0.1a0</a></p>\n        <p>The <a href=\"https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md\">llama-server</a> binary from the <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a> project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.</p>\n<p>The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin.</p>\n<p>Install <code>datasette-llama-server</code> and Datasette gains a new page for managing a <code>llama-server</code> subprocess, including selecting which models are loading and even installing new ones from Hugging Face:</p>\n<p><img alt=\"Screenshot of a Models management page. A disk space bar shows 158.4 GB free of 2.0 TB. Below are two model cards, unsloth/Qwen3.5-4B-GGUF (2.7 GB) and unsloth/Qwen3.6-27B-GGUF (16.8 GB), both Q4_K_M, Not loaded, 262,144 context, tagged tool calling and vision. Each card has an &quot;Available to Datasette Agent&quot; toggle, switched on for the first model and off for the second, plus Load and Delete buttons.\" src=\"https://static.simonwillison.net/static/2026/datasette-llama-server.webp\" /></p>\n<p>There's a full demo of the plugin in <a href=\"https://simonwillison.net/2026/Dec/9/running-local-llms/\">the latest Datasette Advent calendar video</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a>, <a href=\"https://simonwillison.net/tags/llama-cpp\">llama-cpp</a>, <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/hugging-face\">hugging-face</a></p>",
+    "topic": "tools",
+    "tags": [
+      "tools",
+      "release",
+      "models",
+      "open-source",
+      "api",
+      "agents",
+      "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1484685,
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "published_at": "2026-12-09T22:30:00+00:00",
+    "fetched_at": "2026-12-10T05:30:00+00:00",
+    "source_id": "google-ai-blog",
+    "source_name": "Google AI Blog",
+    "extraction_method": "rss",
+    "body": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "models",
+      "agents",
+      "coding",
+      "policy",
+      "hardware"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486513,
+    "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+    "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+    "published_at": "2026-12-09T22:22:11+00:00",
+    "fetched_at": "2026-12-10T05:30:02+00:00",
+    "source_id": "fireship",
+    "source_name": "Fireship",
+    "extraction_method": "rss",
+    "body": "Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&amp;utm_medium=sponsor&amp;utm_campaign=fireship&amp;utm_content=fireship-2\n\nAnthropic mathematician Levent Alpoge says he and Claude just solved eight more famous math problems, including the abc conjecture and the Skolem problem. Let's dive in.\n\nWant more Fireship?\n\n\ud83d\uddde\ufe0f Newsletter: https://bytes.dev\n\ud83e\udde0 Courses: https://fireship.dev",
+    "topic": "research",
+    "tags": [
+      "models",
+      "agents",
+      "research",
+      "video",
+      "education",
+      "events"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486558,
+    "title": "AFK Engineering (Part 3): Gemini Audio & Live API \u2014 Thor Schaeff, Google DeepMind",
+    "url": "https://www.youtube.com/watch?v=G1vNAkHrKIQ",
+    "published_at": "2026-12-09T20:00:20+00:00",
+    "fetched_at": "2026-12-10T05:30:02+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "Voice can become an interface for delegating work to remote agents. Thor Schaeff demonstrates Gemini audio understanding, smart transcription, custom voices and the Live API, then explains how conversational audio can coordinate work in a managed sandbox. A live music generation demo and audience questions explore the tradeoffs between native audio models and cascaded voice pipelines, including latency, observability and control.\n\nSpeaker info:\n- https://thorweb.dev/\n- https://github.com/thorwebdev\n- https://github.com/google-gemini/gemini-live-api-examples\n\nTimestamps:\n0:00 - Gemini audio and multimodal agents\n3:25 - Smart transcription\n6:19 - Add voice input to managed agents\n7:21 - Speech generation\n9:47 - Design and test a custom voice\n13:43 - Extend managed agents with audio skills\n16:31 - Gemini Live and background reasoning\n20:57 - Live voice, video and multilingual demo\n24:26 - Connect Live API to remote agent tools\n27:06 - Live jukebox and Lyria music generation\n31:20 - Questions: live applications and access\n36:09 - Native audio versus cascaded voice pipelines\n39:46 - Closing takeaways",
+    "topic": "product",
+    "tags": [
+      "product",
+      "models",
+      "open-source",
+      "api",
+      "agents",
+      "video",
+      "infrastructure"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486498,
+    "title": "Honest review of the \"most realistic\" AI ever...",
+    "url": "https://www.youtube.com/shorts/tFy9VPSs1Xw",
+    "published_at": "2026-12-09T20:00:15+00:00",
+    "fetched_at": "2026-12-10T05:30:02+00:00",
+    "source_id": "matt-wolfe",
+    "source_name": "Matt Wolfe",
+    "extraction_method": "rss",
+    "body": "Sharing the latest news and advancements in AI\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n\u274c Twiter/X: https://x.com/mreflow\n\ud83d\uddbc\ufe0f Instagram: https://instagram.com/mr.eflow\n\ud83e\uddf5 Threads: https://www.threads.net/@mr.eflow\n\ud83d\udfe6 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n\ud83d\udc4d Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet\u2019s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+    "topic": "media",
+    "tags": [
+      "enterprise",
+      "media",
+      "news",
+      "tools",
+      "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1487633,
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "published_at": "2026-12-09T19:14:53+00:00",
+    "fetched_at": "2026-12-10T05:30:07+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "extraction_method": "rss",
+    "body": "",
+    "topic": "tutorials",
+    "tags": [
+      "tutorials",
+      "models"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1484805,
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "published_at": "2026-12-09T18:00:00+00:00",
+    "fetched_at": "2026-12-10T05:30:00+00:00",
+    "source_id": "openai-blog",
+    "source_name": "OpenAI Blog",
+    "extraction_method": "rss",
+    "body": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "topic": "product",
+    "tags": [
+      "product",
+      "models",
+      "education",
+      "events"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1487634,
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "published_at": "2026-12-09T17:04:49+00:00",
+    "fetched_at": "2026-12-10T05:30:07+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "extraction_method": "rss",
+    "body": "",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "open-source",
+      "agents"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486559,
+    "title": "AFK Engineering (Part 2): Gemini Managed Agents \u2014 Philipp Schmid, Google DeepMind",
+    "url": "https://www.youtube.com/watch?v=8y9S9nh60zQ",
+    "published_at": "2026-12-09T17:00:05+00:00",
+    "fetched_at": "2026-12-10T05:30:02+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "A remote coding agent needs tools, persistent state and credentials it can use without exposing their values. Philipp Schmid builds a GitHub pull request reviewer with Gemini Managed Agents, reusable skills and remote MCP. The workshop walks through API access, GitHub OAuth and environment setup, then explains how the Credentials API and an egress proxy keep secrets outside the sandbox while allowing the agent to call external services.\n\nSpeaker info:\n- https://www.philschmid.de/philipp-schmid\n- https://github.com/philschmid\n- https://github.com/google-gemini/gemini-managed-agents-workshop\n\nTimestamps:\n0:00 - From Antigravity to remote agents\n3:46 - Workshop plan and repository\n5:09 - Managed sandbox and state\n9:07 - API keys and local setup\n11:53 - Create the GitHub OAuth application\n18:26 - Make a managed agent API call\n21:00 - Define the PR reviewer with skills\n24:41 - Questions: compute, tracing and environments\n28:53 - Keep tokens outside the sandbox\n31:40 - Use credentials with remote MCP\n33:54 - Connect GitHub OAuth to the agent\n36:07 - Questions: authentication and agent identity\n38:12 - Recap and workshop resources",
+    "topic": "agents",
+    "tags": [
+      "models",
+      "open-source",
+      "api",
+      "agents",
+      "infrastructure",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1484686,
+    "title": "We\u2019re co-designing an AI research assistant for policymakers.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+    "published_at": "2026-12-09T17:00:00+00:00",
+    "fetched_at": "2026-12-10T05:30:00+00:00",
+    "source_id": "google-ai-blog",
+    "source_name": "Google AI Blog",
+    "extraction_method": "rss",
+    "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\" />Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+    "topic": "research",
+    "tags": [
+      "api",
+      "research"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1484806,
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "published_at": "2026-12-09T16:00:00+00:00",
+    "fetched_at": "2026-12-10T05:30:00+00:00",
+    "source_id": "openai-blog",
+    "source_name": "OpenAI Blog",
+    "extraction_method": "rss",
+    "body": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "topic": "research",
+    "tags": [
+      "agents",
+      "research"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486499,
+    "title": "Sneaky AI Breakthroughs Everybody Missed",
+    "url": "https://www.youtube.com/watch?v=Bf2pAcn394M",
+    "published_at": "2026-12-09T15:30:31+00:00",
+    "fetched_at": "2026-12-10T05:30:02+00:00",
+    "source_id": "matt-wolfe",
+    "source_name": "Matt Wolfe",
+    "extraction_method": "rss",
+    "body": "These are some of the coolest AI tools, experiments, and futuristic tech advancements that you probably haven't seen yet! In this episode, I'm diving into the AI breakthroughs that didn't make my usual Friday news videos, including AI that can play Grand Theft Auto using a controller, virtual environments that transform your living room, an AI you can video call that reacts to your face, and robots that can navigate the real world without being told exactly where to go. I'm also testing Black Forest Labs' new FLUX 3.1 image model, checking out AI-generated 3D worlds, and looking at a humanoid robot that can copy a person's movements in real time. Some of this stuff is genuinely wild!\n\nSharing the latest news and advancements in AI\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n\u274c Twiter/X: https://x.com/mreflow\n\ud83d\uddbc\ufe0f Instagram: https://instagram.com/mr.eflow\n\ud83e\uddf5 Threads: https://www.threads.net/@mr.eflow\n\ud83d\udfe6 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n\ud83d\udc4d Facebook: https://www.facebook.com/mattrwolfe\n\nResources From Today's Video:\nLongCat Video Avatar 1.6: https://meigen-ai.github.io/LongCat-Video-Avatar-1.6-Page/\nDivesh Naidoo Post: https://twitter.com/diveshnaidoo/status/2125292302683759003\nABot-World: https://amap-cvlab.github.io/ABot-World/\nMOSS-ZETA: https://openmoss.ai/MOSS-ZETA/\nUnitree Robotics Update: https://twitter.com/UnitreeRobotics/status/2126265784045584442\nLightNav 0.5: https://www.lightorigins.com/en/blog/lightnav-0.5\nVisionPsy2: https://huggingface.co/blog/qvac/visionpsy2-blog\nFLUX 3.1: https://bfl.ai/blog/flux-3-1\nTencent HY3D 3.6: https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/\nNVIDIA M2R: https://research.nvidia.com/labs/sil/projects/m2r/\nNuance Labs: https://app.nuancelabs.ai/\n\n\nLet\u2019s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence\n\nTime Stamps:\n00:00 Futuristic AI Breakthroughs\n00:29 Simulan Spaces\n02:20 FLUX 3.1 Image\n05:06 Zeta Plays GTA\n06:38 Nuance Labs AI Video Call\n09:19 Longcat Video Avatar 1.6\n11:08 Tencent Hai 3D 3.6\n11:55 Alibaba ABot World\n12:59 NVIDIA A Mesh to Remember\n13:58 Tether Vision Psy2\n14:47 LightNav 0.5\n15:54 Unitree Embodied Avatar V3\n17:25 Final Thoughts",
+    "topic": "robotics",
+    "tags": [
+      "robotics",
+      "release",
+      "models",
+      "open-source",
+      "research",
+      "video",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1483213,
     "title": "AFK Engineering (Part 1): From Terminal to Remote Agents \u2014 Ivan Leo, Google DeepMind",
     "url": "https://www.youtube.com/watch?v=GURwzKssTnk",
@@ -17,6 +329,26 @@
       "video",
       "coding",
       "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1484807,
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "published_at": "2026-12-09T09:00:00+00:00",
+    "fetched_at": "2026-12-10T05:30:00+00:00",
+    "source_id": "openai-blog",
+    "source_name": "OpenAI Blog",
+    "extraction_method": "rss",
+    "body": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "topic": "agents",
+    "tags": [
+      "models",
+      "agents",
+      "research",
+      "coding"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -63,6 +395,100 @@
       "api",
       "safety",
       "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486573,
+    "title": "The political economy of multi-agent governance",
+    "url": "https://www.anthropic.com/research/multi-agent-governance",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "fetched_at": "2026-12-10T05:30:02+00:00",
+    "source_id": "anthropic-research",
+    "source_name": "Anthropic Research",
+    "extraction_method": "rss",
+    "body": "How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.",
+    "topic": "policy",
+    "tags": [
+      "agents",
+      "policy"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486258,
+    "title": "AI Agents Need Persistent Awareness, Not Just External Memory",
+    "url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "fetched_at": "2026-12-10T05:30:01+00:00",
+    "source_id": "apple-machine-learning",
+    "source_name": "Apple ML Research",
+    "extraction_method": "rss",
+    "body": "Agentic AI systems are increasingly expected to operate over long horizons, yet current architectures lack a scalable mechanism for maintaining awareness of past interactions. We formalize awareness of the past as an agent\u2019s ability to condition its behavior on a structured, selective representation of its prior trajectory. This position paper argues that existing approaches based on context windows and retrieval from external memory provide only partial approximations of this capability, leading to fragmented state and degraded long-horizon performance. We analyze continual learning as a\u2026",
+    "topic": "agents",
+    "tags": [
+      "agents",
+      "benchmark",
+      "research",
+      "coding",
+      "education"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486784,
+    "title": "Keep agents working while they wait for tools",
+    "url": "https://claude.com/resources/articles/async-tools",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "fetched_at": "2026-12-10T05:30:02+00:00",
+    "source_id": "claude-blog",
+    "source_name": "Claude Blog",
+    "extraction_method": "rss",
+    "body": "Keep agents working while they wait for tools",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "agents",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486783,
+    "title": "Find and build on artifacts your coworkers share",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "fetched_at": "2026-12-10T05:30:02+00:00",
+    "source_id": "claude-blog",
+    "source_name": "Claude Blog",
+    "extraction_method": "rss",
+    "body": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+    "topic": "tutorials",
+    "tags": [
+      "tutorials",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486782,
+    "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+    "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "fetched_at": "2026-12-10T05:30:02+00:00",
+    "source_id": "claude-blog",
+    "source_name": "Claude Blog",
+    "extraction_method": "rss",
+    "body": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+    "topic": "enterprise",
+    "tags": [
+      "models",
+      "enterprise"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -527,6 +953,44 @@
     "available": true
   },
   {
+    "article_id": 1486786,
+    "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+    "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "fetched_at": "2026-12-10T05:30:02+00:00",
+    "source_id": "claude-blog",
+    "source_name": "Claude Blog",
+    "extraction_method": "rss",
+    "body": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.",
+    "topic": "coding",
+    "tags": [
+      "models",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486785,
+    "title": "Unhobbling agent harnesses",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "fetched_at": "2026-12-10T05:30:02+00:00",
+    "source_id": "claude-blog",
+    "source_name": "Claude Blog",
+    "extraction_method": "rss",
+    "body": "Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "models",
+      "api",
+      "agents"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1476598,
     "title": "Post-quantum SSH on the Hub",
     "url": "https://huggingface.co/blog/ssh-post-quantum",
@@ -852,6 +1316,26 @@
       "agents",
       "benchmark",
       "research"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1486282,
+    "title": "Datasette release notes to Markdown",
+    "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+    "published_at": "2026-12-07T02:22:36+00:00",
+    "fetched_at": "2026-12-10T05:30:01+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/datasette-release-notes\">Datasette release notes to Markdown</a></p>\n        <p>Another deeply specific tool. Datasette's changelog is maintained <a href=\"https://github.com/simonw/datasette/blob/main/docs/changelog.rst\">as a changelog.rst file</a>, but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature.</p>\n<p>That means I need to convert reStructuredText to Markdown. I had previously used my <a href=\"https://tools.simonwillison.net/rich-text-to-markdown\">Rich text to Markdown</a> tool for this - copying the rendered release notes in to get Markdown back out again - but I still had to do manual cleanup on that every time I used it.</p>\n<p>I now have a page I can visit which uses Pyodide to run Sphinx against the latest copy of the rST release notes, fetched directly from GitHub.</p>\n<p><a href=\"https://tools.simonwillison.net/datasette-release-notes\"><img alt=\"Screenshot of a web tool titled &quot;Datasette release notes to Markdown&quot;, which converts a release from the Datasette changelog into Markdown for a GitHub release. It has two text inputs, one for a changelog.rst URL and one for an objects.inv URL, each pre-filled with a default, followed by a blue Convert button. Below that, a Release dropdown has 1.0a48 (2026-12-08) selected, and a Markdown section with a &quot;View in docs&quot; link shows a monospace text area containing the generated release notes, starting with a summary paragraph and a &quot;### Table filter form&quot; heading.\" src=\"https://static.simonwillison.net/static/2026/release-notes-to-markdown.webp\" /></a></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/markdown\">markdown</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/sphinx-docs\">sphinx-docs</a>, <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/restructuredtext\">restructuredtext</a></p>",
+    "topic": "tools",
+    "tags": [
+      "release",
+      "open-source",
+      "coding",
+      "tools"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -10523,535 +11007,6 @@
     "tags": [
       "agents",
       "models",
-      "video",
-      "coding",
-      "tutorials"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1268882,
-    "title": "AIE CODE: Google DeepMind, Anthropic, SpaceXSI, TypeSafe, Lovable, Ramp, etc (System One theme)",
-    "url": "https://www.youtube.com/watch?v=ZZ19zhYnDKY",
-    "published_at": "2026-11-12T02:16:57+00:00",
-    "fetched_at": "2026-11-12T10:42:20+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Live from San Francisco, AI Engineer Code Summit 2026 brings together engineers and technical leaders building with AI.\n\nSession Day 1: Wednesday, November 11, 2026\nLivestream: 9:00 AM\u20136:00 PM Pacific (PST)\nVenue: Hilton San Francisco Union Square\n\nExplore the conference and agenda:\nhttps://ai.engineer/code\n\nSubscribe for more AI Engineer talks, livestreams, and event coverage:\nhttps://www.youtube.com/@aiDotEngineer\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/ZZ19zhYnDKY",
-    "topic": "ai-models",
-    "tags": [
-      "ai-models",
-      "video",
-      "coding",
-      "events"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1268883,
-    "title": "Stop Shipping LLM Settings That Only Win on Paper - Rohan Pandey & Balaji Varadarajan, DigitalOcean",
-    "url": "https://www.youtube.com/watch?v=cWrYEBlWpcY",
-    "published_at": "2026-11-12T00:00:27+00:00",
-    "fetched_at": "2026-11-12T10:42:20+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Most LLM serving \"wins\" come from turning up a single setting, and on production hardware that setting often has little to do with what your users actually get. Rohan Pandey and Balaji Varadarajan walk through the optimization agent DigitalOcean runs on its AMD MI355 inference servers: it proposes a vLLM and Kubernetes configuration, rolls it out, measures throughput under real latency targets, and either keeps the winner or safely restores the old setup. They share what four studies revealed, including a +4% \"winner\" that turned out to be run-to-run noise, and how they're extending the same agent to disaggregated prefill and decode serving.\n\nRohan Pandey, DigitalOcean: https://x.com/RohanPandey7821 | https://www.digitalocean.com\nBalaji Varadarajan, DigitalOcean: https://www.digitalocean.com\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/cWrYEBlWpcY",
-    "topic": "infrastructure",
-    "tags": [
-      "models",
-      "agents",
-      "research",
-      "video",
-      "infrastructure",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1271001,
-    "title": "Theoretical Limits of Language Model Alignment",
-    "url": "https://machinelearning.apple.com/research/theoretical-limits-alignment",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "fetched_at": "2026-11-12T18:42:56+00:00",
-    "source_id": "apple-machine-learning",
-    "source_name": "Apple ML Research",
-    "extraction_method": "trafilatura",
-    "body": "[content type paper](/research/)published November 2026\nTheoretical Limits of Language Model Alignment\nAuthorsLucas Monteiro Paes*, Natalie Mackraz*, Barry-John Theobald, Federico Danieli\nTheoretical Limits of Language Model Alignment\nAuthorsLucas Monteiro Paes*, Natalie Mackraz*, Barry-John Theobald, Federico Danieli\nLanguage model (LM) alignment improves model outputs to reflect human preferences while preserving the capabilities of the base model. The most common alignment approaches are (i) reinforcement learning, which maximizes the expected reward under a KL-divergence constraint, and (ii) best-of- alignment, which selects the highest-reward output among independent samples. Despite their widespread use, the fundamental limits of reward improvement under a KL budget remain poorly understood. We characterize the information-theoretic limits of KL-regularized alignment by deriving the maximum achievable expected reward gain for a fixed KL-divergence budget. Our first result provides a closed-form expression for the optimal reward improvement, governed by a Jeffreys divergence term rather than the used in prior analyses. We further reformulate this expression as a covariance under the base model, yielding a practical estimator that predicts achievable alignment gains from base model samples alone. We extend our analysis to the proxy reward setting, showing that the gap between ideal and proxy alignment (reward hacking) grows with the magnitude of reward error and when the KL penalty factor decreases. We then prove that reward ensembling mitigates reward hacking, providing a theoretical justification for this technique used in practice. Empirically, we compute the KL\u00e2reward Pareto frontier for two tasks for LMs, safety and summarization, and show that best-of- closely approaches the theoretical limit, while PPO and GRPO remain substantially suboptimal. Our theoretical results shed light on several empirically observed phenomena in the alignment literature and suggest that algorithmic improvements are needed to achieve optimal alignment without high inference costs.\n- * Equal contribution\nSALSA: Soup-Based Alignment Learning for Stronger Adaptation in RLHF\nDecember 5, 2024[research area Speech and Natural Language Processing](/research/?domain=Speech%20and%20Natural%20Language%20Processing)[Workshop at NeurIPS](/research/?event=NeurIPS%20Workshop)\nThis paper was accepted at the Fine-Tuning in Modern Machine Learning (FITML) Workshop at NeurIPS 2024.\nIn Large Language Model (LLM) development, Reinforcement Learning from Human Feedback (RLHF) is crucial for aligning models with human values and preferences. RLHF traditionally relies on the Kullback-Leibler (KL) divergence between the current policy and a frozen initial policy as a reference, which is added as a penalty in policy\u00e2\u00a6\nOn the Limited Generalization Capability of the Implicit Reward Model Induced by Direct Preference Optimization\nOctober 9, 2024[research area Methods and Algorithms](/research/?domain=Methods%20and%20Algorithms), [research area Speech and Natural Language Processing](/research/?domain=Speech%20and%20Natural%20Language%20Processing)[conference EMNLP](/research/?event=EMNLP)\nReinforcement Learning from Human Feedback (RLHF) is an effective approach for aligning language models to human preferences. Central to RLHF is learning a reward function for scoring human preferences. Two main approaches for learning a reward model are 1) training an explicit reward model as in RLHF, and 2) using an implicit reward learned from preference data through methods such as Direct Preference Optimization (DPO). Prior work has shown\u00e2\u00a6",
-    "topic": "research",
-    "tags": [
-      "models",
-      "safety",
-      "research",
-      "infrastructure",
-      "coding",
-      "development"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1271289,
-    "title": "Introducing Claude for Manufacturing",
-    "url": "https://claude.com/resources/articles/claude-for-manufacturing",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "fetched_at": "2026-11-12T18:42:58+00:00",
-    "source_id": "claude-blog",
-    "source_name": "Claude Blog",
-    "extraction_method": "trafilatura",
-    "body": "Introducing Claude for Manufacturing\nA new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.\nToday we\u2019re launching [Claude for Manufacturing (opens in new tab)](http://claude.com/solutions/manufacturing), a plugin that includes skills for work from pricing a new job to diagnosing a stopped machine. An estimator can now have Claude read a customer\u2019s request, compare costs on similar jobs, and draft the quote. The plugin works from a manufacturer\u2019s own records through connectors to Autodesk Fusion, Infor, Microsoft 365, and Oracle NetSuite. Claude for Manufacturing is built so the person responsible can review and approve the work before it reaches a customer or supplier.\nManufacturing teams can spend much of the day gathering information. In a 2025 Manufacturing Leadership Council survey, 79% of manufacturers said they [enter data (opens in new tab)](https://manufacturingleadershipcouncil.com/survey-october/)manually. With Claude carrying each process to the point of review, an estimator can focus on the price, a quality engineer on the fix, and a technician on what to check first.\nSkills built for manufacturers\nThe plugin\u2019s 17 skills cover sales, quality, operations, supply chain, design, and setup. Some handle a single task, while others run several in order, so Claude can carry a job through several steps until a person needs to review it. The skills can run processes that include:\n- Quoting a new job: An estimator can ask Claude to read a customer\u2019s request, list what\u2019s missing, compare costs on similar jobs, and draft the quote for release.\n- Investigating a failed inspection: A quality engineer can have Claude document the failure, check past reports for the same problem, rank the likely causes, and draft the corrective action report.\n- Diagnosing a breakdown: A technician can have Claude read the sensor exports, repair notes, photos, and manual, then rank the likely causes for the technician to check and decide on next steps.\n- Sourcing from another supplier: A buyer can have Claude prepare the request for quotes, then compare the bids that come back.\n- Comparing designs with Autodesk Fusion: An engineer can have Claude generate variations from an existing model, score them against the engineer\u2019s targets, and draft a decision memo.\n- Reporting on production: A plant manager can have Claude compile production data into one report showing output against target, equipment downtime, and what the downtime and missed output cost.\nThese skills are a starting point. Organizations can build on them to fit their specific operations, and we plan to add new manufacturing skills over time.\nConnectors to manufacturing systems\nClaude for Manufacturing works with the software at the core of manufacturing operations, and that software stays central to how teams run the business:\n- Autodesk Fusion: Engineers can compare more design options before choosing one, because Claude generates variations from their existing model.\n- Infor: Buyers and planners can check purchase orders and stock before they act, because Claude looks them up in Infor.\n- Microsoft 365: Quality engineers can bring procedures, supplier emails, and exported reports into one job, because Claude finds them in shared folders and inboxes.\n- Oracle NetSuite: Estimators can price new work against actual orders, inventory, production steps, and job costs, because Claude pulls those records when it drafts a quote.\nManufacturers can also use the plugin with systems that have no connector. They save regular exports from those systems to Microsoft 365, and Claude works from the files to draft a quote or compile a production report.\nMaking changes in Infor with Claude\nInfor, which makes core software for manufacturers, is also [releasing its own plugin (opens in new tab)](https://claude.ai/directory/infor). With the Infor connector in Claude for Manufacturing, teams can look up records. With Infor\u2019s plugin, they can also make changes in Infor from Claude.\nFor example, if a steel shipment slips by two weeks, a buyer can ask Claude which customer orders are affected and how much steel other sites have. Once the buyer approves, Claude can release a purchase order to another supplier and reschedule the affected production in Infor. Claude\u2019s access follows the buyer\u2019s Infor permissions.\nManufacturing teams stay in control\nSkills are built to end with a user\u2019s review, so an estimator checks and releases a quote, and a quality engineer verifies a fix for the corrective action report. To support that review, Claude can link figures and claims back to the underlying data and documents.\nClaude for Manufacturing doesn\u2019t operate equipment. For that, Anthropic is developing the [Model Hardware Standard (opens in new tab)](https://www.anthropic.com/news/model-hardware-standard-research-preview), a research preview that gives programmable equipment a standard way to describe its measurements, settings, and safety limits.\nHow to get started\nOn Team or Enterprise plans, [install the plugin (opens in new tab)](https://claude.ai/customize/plugins/id/45112ff2-6233-4954-b8ec-c448ef2d1e59%40anthropic-plugin-directory) and tell Claude, \u201cSet us up.\u201d Claude asks which systems the team uses, tests the connectors, and reports which skills can\u2019t fully run yet.\nTo see the plugin at work, [register for our technical webinar (opens in new tab)](https://claude.com/resources/webinars/claude-for-manufacturing-put-your-plants-know-how-to-work) on November 17 at 11:00 a.m. ET. To talk through a company\u2019s manufacturing systems, [contact our sales team (opens in new tab)](https://claude.com/contact-sales).",
-    "topic": "product",
-    "tags": [
-      "product",
-      "release",
-      "models",
-      "open-source",
-      "safety",
-      "benchmark",
-      "research"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1275215,
-    "title": "Introducing Claude Meetings",
-    "url": "https://claude.com/resources/articles/claude-meetings",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "fetched_at": "2026-11-12T23:59:14+00:00",
-    "source_id": "claude-blog",
-    "source_name": "Claude Blog",
-    "extraction_method": "trafilatura",
-    "body": "Introducing Claude Meetings\nAdd Claude to your video call and get the work started while you talk\nClaude can now join your video calls as a visible participant, follow the conversation and start on work during the meeting. Claude Meetings is now in beta.\nYour team can ask Claude questions during the meeting, out loud or in chat. By default, Claude answers in writing, and it can use your connected tools with your permission.\nClaude also works with you live to build docs, [whiteboards (opens in new tab)](https://claude.com/resources/articles/sheets-whiteboards-data), or other artifacts, while teammates on the invite refine them. Claude writes the notes and action items, so no one on the call has to.\nClaude Meetings is starting to roll out in beta on Team and Enterprise plans. Support for other video conferencing platforms is coming soon.\nWhat it looks like\nSay your team is planning a customer event, and Claude is on the call. You say, \u201cClaude, start a doc for this plan.\u201d Claude writes up what the team has said so far, and teammates on the invite can edit the plan while you keep talking.\nWhen you start discussing the budget, someone asks Claude what last year\u2019s event cost. Claude asks for their approval to look it up, posts it in the meeting chat, and compares it to the current plan. When you start discussing timelines, someone asks Claude to put it on a whiteboard, and the team works on the schedule alongside the doc.\nBefore the meeting ends, someone asks Claude to share a recap with the team. After the call, any notes, action items, plan, and whiteboard are on the meeting\u2019s page in [claude.ai (opens in new tab)](http://claude.ai).\nLater, you can go back to meetings you were part of and ask Claude about them, or add Claude to the next one from your calendar in claude.ai.\nWe\u2019re working with partners like Gong, Attention, Granola, Fireflies.ai, Otter, and Plaud, so you\u2019ll soon be able to send a meeting\u2019s transcript to the tools your team already uses.\nSecurity and privacy\nClaude adds a separate page for each meeting in [claude.ai (opens in new tab)](http://claude.ai) with the notes, transcript, and anything it built. People from your organization on the invite can see it and edit what Claude made, and it can be shared with others in your organization from the page.\nBy default, Claude is set to stay out of calls when someone from outside your organization is invited, and to leave if someone from outside joins partway through. An admin can allow Claude on calls with outside guests. On those calls, Claude posts its notice in the call\u2019s chat but doesn\u2019t reply there, and what guests say is included in the notes and transcript.\nClaude uses each person\u2019s connected tools with that person\u2019s permission. It asks the first time, and a yes applies going forward. For now, when someone asks out loud, Claude asks each time to confirm who\u2019s speaking. An answer posted in the call\u2019s chat is visible to everyone on the call.\nWhen Claude joins, it appears as a participant and posts a notice in the call\u2019s chat. It saves a transcript, summary, and screen descriptions, not audio.\nBefore you add Claude or turn on auto-join, make sure everyone on your calls is OK with being transcribed.\nGetting started\nClaude joins when someone adds it or has auto-join on. Support is currently available for Google Meet, with other platforms coming soon. On Team plans, inviting Claude to your meetings is available by default, and an admin can turn it off. On Enterprise plans, an admin turns it on for all or part of the organization. While it\u2019s in beta, it isn\u2019t available to some organizations, including those with zero data retention (ZDR), HIPAA-ready configuration, or customer-managed encryption keys (CMEK).\nDuring the beta, Claude\u2019s notes and transcripts are free on Team and Enterprise plans. So are its answers in your calls, unless an answer uses one of your connected tools, which counts toward your plan\u2019s usage. The docs, [whiteboards, (opens in new tab)](https://claude.com/resources/articles/sheets-whiteboards-data) and other artifacts Claude makes in a call are free through February 10, 2027.\nSetup steps are in the [Help Center](https://support.claude.com/en/articles/18325154).",
-    "topic": "enterprise",
-    "tags": [
-      "enterprise",
-      "release",
-      "models",
-      "safety",
-      "video",
-      "coding",
-      "tutorials"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1271288,
-    "title": "The Claude Tag guide for startups",
-    "url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "fetched_at": "2026-11-12T18:42:58+00:00",
-    "source_id": "claude-blog",
-    "source_name": "Claude Blog",
-    "extraction_method": "trafilatura",
-    "body": "The Claude Tag guide for startups\nHow leading startups use Claude Tag to ship faster and scale operations\nStartups frequently work at a fast pace with lean teams wearing many hats. In many ways, [Claude Tag](https://claude.com/product/tag) (beta) is suited for how startups work. You @Claude to a Slack channel where your context lives, add connectors, and have your team assign and steer tasks together.\nFor startup teams new to using Claude Tag, one of the most frequent questions is \u201cwhich channels should I add Claude to first?\u201d To help answer it, we spoke with eight high growth startups to see how Claude Tag works inside their teams.\nWe heard from leaders at companies with visions from reinventing law firms to building the next generation of resource planning software. Some had added Claude to nearly every channel while others had focused deeply on one or two specific use cases.\n| Company | On call | Thread to PR | Company brain | Self-serve data | Routine reporting |\n|---|---|---|---|---|---|\n| Kikoff | \u25cf | \u25cf | \u25cf | \u25cf | |\n| NavigateAI | \u25cf | \u25cf | \u25cf | \u25cf | |\n| Campfire | \u25cf | \u25cf | \u25cf | ||\n| Flagler Health | \u25cf | \u25cf | \u25cf | ||\n| Moritz | \u25cf | \u25cf | |||\n| Orderful | \u25cf | \u25cf | \u25cf | \u25cf | |\n| Valence | \u25cf | \u25cf | \u25cf | ||\n| Descript | \u25cf | \u25cf | \u25cf |\nBut everyone we spoke with shared an \u201caha!\u201d moment where they realized a minutes-long Claude Tag conversation replaced days of work or uncovered insights that would otherwise have remained hidden.\nThe most common are contained in this guide, each with practical implementation details designed to help founders find and deploy the use cases that will move the needle for their team. Here are some examples of how the needle moved for the startups we spoke with:\n21\n134\n5\n<1\n2\nDays to hours\nIn this guide, we share the most common use cases, channels, and collective insights from leading startups for using Claude Tag.\nTop channels to tag Claude\nThe eight startups we spoke with use Claude Tag across Slack, but a handful of channels came up again and again as the best places to start.\n01 Claude on call\nExample setups:\n#on-call\n#alerts-ci\n#deploy-watch\n#support-escalations\nGitHub, GitLab, Sentry, dbt, PagerDuty, Linear, Datadog, Jira, Grafana, incident.io\nIncident response, morning incident digest, Monday on-call handoff, daily health summary, hourly incident recap\n@Claude remember for this channel: monitor alerts and immediately triage each one in its own thread. Check for an existing ticket. Query the data first, then theorize, and separate what you verified from what you inferred. If it's real, name the likely root cause with links, tag the owner, and open a draft PR only if the fix is contained. If no action is needed, say so. After each incident, add what you learned to [lessons file].\nTriage channels are notoriously noisy. There are constant interruptions from Sentry errors, Datadog alerts, customer bug reports, and support requests making it difficult to find the signal from noise. It's usually the first task teams hand to Claude.\nWith Claude in the channel as [a first responder](https://claude.com/resources/articles/ai-ci-cd-on-call), the first pass is often done before the on-call engineer opens their laptop. Claude reads each item as it lands, investigates the codebase and the tools it has access to, and shares what it found. If the fix is contained, it opens a draft PR; if not, it routes the issue to the right person with the investigation attached. In these setups, a person reviews each fix before it merges, and only genuinely new problems need someone to start the investigation themselves.\nAt Campfire, which builds an AI-native ERP for finance teams, an engineer tagged Claude on a report that some of its AI agent\u2019s finished answers weren\u2019t reaching users. Claude had a PR open 21 minutes later, and it merged that afternoon.\nKikoff: A first responder in every triage channel\nKikoff is a fintech startup that helps consumers build credit, solve liquidity needs, and achieve financial security. Claude Tag is the first responder in triage channels across the company, including:\n#deploys\n: Claude decides what to watch after each release and flags anything it broke.#alerts-ci\n: When a build fails, Claude finds out why and proposes a fix as a draft PR.#alerts-sentry-backend\n: Claude takes the first pass on Sentry exceptions and crashes.#dog-fooding\n: Claude investigates what employees flag while dogfooding and tags the right owner.#support\n: Claude takes the first pass on support tickets.\nKikoff started with Claude contributing to the conversation only when mentioned, and the biggest wins came once the team let it jump in on its own. When sign-up broke, Claude traced it to a backend change, sized the impact, named the team that owned the fix, and opened a draft PR so the app would fail softly in the meantime.\nNavigateAI: Fixing bugs with fragmented context\nNavigateAI builds AI copilots for construction field teams. They run Claude Tag in about 90 channels for alert triage, bug bashes, quick feature building, and support escalations. Since June, Claude has opened about 223 PRs straight from Slack threads and 134 have merged with a median of two hours from open to merge.\nTriage has been a particularly valuable use case for NavigateAI. Because Claude has so much context, it can find unintuitive root causes to issues that may have been missed at first glance.\nWith Claude, mean time to resolve issues has improved. In one case, Claude had the root cause eight minutes after a Sentry alert fired, and the fix was merged 93 minutes after the alert.\n\u201cFast-moving startups typically have to pick speed over structure. Claude Tag gives us both. It\u2019s a brain that connects the dots across all our tools, so we get the structure without having to build it ourselves,\u201d said Mike.\n02 Thread to PR\nExample setups:\n#quick-wins\n#bug-bash\n#product-feedback\n#feature-requests\n#ux-papercuts\n#tech-debt\n#design-polish\nGitHub, GitLab, Linear, Jira, Confluence, Notion, Figma, Sentry\nOne request per thread, weekly backlog sweep, daily PR roundup, weekly shipped recap\n@Claude remember for this channel: when someone describes a bug or small feature, work on it in its own thread. Check for an existing ticket and read the related code first. If details are missing, ask for them or for a real example instead of guessing. If the change is small and contained, open a draft PR with a short summary of what changed and how you tested it. Never merge; a person reviews and approves. If it's too big or risky, say why and suggest a ticket.\nSpeed is one of a startup\u2019s biggest advantages, but often small requests that delight users can get lost in the shuffle. The intelligence is often gathered by customer-facing teams, submitted in Slack, and, if it's not overlooked, eventually makes its way to Linear or Jira where it\u2019s prioritized against hundreds of other tickets.\nWith Claude Tag, anyone can draft the PR, technical or not. Surface an idea in a thread, get live feedback from product, engineering, and GTM in the same place, and Claude turns the thread into a draft PR that reflects everyone\u2019s input.\nMany of the startups we spoke with used Claude Tag for the \u201clight and delight\u201d features or to remove papercuts that are quick to review but would otherwise not get prioritized.\nOrderful: From Slack exchange to production feature in two days\nOrderful is an EDI platform that connects companies with their trading partners, through an API or straight from the browser. Its customers trade standard documents with their partners through the platform.\nOne document type, the 753, wasn\u2019t supported in Orderful\u2019s web app. The request had sat in the backlog, and shipments for one large retailer were delayed.\nWhen an account manager followed up in Slack, the PM tagged Claude in: \u201c@Claude, you should build one.\u201d Claude asked for real examples of the document so it could build to the actual format, then opened a draft PR adding 753 support.\nThe next morning, Claude filed a ticket for the accompanying 754, the retailer\u2019s response, and opened a second PR. Both were in production about two days after the Slack exchange.\n\u201cSomething that took weeks or months before just took a Slack conversation,\u201d said Piers MacDonald, CTO at Orderful. \u201cLight features with hard-to-prove value used to get stuck in the backlog. Now they have a way out.\u201d\nValence: From feature request to rollout\nValence works with the world\u2019s largest employers to connect enterprise talent and performance with Nadia, an AI coach. When a Valence engineer explained in Slack how to address an urgent product change requested by an important client, Claude didn\u2019t just follow directions, it identified additional changes that needed to be made as the same configuration lived in two spots. Without Claude, the initial change would have been incomplete.\nIn another case, a client urgently asked for a customization. Claude checked the code and, working with an engineer, confirmed it could ship with no code change. In under an hour, a teammate had a solution ready for the client.\n03 Company brain\nExample setups:\n#ask-anything\n#company-wiki\n#product-questions\nGitHub, Notion, Google Drive, Linear, Jira, Confluence, Granola, Metabase\nOne question per thread, decision log updates, weekly stale doc check, repeat questions recap\n@Claude remember for this channel: answer questions from our code, docs and past threads, and link your sources. If sources disagree, check the code, give the current answer, and flag the stale doc. If you aren\u2019t sure, say so and tag the owner. When a thread reaches a decision, record it in [docs location]. Anything going to a client needs a human check first.\nAt a startup, institutional knowledge often lives in people's heads, from the intricacies of product billing codes to where the onboarding docs are hosted.\nFor many of the startups we spoke with, Claude Tag has become the company brain. Claude answers with the source, and tags the owner when it isn't confident. It keeps that knowledge current too: when a thread reaches a decision, Claude can record it in your docs the same day and flag docs that have gone stale.\nMoritz: A live source of truth from intake to staffing\nMoritz is an AI-native law firm that promises a same-day turnaround on contracts, against what Moritz cites as an industry standard of at least three weeks. Everything around the legal work, from intake and quoting to staffing and follow-up, lives in Slack, with a thread per matter and a channel per client.\nNow everyone from the CEO to paralegals asks Claude first. Questions that took up to 30 minutes of searching in Slack get answered in under two. The end-of-shift update, now drafted from the day\u2019s threads, went from about an hour of assembly to a five-minute edit.\nThat time goes back to legal work. Claude Tag handles the administrative work around a case, like follow-up questions, reminders, and status updates. It can\u2019t access client documents or privileged conversations with Moritz\u2019s lawyers.\nCampfire: Customer experience on demand\nOne Slack channel in particular \u201cexploded in popularity\u201d: their CX (or customer experience) channel. Sales uses this channel \u201cto validate certain functionality during prospect conversations,\u201d rather than having to \u201cping 10 different people.\u201d\nThis type of channel is particularly effective because sales can answer in the moment, while the customer is paying attention, and can operate more independently and confidently in early customer conversations.\n04 Self-serve data\nExample setups:\n#data-requests\n#ask-revops\n#metric-definitions\ndbt, GitHub, Metabase, BigQuery, Snowflake, Databricks, Notion\nOne question per thread, weekly pre-standup readout, launch and experiment readouts, pipeline failure triage, new question triage\n@Claude remember for this channel: answer from our governed models and the definitions in [data skills repo]. If the data isn\u2019t covered there, say it\u2019s unvalidated instead of guessing. Lead with the answer, then give the number, what\u2019s driving it, and any cav",
-    "topic": "tutorials",
-    "tags": [
-      "tutorials",
-      "release",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "safety"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1271287,
-    "title": "J. Crew brings its signature approach to styling to life with Claude",
-    "url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "fetched_at": "2026-11-12T18:42:58+00:00",
-    "source_id": "claude-blog",
-    "source_name": "Claude Blog",
-    "extraction_method": "trafilatura",
-    "body": "J. Crew brings its signature approach to styling to life with Claude\nJ.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.\nOnline, shopping usually happens one product at a time, so a customer who finds a sweater has to search again for the pants and shoes that go with it. To change that, J.Crew today launched Style Advisor, an AI stylist on [JCrew.com (opens in new tab)](https://www.jcrew.com/) that helps customers shop by complete outfit. J.Crew\u2019s team built it with [Claude Code (opens in new tab)](https://claude.com/product/claude-code) using multiple Claude models, from Fable to Haiku, each matched to the work it does best. It is available now for women\u2019s and men\u2019s styles in the U.S.\nFor more than 40 years, J.Crew\u2019s own stylists have built complete looks by balancing proportion, color, and layering and by pairing pieces in unexpected ways. Style Advisor brings that expertise online. Customers describe what they need, such as an outfit for a beach wedding or a first job interview, and it answers with complete looks drawn from J.Crew\u2019s own photo shoots. They can keep refining from there, so shopping becomes a visual conversation.\nHow it's built\nJ.Crew\u2019s product team used [Claude Fable (opens in new tab)](https://www.anthropic.com/claude/fable) 5.1, Anthropic\u2019s model for complex, open-ended work, to plan how Style Advisor should reason like a stylist, then built a working prototype with [Claude Opus (opens in new tab)](https://www.anthropic.com/claude/opus) 5.5 in Claude Code. J.Crew\u2019s engineers took that prototype to production. In each conversation, [Claude Sonnet (opens in new tab)](https://www.anthropic.com/claude/sonnet) 5.5 acts as the stylist and decides each step of the response, while [Claude Haiku (opens in new tab)](https://www.anthropic.com/claude/haiku) 5.5 handles quick, focused tasks so Style Advisor answers quickly. Because every look comes from J.Crew\u2019s stylists, its recommendations stay consistent with J.Crew\u2019s styling point of view.\nHow customers use Style Advisor\n- Shop complete outfits. Every recommendation starts from looks J.Crew stylists created for the brand's catalog shoots, and Style Advisor shows them in photos so customers see the full outfit.\n- Build from a single piece. A customer can start with one item and get suggestions for the pieces that complete the look.\n- Dress for the occasion. Customers can say where they're going, whether that's a vacation, a holiday party, or a wedding, and get recommendations for it.\n- Get J.Crew's point of view. Style Advisor applies the same styling principles a J.Crew stylist would use in a store.\nWhat's next\nAt launch, Style Advisor helps customers find new outfit ideas and shop with more confidence. Over time, J.Crew plans to make it more personal by tailoring suggestions to each customer's preferences and past purchases, and to bring it to more markets and product lines.\n\u201cAs consumer expectations evolve and AI opens up new possibilities for retail, J.Crew is challenging the traditional model of online shopping, moving beyond individual product searches toward a more connected and inspiration-led experience,\u201d said Libby Wadle, Chief Executive Officer of J.Crew Group. \u201cFor a long time, we\u2019ve been thinking about how customers will want to shop in the future, and how we can lead that evolution rather than react to it. We see an opportunity to fundamentally rethink the shopping experience. Through our work with Anthropic, we're bringing decades of J.Crew styling, merchandising and creative expertise together to help shape what\u2019s next for customer behavior.\u201d\n\u201cJ.Crew has one of the most recognizable points of view in fashion, and its team used Claude to bring that expertise to customers in a new way,\u201d said Paul Smith, Chief Commercial Officer, Anthropic. \u201cThey used a frontier model to build the experience and faster, more efficient models to run it, so customers get quick answers that stay true to the brand\u2019s styling.\u201d\nStart building with [Claude Code (opens in new tab)](https://claude.com/product/claude-code) today.",
-    "topic": "agents",
-    "tags": [
-      "agents",
-      "release",
-      "models",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1271286,
-    "title": "Operate Claude Managed Agents inside your security perimeter",
-    "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "fetched_at": "2026-11-12T18:42:58+00:00",
-    "source_id": "claude-blog",
-    "source_name": "Claude Blog",
-    "extraction_method": "trafilatura",
-    "body": "Operate Claude Managed Agents inside your security perimeter\nIntroducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that\u2019s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent.\n[Self-hosted Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/self-hosted) is now available in private beta. Developers can build agents that work directly in their company's code and internal systems, and run those agents in their own environment.\nSelf-hosting is a new way to run [Managed Agents](https://claude.com/platform/claude-managed-agents), a suite of composable APIs for building and deploying autonomous agents. Managed Agents provides the agent harness, sandboxes, credential handling, and session history to get long-running agents into production.\nRun your agent control plane in your own environment\nWe first launched Managed Agents as a hosted service on the Claude Platform, where Anthropic runs the infrastructure for you. For teams who needed their code to stay in their own environment, we added [self-hosted sandboxes](https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes).\nSince then, agents have become more capable and are taking on more critical work, like fixing broken builds, testing releases, triaging alerts, and working through your bug backlog. They run unattended on your code and need access to your internal systems. For agents with that level of access, some teams want the whole service in their own environment, not just the sandbox. Until now, that meant building the platform themselves.\nWith self-hosted Managed Agents, every part of the service runs in your own cloud or on-premise, including the harness, sandboxes, credentials, and session history. You operate the Managed Agents server, its database, and the workers where agents run their shell and file tools. Model requests go where you choose, whether that's Anthropic directly, your cloud provider (Amazon Bedrock, Google's Agent Platform, or Microsoft Foundry), or your own gateway. Your developers still build agents with the same core APIs as the hosted Managed Agents service.\nSession history is stored in your own database. If your organization has [zero data retention (ZDR)](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#zero-data-retention-zdr-scope) in place with Anthropic, it applies to the requests sent to Claude in the same way as any other Messages API call.\nDesigned for agent security\nWhen an agent runs unattended inside your code and systems, you can't rely on a person checking every step, so the limits have to be built into the system itself. That's why agent security starts with architecture, and why we designed Managed Agents around four principles. These principles apply whether Anthropic hosts everything, you host just the sandbox, or you host the whole service.\nThe brain and the hands are split\nThe harness (the brain) calls Claude, and the sandbox (the hands) is where the agent's code runs. They are kept separate by design. The agent's code runs in the sandbox, while the agent loop, session history, and vault secrets stay outside it. [Separating them](https://www.anthropic.com/engineering/managed-agents) also means an agent doesn't depend on one sandbox surviving its whole run, sandboxes start only when a tool needs them, and session history lives outside the sandbox as an event log.\nCredentials stay out of the sandbox\nVaults are designed to keep credentials out of the sandbox. For MCP tools and supported API calls, [a proxy outside the sandbox adds the credential to the request](https://platform.claude.com/docs/en/managed-agents/vaults). With self-hosted Managed Agents, you can also store credentials in your own secrets manager.\nNetwork access can be limited\nYou can limit each environment to [a list of allowed hosts](https://platform.claude.com/docs/en/managed-agents/secure-deployment), and requests to any other host are blocked. For an agent that fixes broken builds, that list might be just your git host and your package registry. When you host the sandbox yourself, you set the same limits in your own firewall.\nEvery session leaves a full record\nManaged Agents keeps a record of every step an agent took, including the tool calls it made and what came back. The record exports over [OpenTelemetry](https://platform.claude.com/docs/en/manage-claude/opentelemetry), so you can send it to the monitoring tools you already use and review agent activity alongside the rest of your systems.\nGet started\nSelf-hosted Claude Managed Agents is now available in private beta. Contact your Anthropic account team to request access, or read the [docs](https://platform.claude.com/docs/en/managed-agents/self-hosted) to learn more.",
-    "topic": "agents",
-    "tags": [
-      "release",
-      "models",
-      "api",
-      "agents",
-      "safety",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1275211,
-    "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
-    "url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "fetched_at": "2026-11-12T23:59:14+00:00",
-    "source_id": "claude-blog",
-    "source_name": "Claude Blog",
-    "extraction_method": "trafilatura",
-    "body": "Using Claude Opus 5.5 as your daily driver for knowledge work\nOpus 5.5 is the default model in Claude on Pro, Max, Ultra, and Team plans. Here's how it compares with our other models, and how to get the most from it for knowledge work.\nClaude Opus 5.5 is now the default model in Claude on Pro, Max, Ultra, and Team plans. We recommend it as your daily driver for knowledge work, meaning the model you leave selected when you work with Claude on research, analysis, and writing or producing memos, reports, spreadsheets, and decks.\nIf you or your team have been using Sonnet for daily work and saving Opus for heavy analysis or complex projects, it\u2019s worth reconsidering because a more capable model can finish a task by doing less work, which [can then offset much of its higher price per token](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence).\nHere's how the current models compare:\n| Model | Use it for | Price per million tokens (input / output)* | Relative speed |\n|---|---|---|---|\n| Claude Haiku 5.5 | Quick lookups and high-volume work where speed matters most | $0.10 / $0.50 | Fastest |\n| Claude Sonnet 5.5 | Quick, well-scoped tasks, and polished documents, slides, and spreadsheets from a clear brief | $2 / $10 | Fast |\n| Claude Opus 5.5 | Most knowledge work: research, analysis, and finished docs, decks, and spreadsheets that need judgment | $4 / $20 | Moderate |\n| Claude Fable 5.2 | The most ambitious, open-ended technical work, in fields like coding, finance, and the sciences | $8 / $40 | Moderate |\n*Prices are for usage billed by the token ([model comparison](https://platform.claude.com/docs/en/models/opus-5-5/overview)). Haiku 5.5's prices apply to prompts up to 100k tokens, and longer prompts cost $0.50 / $2.50. On Pro, Max, Ultra, and Team plans, higher-priced models use your limits faster. Pro plans and standard seats on Team and seat-based Enterprise plans don\u2019t include Fable 5.2 in their limits outside limited-time launch offers, so it runs on usage credits.\n[Haiku 5.5](https://www.anthropic.com/claude-haiku-5-5) is our fastest and least expensive model, built for quick lookups and high-volume work like writing summaries and sorting data. This is our first Haiku model with effort controls, so you can ask for a more careful pass before switching to a larger model. It\u2019s best suited to short, narrowly scoped tasks. For longer analysis, switch to Opus 5.5.\n[Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5) is faster and cheaper than Opus 5.5 for well-scoped tasks that have a clear brief. This could be asking Claude to turn finished notes into a polished document, or to build a deck using a slide template. At higher-effort settings, however, cost per task with Sonnet 5.5 gets close to Opus 5.5, so if you find yourself pushing Sonnet to Extra high or Max effort, consider switching to Opus 5.5.\n[Opus 5.5](https://www.anthropic.com/claude-opus-5-5) is built for complex work that needs careful judgment, like research, financial analysis, and producing finished docs, decks, and spreadsheets. We share details on why we recommend Opus 5.5 for daily knowledge work later.\n[Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2) is best for your most demanding reasoning and long-running work, like deep multi-step research or coding that you can hand off to a large team of subagents that run for hours. For most knowledge work, start with Opus 5.5 and move to Fable 5.2 when a project\u2019s scope and complexity calls for it. Fable 5.2 is available on all paid plans, though [how it draws on your usage](https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan) depends on your plan.\nWhichever model you're on, if Claude didn\u2019t do as well as you expected, try a higher effort first before moving up a model. If it had the context, clearly tried, and still got it wrong, move up a model.\nOpus 5.5 does its best work on documents, research, finance, and charts\nOpus 5.5 follows instructions precisely and stays in scope, so the spreadsheets, slides, and documents it produces often need little editing. It's careful with figures and sources, too. In one internal research test, Opus 5.5 wrote reports on a company's quarterly performance using only a saved snapshot of the web, in which the company\u2019s earnings release was hard to locate. An automated grader checked every figure and quote against the pages in that snapshot, under a condition that the report would fail if even a single figure or quote was invented. Across effort settings, 16 of its 18 reports passed.\nIts writing is clearer than that of earlier models, too. Opus 5.5 puts the most important information first, uses less jargon, and follows the writing rules you give it, and on longer tasks it says plainly what it did, what it found, and what it needs from you. That also makes its work easier to check, which we count as a safety benefit as well as a practical one.\nJohn Ruelas, a staff software engineer at Ramp, [said](https://www.anthropic.com/claude-opus-5-5): \u201cIt writes like a good colleague, and follows our writing rules. A design spec came out usable with very minimal edits, and when it rewrote one of our prompts I preferred its version to my own.\u201d\nFinancial analysis is another strength. Opus 5.5 reads dense filings, financial models, and charts accurately and keeps track of context across a whole project or deal. In another internal test, it analyzed a proposed merger between two fictional HR software companies, building a financial model in Excel and then turning it into an executive presentation on whether the deal made sense at its price. It finished in 63 minutes, compared with 93 for Opus 5 on the same task, at half the cost, with a more thorough model, and an easier-to-read presentation.\nFrank Corrao, who leads central equity quant research engineering at investment firm Walleye Capital, [said](https://www.anthropic.com/claude-opus-5-5) that at higher effort settings, Opus 5.5 \u201cdetected that the minute indexing in our own instructions was off by one and corrected for it, noting that this would cost it points with the grader. It was right, and no model we\u2019ve tested had caught and acted on that before.\u201d\nOpus 5.5 is our best Opus model for vision. It reads dense documents, charts, screenshots, and diagrams accurately, which makes it reliable for pulling data out of documents. Even at its lowest effort setting, it read values off dense charts more accurately than Opus 5 did at its highest.\nGetting more out of Opus 5.5\nEach new model is a reason to retest what you hand to Claude and to drop prompting habits built for older models.\nTry these tasks first\n- Ask for a finished file. If you want a spreadsheet or a document, ask for the spreadsheet or document rather than an outline to build from. More often than not, Opus 5.5 can get from your request to the finished file in one pass.\n- Have it check long documents. Give it a long plan, report, or deck and ask it to find mistakes and inconsistencies. Opus 5.5 catches details that are easy to miss in long documents, such as a chart in a deck that doesn\u2019t match its source data.\n- Hand it a research question. Ask a question without a set answer and have it pull sources together, work through long documents, and write up what it finds as a memo, report, or deck.\n- Try visual work. Its vision gains carry over to design, so try it for prototyping an interface, building a website, or illustrating a concept.\nChange these prompting habits\n- Connect Claude to your work files and systems. This is one of the most useful steps for getting output that fits your work, because when Claude can reach your files and systems through connectors, it can go get what a task needs instead of working only from what you paste in. On Team and Enterprise plans, an owner has to turn a connector on before members can use it.\n- Say what done looks like in your first message. Instead of prompting Claude with instructions one at a time, describe your goal, the finished output, and when you want it to stop and ask. Opus 5.5 carries long, multipart work through to the end better than Opus 5 did.\n- Delete \u201cthink hard\u201d and \u201cthink carefully.\u201d Thinking is always on for Opus 5.5, and it decides how much to think based on your request and the effort level. In our testing, removing those lines made replies start sooner, with no clear drop in quality.\n- Start at Medium effort. Medium is the default for Opus 5.5, and on our coding and knowledge-work evaluations, Opus 5.5 at Medium matched or beat Opus 5 at High. Higher settings think longer and cost more without always producing better work, so move up to High when Medium stalls. To change the setting, click the model name next to the send button and choose Effort.\n- Attach the chart instead of retyping it. Share the chart, screenshot, or diagram itself rather than copying its numbers into the prompt. Workarounds built for earlier models, like transcribing a chart's values, may no longer be needed.\n- Name the styles you don't want. For design work, a general instruction like \u201cavoid a generic look\u201d tends to swap one default style for another. Naming specific patterns to avoid, such as a cream background or pill-shaped buttons, works better.\n- Give it your house style. Paste your brand or writing guidelines into the request, or point Claude to your best existing decks, for example in a Google Drive folder it can reach through a connector, and ask it to match them. Expect a few rounds before it's exactly right.\nThe effort finding held for early testers, too. Zimu Li, Member of Technical Staff at Factory, [said](https://www.anthropic.com/claude-opus-5-5), \u201cClaude Opus 5.5 is the first model we\u2019d default to at medium effort. In our testing it matched Opus 5 on high effort, while using 20 to 25% fewer output tokens.\u201d\nTesting Opus 5.5 on a demo project\nHere's what all this looks like on one project we worked through in a demo. At a hypothetical retail company, revenue growth had slowed over the past year, leadership had four theories about why, and an analyst had a folder of material: spreadsheets of sales by store, PDFs from the latest leadership off-site, and other files. With Opus 5.5 at Medium effort, the prompt read, roughly:\nGrowth slowed a lot this year. Leadership has a couple of theories about why; they're in [my manager's] note. Everything I have is in the uploaded folder. Please test each of the four theories against the data and tell me which ones hold up.\nThe prompt doesn't tell Claude to think hard, and it doesn't say which file to check for which theory. It states the goal and what the final output looks like, and leaves the approach to Claude.\nClaude found that the data didn't support any of the four theories, though one couldn't be fully ruled out. It then proposed an explanation that nobody had raised: new stores had opened too close to existing ones and were drawing sales away from them. The pattern was a little unclear with the stores listed by city, and clear once they were filtered by proximity to a new store. Claude backed the finding with a regression of the sales impact against that distance.\nNext, Claude turned the analysis into a document that holds charts and interactive elements alongside text, including a slider showing how sales change with the distance between a new store and an existing one. A teammate reviewed the doc at the same time.\nThe manager then asked Claude to turn the doc into board slides that opened with the answer. For teammates who don't use Claude, docs export to Word, PDF, or Google Docs, and decks export to PowerPoint, PDF, or Google Slides.\nTo see the whole project, including the Q&A, [watch the Opus 5.5 for Work session on demand](https://claude.com/resources/webinars/opus-5-5-for-work).\nTry Opus 5.5 on your own work\nPick something you'd normally split across several requests, like a research memo, a variance analysis, or a deck built from an existing doc. Giv",
-    "topic": "research",
-    "tags": [
-      "research",
-      "release",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "safety"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1272994,
-    "title": "Welcoming Jaya Baloo as Cohere's First CISO",
-    "url": "https://cohere.com/blog/cohere-welcomes-jaya-baloo-as-first-ciso",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "fetched_at": "2026-11-12T18:43:01+00:00",
-    "source_id": "cohere-blog",
-    "source_name": "Cohere Blog",
-    "extraction_method": "trafilatura",
-    "body": "As AI becomes foundational infrastructure for governments and enterprises, trust is becoming just as important as capability. Organizations aren't simply evaluating model performance, they're asking whether the systems they deploy can be trusted with their most sensitive data, critical operations, and strategic assets.\nToday, we're excited to welcome Jaya Baloo, co-founder of AISLE and one of the world's foremost cybersecurity leaders, to Cohere as our first Chief Information Security Officer (CISO). In this role, Jaya will help advance our mission to build the world's most trusted Sovereign AI platform.\nSecurity is the defining challenge of enterprise AI\nOrganizations around the world are moving AI from pilots into production. As they do, security, governance, and compliance are becoming central requirements for deployment.\nThe challenge is especially acute for governments, critical infrastructure operators, and highly regulated enterprises. These organizations need AI that can operate within their own environments, meet strict security requirements, and remain under their control.\nAt Cohere, we've long believed that successful AI deployment requires more than powerful models. It requires a complete platform that combines frontier AI capabilities with enterprise-grade infrastructure, governance, security, and deployment flexibility. That's why we're investing deeply in the people and technologies that help organizations deploy AI with confidence. Bringing Jaya to Cohere is an important step in that journey.\nA global leader in cybersecurity\nOver the course of her career, Jaya has established herself as one of the most respected voices in cybersecurity. She brings more than two decades of experience protecting critical systems and advising organizations operating in some of the world's most demanding security environments.\nShe has held senior leadership roles at some of the world's leading technology and telecommunications organizations. Before co-founding AISLE, she served as CISO at Rapid7, Avast, and KPN Telecom. She has also advised organizations including the World Economic Forum and Europol's European Cybercrime Centre (EC3).\nHer work spans cyber resilience, critical infrastructure security, vulnerability management, and quantum readiness, fields that are becoming increasingly important as agentic AI systems grow more capable and more deeply integrated into essential services.\nWhy AISLE\nJaya joins Cohere from AISLE, the AI-native cybersecurity company she co-founded alongside Ondrej Vlcek and Stanislav Fort. AISLE was created to address one of cybersecurity's most persistent challenges: organizations can identify vulnerabilities, but often struggle to remediate them at the speed required to stay ahead of attackers.\nTo solve this problem, AISLE developed autonomous AI systems capable of discovering, validating, and helping remediate previously unknown vulnerabilities in production software. In its first year out of stealth, the company identified more than 500 previously unknown vulnerabilities across more than 100 codebases, demonstrating the growing potential of AI-native approaches to cybersecurity.\nThat work reflects a broader shift taking place across both AI and cybersecurity. As systems become more complex, organizations need intelligent technologies that can help them operate securely at scale.\nBuilding a More Trusted AI Platform\nAt Cohere, our mission is to help organizations deploy AI on their own terms. That means giving customers the flexibility to run AI wherever their data lives while maintaining the security, governance, and control their operations demand. Jaya's appointment reinforces our commitment to that vision.\n\"Organizations are entering a new era where AI and cybersecurity are becoming increasingly interconnected,\" said Jaya Baloo. \"As AI becomes part of critical infrastructure, security and trust need to be built in from the start, not added later. I'm excited to join Cohere and help advance a future where organizations can confidently deploy AI while maintaining the control, resilience, and security they require.\"\nAs CISO, she will help shape Cohere's security strategy as we continue building a platform that combines frontier AI models, agentic applications, secure deployment infrastructure, and advanced cybersecurity capabilities. Her experience at the forefront of cybersecurity will help ensure trust remains at the core of everything we build.\nWe're thrilled to welcome Jaya to Cohere and look forward to building the future of trusted, sovereign AI together.",
-    "topic": "security",
-    "tags": [
-      "security",
-      "models",
-      "api",
-      "agents",
-      "safety",
-      "benchmark",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1271989,
-    "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-    "url": "https://huggingface.co/blog/3d-lora-finetuning",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "fetched_at": "2026-11-12T18:43:00+00:00",
-    "source_id": "huggingface-blog",
-    "source_name": "Hugging Face Blog",
-    "extraction_method": "trafilatura",
-    "body": "Updated\n[\n](#the-definitive-fine-tuning-guide-for-3d-generation-models)\nThe Definitive Fine-Tuning Guide for 3D Generation Models\n[Update on GitHub](https://github.com/huggingface/blog/blob/main/3d-lora-finetuning.md)\nTLDR; In this blog, we provide fine-tuning scripts and containers to fine-tune TRELLIS.2, a popular 3D model on your 3D assets, that can run both locally and on Hugging Face Jobs. If you are interested in fine-tuning, you can\n[use our scripts]with few arguments (assuming you updated your dataset to Hugging Face Hub) or tinker with them yourself[with this repository]. If you want to learn more, we go through[how the script works]. Let\u2019s go!\n[\n](#introduction)\nIntroduction\n3D generation has many uses in robotics, simulation, media, and entertainment. In these fields, it is difficult to make generated objects obey strict rules and standardize model and data representations. There are many file formats, such as [GLB](https://en.wikipedia.org/wiki/GlTF) and [PLY](https://en.wikipedia.org/wiki/PLY_(file_format)). There are also [many representations](https://huggingface.co/spaces/suvadityamuk/3d-representations-guide), such as [neural radiance fields (NeRFs)](https://www.matthewtancik.com/nerf) and [3D Gaussian splatting (3DGS)](https://en.wikipedia.org/wiki/Gaussian_splatting). Each one has different advantages and disadvantages.\n[TRELLIS](https://huggingface.co/papers/2412.01506) introduced a common internal representation, called a unified latent representation. Its decoders convert this representation into 3D models in the required output format. Thus, you do not have to use different models for each representation format.\nThe same team then released [TRELLIS.2](https://huggingface.co/papers/2512.14692), which improves the model's representation of 3D structure. But neither model gives an easy way to adapt it to a specific task.\n[\n](#what-we-want-to-improve)\nWhat we want to improve\nA general-purpose model, such as TRELLIS.2, can make errors in details that are important for a specific application. For example, a user may need accurate geometry for furniture models. Without fine-tuning for that task, the pretrained model can produce geometry that is insufficiently accurate. We use a subset of GSO that has 188 footwear objects for our experiment. In our initial tests, the pretrained model usually produced shoes that looked correct, but the soles were incorrect. We test whether a LoRA can make the soles more accurate.\nOur goal is to use the [Google Scanned Objects (GSO)](https://huggingface.co/datasets/hugging-3d/google-scanned-objects) dataset to improve the performance of TRELLIS.2 on a specific object category. We will explain which pipeline components to fine-tune and which to leave unchanged during training. The pipeline separates structure, detailed geometry, and materials. Thus, we will fine-tune only the components that are important for our task.\nChoosing what to freeze matters as much as choosing what to fine-tune.\n[\n](#what-will-we-use)\nWhat will we use?\n[\n](#lora)\nLoRA\nLoRA, short for low-rank adaptation, fine-tunes a model by training small adapter matrices while keeping the original weights frozen. This reduces the number of trainable parameters and the memory needed for their gradients and optimizer state. We use Hugging Face\u2019s PEFT library to add and train these adapters. For more information, read our [LoRA guide](https://huggingface.co/docs/peft/package_reference/lora).\n[\n](#hugging-face-jobs)\nHugging Face Jobs\nHugging Face Jobs runs containerized workloads on cloud hardware. We use it for preprocessing and for training. To use your own GPU instead, see the local Docker commands below. Before you start, make sure that you have:\n- A HF_TOKEN that you can obtain\n[from here](https://huggingface.co/settings/tokens/new) - Your Hugging Face account must have\n[access to DINOv3](https://huggingface.co/collections/facebook/dinov3), because DINOv3 is a gated model - If you use your own dataset, upload its meshes to the Hub before you start.\n[\n](#how-trellis2-works)\nHow TRELLIS.2 works\nBefore we train, let\u2019s look at how TRELLIS.2 generates a 3D object and where we\u2019ll add LoRA adapters.\nTRELLIS.2 has five main stages: remove the image background, encode the image, predict the coarse structure, generate detailed geometry, and generate materials. The pipeline then exports the result as a textured mesh.\n[\n](#encoding-the-input-image)\nEncoding the input image\nFirst, BiRefNet removes the background from the input image. DINOv3-L then encodes the image into feature tokens. The generation models use these tokens to guide the 3D object.\n[\n](#sparse-structure-generation-sparse-structure-flow)\nSparse Structure Generation (Sparse Structure Flow)\nThe sparse-structure flow DiT predicts the object's coarse shape. It is a diffusion transformer (DiT) that makes a small latent of size 16\u00b3 \u00d7 8. A variational autoencoder (VAE) decoder then changes this latent into a 64 \u00d7 64 \u00d7 64 occupancy grid. Each voxel in the grid shows if that location is part of the object. A voxel is a pixel in three dimensions. We add LoRA adapters to this model because its output guides the geometry stage.\n[\n](#o-voxel-and-structured-latents)\nO-Voxel and Structured Latents\nO-Voxel is the 3D format of TRELLIS.2. It is a sparse voxel grid. It keeps only the voxels on the object's surface. Each voxel keeps local geometry, such as a mesh vertex, and material attributes. Because the format is small, a CPU changes a mesh into O-Voxel in seconds. A GPU changes O-Voxel back into a mesh in seconds.\nStructured sparse latents come from TRELLIS. They keep 3D data in sparse tensors, which makes computation faster. The model uses only approximately 10% of the voxels in the grid, so it does not spend compute on empty voxels. Thus, the shape flow DiT and the texture flow DiT are sparse transformers. The sparse-structure flow DiT is a dense transformer.\n[\n](#geometry-generation-shape-flow)\nGeometry Generation (Shape Flow)\nThe shape flow DiT uses the occupancy grid and the DINOv3 feature tokens to make a latent. Another VAE decoder then changes this latent into O-Voxel geometry at a resolution of 512 \u00d7 512 \u00d7 512.\nWe add LoRA adapters to the DiT at this stage because it controls the object's shape.\n[\n](#material-generation--mesh-creation)\nMaterial Generation + Mesh Creation\nIn the last stage, the texture flow DiT uses the shape latent and the DINOv3 features as input. It defines the materials and textures of the geometry's surface. A VAE decoder then changes the latent into base color, metallic, roughness, and alpha values for each voxel. We do not add LoRA adapters to this stage. Our dataset has diffuse color maps, but it lacks the separate material maps this stage needs for training. Also, our problem is the shoe's shape. The base model already makes good colors and textures.\nFinally, the pipeline combines the geometry and material attributes into a textured mesh and exports it as a GLB file.\n[\n](#planning)\nPlanning\n[\n](#which-components-to-fine-tune)\nWhich components to fine-tune\nWe add LoRA adapters only to the sparse-structure flow DiT and the shape flow DiT. These DiTs control the object's shape and geometry. We freeze the texture flow DiT to keep its current capabilities.\nOur dataset contains diffuse color maps that include baked lighting effects. To train the texture flow DiT, we need separate material maps. The color maps in our dataset mix surface color with lighting. Thus, they are not correct targets for this training.\nIf we train the texture flow DiT on these maps, it can learn to show lighting as a surface property. It can also forget what it learned before, a problem called catastrophic forgetting.\n[\n](#why-use-lora)\nWhy use LoRA\nOur subset has 188 shoes from the 1,030 objects in GSO. For a dataset this small, LoRA is a better choice than full fine-tuning. Full fine-tuning costs much more. It can also overwrite what the model already does well (its learned priors). Our configuration trains approximately 9.3 million adapter parameters in total for both targeted DiTs. We use rank 8 adapters in the attention and feed-forward (MLP) layers of the sparse-structure flow DiT. We use rank 16 adapters in the attention layers of the shape flow DiT. The rank sets the size of the adapter matrices. A higher rank lets the adapter learn more.\n[\n](#what-youll-run)\nWhat you\u2019ll run\nA 3D model setup can need many dependencies and installation steps. We supply two Docker images (that you can run on [Jobs](https://hf.co/jobs) or your own machine) with the necessary software. One image is for preprocessing, and one is for fine-tuning.\nTo train your LoRA adapters and upload them to the Hub:\n- Give the containers access to your data.\n- Set the parameters for your task.\n- Run the preprocessing container.\n- Run the fine-tuning container.\nThen we explain the fine-tuning script, its settings, and how each setting affects training.\n[\n](#experiment-overview)\nExperiment overview\nWe\u2019ll walk through three parts of the experiment:\n- Prepare the data. Convert GLB or OBJ meshes into the latent representations TRELLIS.2 uses for training, and render the input images.\n- Train the adapters. Run one job for each DiT, with the prepared dataset and a LoRA configuration.\n- Explain the code. Examine how the containers load the data, add adapters, and train the models.\nWe save the preprocessed dataset so that all training runs can reuse it.\n[\n](#walkthrough)\nWalkthrough\n[\n](#running-on-hugging-face-jobs)\nRunning on Hugging Face Jobs\n[\n](#preprocessing)\nPreprocessing\nThe preprocessing container uses Blender to render 16 views of each object. LoRA training will use these views as conditioning images. Blender runs without a display, through the xvfb-run utility. The container also processes each object through the [preprocessing pipeline](https://github.com/microsoft/TRELLIS.2/blob/main/data_toolkit/README.md). See the [footwear dataset here](https://huggingface.co/datasets/suvadityamuk/gso-footwear-trellis2-latents) for an example intermediate output. For our 188 objects, the full run took approximately 1 hour on an a100-large job. A compact version of the preprocessing pipeline is also available in [this companion repository](https://github.com/suvadityamuk/trellis2-finetuning/blob/master/preprocess.py).\nexport HF_TOKEN=hf_xxx\n# Replace your-username with your Hugging Face username\nhf jobs run -d --flavor a100-large --timeout 6h --secrets HF_TOKEN \\\ncr.hf.co/suvadityamuk/trellis2-finetuning-prep:latest \\\ntrellis2-prep \\\n--meshes your-username/my-meshes \\\n--push-to your-username/my-meshes-trellis2 \\\n--private --holdout 0.05 \\\n--views 16 --workers 8\nFor Hugging Face Jobs, we pass the following arguments:\n| flag | meaning |\n|---|---|\n-d |\nDetach: print the job ID and URL, then return. To follow the job, run hf jobs logs -f <id> |\n--flavor a100-large |\nThe hardware. We use a100-large (80 GB). To see all options, run hf jobs hardware |\n--timeout 6h |\nThe job stops after this time. Both commands resume. Preprocessing skips finished objects. Training continues from the newest checkpoint in --push-to |\n--secrets HF_TOKEN |\nSend your token (from HF_TOKEN or hf auth login) to the job as an encrypted environment variable. The token is not written into the image |\ncr.hf.co/...:latest |\nThe image to run. All text after it is the command that runs in the container |\nThis container accepts a few more arguments (regardless of being run on Hugging Face Jobs or with Docker), that you can [find documented over here](https://github.com/suvadityamuk/trellis2-finetuning#1-preprocess-trellis2-prep). The steps taken in the preprocessing pipeline are documented in [this section](#preprocessing-into-latents) later.\n[\n](#lora-fine-tuning)\nLoRA Fine-tuning\nThe training container loads the prepared dataset and a configuration preset or file. It records training metrics with Trackio. Use the Trackio dashboard to monitor the run.\nWe use \u2018ss\u2019 and \u2018shape\u2019 to indicate the two modes",
-    "topic": "tutorials",
-    "tags": [
-      "tutorials",
-      "release",
-      "models",
-      "open-source",
-      "research",
-      "infrastructure",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1317429,
-    "title": "ChatGPT Ads increases its market presence in 44 countries",
-    "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "fetched_at": "2026-11-17T18:14:40+00:00",
-    "source_id": "openai-blog",
-    "source_name": "OpenAI Blog",
-    "extraction_method": "jina",
-    "body": "Final URL: https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence/\n\nMarkdown Content:\nOpenAI\n\nStarting today, brands and agencies in 44 countries can contract, pay and get local support for ChatGTP Ads through Aleph, OpenAI\u2019s exclusive reseller. Aleph offers local advertisers in these countries an additional buying option alongside our existing [global technology partners\u2060](https://openai.com/index/new-ways-to-buy-chatgpt-ads/) and our self-service [ChatGPT Ads Manager\u2060(opens in a new window)](https://ads.openai.com/).\n\nThe reseller agreement covers advertisers based in the following 44 markets:\n\n*   Latin America (14): Argentina, Bolivia, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador, Guatemala, Panama, Paraguay, Peru, Puerto Rico and Uruguay\n*   Europe and Central Asia (16): Azerbaijan, Bulgaria, Croatia, Cyprus, Czechia, Estonia, Hungary, Kazakhstan, Latvia, Lithuania, Romania, Serbia, Slovakia, Slovenia, Ukraine* and Uzbekistan\n*   Middle East and Africa (10): Egypt, Kenya, Kuwait, Morocco, Nigeria, Qatar, Saudi Arabia, South Africa, Turkey and the United Arab Emirates\n*   Asia-Pacific (4): Bangladesh, Cambodia, Hong Kong* and Sri Lanka\n\nToday\u2019s announcement does not impact any advertisers ability to target any of these countries in a campaign. Advertisers globally can continue to create and run campaigns targeting any country where [ChatGPT Ads are available\u2060(opens in a new window)](https://help.openai.com/en/articles/20001245-ads-manager-availability#ads-manager-availability).\n\nAdvertisers and agencies in these markets who are interested in buying ChatGPT Ads from a local entity or local salesforce, can [contact Aleph\u2019s local teams\u2060(opens in a new window)](https://alephdigital.com/OpenAi) to learn more. Aleph offers local contracting and invoicing in local currency, payment terms, onboarding, campaign support and training.\n\nAdvertisers and agencies interested in buying ads directly can continue to buy through Ads Manager. Advertisers and agencies interested in buying through global technology partners in these markets can continue to do so.\n\nOver one hundred thousand marketers have advertised on ChatGPT, and we continue to improve the platform based on what we learn from people and businesses. Today\u2019s announcement represents additional local ways to purchase ChatGPT Ads across these markets.\n\nWe\u2019ve made significant progress in ten months, but we are still early in building the full potential of ChatGPT Ads. As we expand into new markets, and develop new formats, optimization tools, and measurement solutions, we\u2019ll remain focused on broadening access to powerful AI, protecting the trust people place in ChatGPT, and helping businesses achieve their goals.\n\n## Author\n\nOpenAI\n\n*OpenAI models and ChatGPT are not available to users in mainland China or Hong Kong, so ChatGPT Ads are not available in-market. Businesses based in these markets can advertise to ChatGPT users in markets where Ads are available through authorized advertising partners, subject to applicable eligibility requirements.",
-    "topic": "product",
-    "tags": [
-      "product",
-      "models",
-      "coding",
-      "education",
-      "enterprise",
-      "tools"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1267239,
-    "title": "Supporting research on AI and children\u2019s safety",
-    "url": "https://openai.com/index/children-first-declaration",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "fetched_at": "2026-11-12T10:42:17+00:00",
-    "source_id": "openai-blog",
-    "source_name": "OpenAI Blog",
-    "extraction_method": "markdown_new",
-    "body": "[Skip to main content](#main)\n\n[OpenAI Home](https://openai.com/)\n\n- [Research](https://openai.com/research/index/)\n- Products\n- [Business](https://openai.com/business/)\n- [Developers](https://openai.com/api/)\n- [Company](https://openai.com/about/)\n- [Foundation(opens in a new window)](https://openaifoundation.org)\n\nLog in [Try ChatGPT(opens in a new window)](https://chatgpt.com/)\n\n- Research\n- Products\n- Business\n- Developers\n- Company\n- [Foundation(opens in a new window)](https://openaifoundation.org)\n\n[Try ChatGPT(opens in a new window)](https://chatgpt.com/)Login\n\nOpenAI\n\nNovember 12, 2026\n\n[Global Affairs](https://openai.com/news/global-affairs/)\n\n# Supporting research on AI and children\u2019s safety\n\nOpenAI pledges $2 million as part of a global effort to better understand AI\u2019s impact on children and support their safety and wellbeing.\n\nLoading\u2026\n\nShare\n\nEarlier this week at the Paris Peace Forum, OpenAI signed the [Charter of Engagement for Safer AI for Children\u2060(opens in a new window)](https://parispeaceforum.org/app/uploads/2026/11/charter-of-engagement-for-safer-ai-for-children.pdf) and committed $2 million to support the scientific research network under the Coalition for Children\u2019s Rights and Protection in the Age of AI.\n\nThis builds on [our call for global standards on youth AI safety](https://openai.com/index/advancing-youth-safety-and-opportunity-through-global-leadership/), and sustained collaboration among governments, researchers, civil society and industry to translate shared evidence into practical safeguards.\n\nOur contribution supports shared measurement work: developing tools researchers can use to better understand and measure AI\u2019s risks and opportunities for children, helping inform safer products and better policy.\n\nThe charter sets out shared principles for safe, age-appropriate AI, alongside a research programme and safeguards for its independence. Research teams retain control over their conclusions, and findings will be published, including negative or inconclusive results.\n\nThis work will help build the evidence needed to support the benefits of AI for young people while addressing risks to their safety and development. It builds on our support for comprehensive youth AI safety legislation that establishes strong, enforceable protections while preserving access to tools for learning, creativity and opportunity. Such frameworks should include age-appropriate safeguards by default, tools for parents, regular risk assessments and mitigation, and meaningful accountability. We look forward to engaging with European policymakers as the EU Kids Act develops, and with partners around the world to advance stronger protections and opportunities for young people.\n\n- [2026](https://openai.com/news/?tags=2026)\n\n## Author\n\nOpenAI\n\n## Keep reading\n\n[View all](https://openai.com/news/)\n\n\n\n[Setting a new standard for responsible AI infrastructureGlobal AffairsNov 5, 2026 Setting a new standard for responsible AI infrastructure - Global Affairs - Nov 5, 2026](https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/)\n\n\n\n[Introducing the Grid Protectors ProgramGlobal AffairsNov 2, 2026 Introducing the Grid Protectors Program - Global Affairs - Nov 2, 2026](https://openai.com/index/grid-protectors-program/)\n\n\n\n[Dan Driscoll joins OpenAICompanyNov 2, 2026 Dan Driscoll joins OpenAI - Company - Nov 2, 2026](https://openai.com/index/dan-driscoll-joins-openai/)\n\nResearch\n\n- [Research Index](https://openai.com/research/index/)\n- [Research Overview](https://openai.com/research/)\n- [Economic Research](https://openai.com/signals/)\n\nLatest Advancements\n\n- [GPT-6.1 Sol](https://openai.com/index/introducing-gpt-6-1-sol/)\n- [GPT-6 Astra](https://openai.com/index/gpt-6-astra/)\n- [GPT-5.6](https://openai.com/index/gpt-5-6/)\n- [GPT-5.5](https://openai.com/index/introducing-gpt-5-5/)\n\nSafety\n\n- [Safety Approach](https://openai.com/safety/)\n- [Deployment Safety(opens in a new window)](https://deploymentsafety.openai.com/)\n- [Security & Privacy](https://openai.com/security-and-privacy/)\n- [Trust & Transparency](https://openai.com/trust-and-transparency/)\n\nProducts\n\n- [ChatGPT(opens in a new window)](https://chatgpt.com/)\n- [ChatGPT Business(opens in a new window)](https://chatgpt.com/business/)\n- [ChatGPT Enterprise(opens in a new window)](https://chatgpt.com/business/enterprise/)\n- [ChatGPT for Education(opens in a new window)](https://chatgpt.com/business/education/)\n- [Codex](https://chatgpt.com/codex/)\n- [Dots(opens in a new window)](https://chatgpt.com/features/dots)\n- [Release Notes](https://openai.com/products/release-notes/)\n\nAPI Platform\n\n- [Overview](https://openai.com/api/)\n- [API Log In(opens in a new window)](https://platform.openai.com/login)\n- [Docs(opens in a new window)](https://developers.openai.com/api/docs)\n\nBusiness\n\n- [Overview](https://openai.com/business/)\n- [Solutions](https://openai.com/solutions/)\n- [Resources](https://openai.com/business/learn/)\n- [Plugins](https://openai.com/business/plugins/)\n- [Customer Stories](https://openai.com/business/customer-stories/)\n- [Partner Network](https://openai.com/business/partners/)\n- [Contact Sales](https://openai.com/contact-sales/)\n\nDevelopers\n\n- [Plugins(opens in a new window)](https://developers.openai.com/plugins)\n- [Models(opens in a new window)](https://developers.openai.com/api/docs/models)\n- [Docs(opens in a new window)](https://developers.openai.com/)\n- [Resources(opens in a new window)](https://developers.openai.com/learn)\n- [Developer Forum(opens in a new window)](https://community.openai.com/)\n\nCompany\n\n- [About Us](https://openai.com/about/)\n- [Our Charter](https://openai.com/charter/)\n- [Careers](https://openai.com/careers/)\n- [News](https://openai.com/news/)\n\nSupport\n\n- [Help Center(opens in a new window)](https://help.openai.com/)\n- [OpenAI Status(opens in a new window)](https://status.openai.com)\n\nMore\n\n- [Stories](https://openai.com/stories/)\n- [Academy](https://openai.com/academy/)\n- [Supply Co.](https://openai.com/supply/)\n- [Livestreams](https://openai.com/live/)\n- [Podcast](https://openai.com/podcast/)\n- [RSS](https://openai.com/news/rss.xml)\n\nTerms & Policies\n\n- [Terms of Use](https://openai.com/policies/terms-of-use/)\n- [Privacy Policy](https://openai.com/policies/privacy-policy/)\n- [Other Policies](https://openai.com/policies/)\n\n[(opens in a new window)](https://x.com/OpenAI) [(opens in a new window)](https://www.youtube.com/OpenAI) [(opens in a new window)](https://www.linkedin.com/company/openai) [(opens in a new window)](https://github.com/openai) [(opens in a new window)](https://www.instagram.com/openai/) [(opens in a new window)](https://www.tiktok.com/@openai) [(opens in a new window)](https://discord.gg/openai)\n\nOpenAI \u00a9 2015\u20132026Your privacy choices\n\nEnglishUnited States",
-    "topic": "safety",
-    "tags": [
-      "release",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "safety"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1256460,
-    "title": "Gilbert + Tobin rethinks the business of law with AI",
-    "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "fetched_at": "2026-11-11T06:56:33+00:00",
-    "source_id": "openai-blog",
-    "source_name": "OpenAI Blog",
-    "extraction_method": "markdown_new",
-    "body": "[Skip to main content](#main)\n\n[OpenAI Home](https://openai.com/)\n\n- [Research](https://openai.com/research/index/)\n- Products\n- [Business](https://openai.com/business/)\n- [Developers](https://openai.com/api/)\n- [Company](https://openai.com/about/)\n- [Foundation(opens in a new window)](https://openaifoundation.org)\n\nLog in [Try ChatGPT(opens in a new window)](https://chatgpt.com/)\n\n- Research\n- Products\n- Business\n- Developers\n- Company\n- [Foundation(opens in a new window)](https://openaifoundation.org)\n\n[Try ChatGPT(opens in a new window)](https://chatgpt.com/)Login\n\nOpenAI\n\nNovember 12, 2026\n\n# Gilbert + Tobin rethinks the business of law with AI\n\nA conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.\n\n[Read the case study](https://openai.com/index/gilbert-tobin/)\n\n\n\nCompany size: Enterprise\n\nRegion: Asia-Pacific & Oceania\n\nProducts: ChatGPT, Codex\n\nIndustry: Services\n\nLoading\u2026\n\nShare\n\nSam, what is Gilbert + Tobin trying to achieve with AI?\n\n- [Sam, what is Gilbert + Tobin trying to achieve with AI?](#sam-what-is-gilbert-tobin-trying-to-achieve-with-ai)\n- [You describe Gilbert + Tobin\u2019s journey in three phases: experimentation, personal productivity, and organisational productivity. How did the firm get started?](#you-describe-gilbert-tobins-journey-in-three-phases-experimentation-personal-productivity-and-organisational-productivity-how-did-the-firm-get-started)\n- [You\u2019ve noticed that adoption is unusually high for your firm, with 87% active usage among enabled ChatGPT users, more than twice the rate Gilbert + Tobin typically sees for other tools. How did leadership shape that culture?](#youve-noticed-that-adoption-is-unusually-high-for-your-firm-with-87percent-active-usage-among-enabled-chatgpt-users-more-than-twice-the-rate-gilbert-tobin-typically-sees-for-other-tools-how-did-leadership-shape-that-culture)\n- [You have made ChatGPT central to your own work. What have you learned from what you\u2019ve built?](#you-have-made-chatgpt-central-to-your-own-work-what-have-you-learned-from-what-youve-built)\n- [What advice would you give other CEOs beginning this journey?](#what-advice-would-you-give-other-ceos-beginning-this-journey)\n\n- [Sam, what is Gilbert + Tobin trying to achieve with AI?](#sam-what-is-gilbert-tobin-trying-to-achieve-with-ai)\n- [You describe Gilbert + Tobin\u2019s journey in three phases: experimentation, personal productivity, and organisational productivity. How did the firm get started?](#you-describe-gilbert-tobins-journey-in-three-phases-experimentation-personal-productivity-and-organisational-productivity-how-did-the-firm-get-started)\n- [You\u2019ve noticed that adoption is unusually high for your firm, with 87% active usage among enabled ChatGPT users, more than twice the rate Gilbert + Tobin typically sees for other tools. How did leadership shape that culture?](#youve-noticed-that-adoption-is-unusually-high-for-your-firm-with-87percent-active-usage-among-enabled-chatgpt-users-more-than-twice-the-rate-gilbert-tobin-typically-sees-for-other-tools-how-did-leadership-shape-that-culture)\n- [You have made ChatGPT central to your own work. What have you learned from what you\u2019ve built?](#you-have-made-chatgpt-central-to-your-own-work-what-have-you-learned-from-what-youve-built)\n- [What advice would you give other CEOs beginning this journey?](#what-advice-would-you-give-other-ceos-beginning-this-journey)\n\nOur Executive Function series features perspectives from leaders driving transformation through AI.\n\n[Gilbert + Tobin\u2060(opens in a new window)](https://www.gtlaw.com.au/) is one of Australia\u2019s leading corporate law firms, with work spanning capital markets, mergers and acquisitions, disputes, and technology. The firm operates in a profession built on specialist knowledge, careful judgement, and the secure handling of sensitive information.\n\nGilbert + Tobin began by giving its people room to experiment with AI, then introduced ChatGPT Enterprise, ChatGPT Work and Codex to move from individual assistance to defined, multistep agentic workflows, with people responsible for review and approval.\n\nWe spoke with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin, about leading adoption from the front, where he\u2019s seeing the value of AI, and his advice for other CEOs.\n\n## Sam, what is Gilbert + Tobin trying to achieve with AI?\n\nWe have three objectives: to use AI to deliver better services to our clients, make Gilbert + Tobin a great place to work for our people and firmly establish ourselves as a leader in our market.\n\nThe real value we\u2019ve seen from AI so far hasn\u2019t been about reducing cost or needing fewer people, but freeing our people to focus on the more human side of their work, meeting with clients, coaching their teams and mentoring the future leaders of our industry.\n\n> *\u201cIt\u2019s been about\u2026freeing them up to then do the more human side of their work.\u201d*\n\n\u2014Sam Nickless, Partner and Chief Executive Officer, Gilbert + Tobin\n\n## You describe Gilbert + Tobin\u2019s journey in three phases: experimentation, personal productivity, and organisational productivity. How did the firm get started?\n\nWhen ChatGPT first became available, we encouraged people to experiment with it and think about where it might create value. We were clear that no client data or confidential information should be entered. That gave people a safe, constrained environment to experiment.\n\nThe next step was to provide a secure channel to powerful AI. We introduced ChatGPT Enterprise in a controlled environment and expanded from there. Australian data residency, contractual protections, role-based access and administrative controls gave us the confidence to scale while meeting our requirements and those of our clients.\n\nGovernance should enable responsible use. Our message was simple: AI is not cheating. It is another tool people can use to apply their judgement. They still need to define the task, check the output and take responsibility for the final work.\n\n## You\u2019ve noticed that adoption is unusually high for your firm, with 87% active usage among enabled ChatGPT users, more than twice the rate Gilbert + Tobin typically sees for other tools. How did leadership shape that culture?\n\nLeaders have to use the technology themselves: experiment, push the boundaries and learn what works. When people see that AI matters to you, it sets the tone and encourages others to engage with it.\n\nWe did not mandate usage targets. Instead, we made the technology relevant. Our business transformation team demonstrated workflows tailored to different functions, while videos, showcases, challenges and an early AI bounty surfaced ideas from across the firm.\n\nGilbert + Tobin has always been willing to lean into new technology. What has been most encouraging is the creativity coming from every part of the organisation \u2013 not only the technology team.\n\n> *\u201cGetting started yourself\u2026sets the tone and encourages others.\u201d*\n\n\u2014Sam Nickless, Partner and Chief Executive Officer, Gilbert + Tobin\n\n## You have made ChatGPT central to your own work. What have you learned from what you\u2019ve built?\n\nTo help manage my workload more effectively, I created a \u201cdigital twin\u201d through a custom GPT (now shifting to Plugins)using examples of my writing, feedback I had received, context about the firm and the way I like to work. It started as a tool for me and became more valuable when I shared it with my direct reports.\n\nMy team is now able to use it to get \u201cmy feedback\u201d, effectively, via ChatGPT. It lets them test their thinking against my context and working style before coming to me. It does not make decisions or speak for me; it helps our conversations start from a stronger place.\n\nI also used ChatGPT Work in a confidential annual review process involving our 120 partners. I asked it to update files with data from a spreadsheet, create PDFs and bundle the finished material. It completed the work in minutes.\n\nWith a product as powerful as ChatGPT Work, it\u2019s important to have the right admin controls behind the scenes, and it now provides detailed, granular data on usage. When I checked the usage dashboard afterwards, the cost for that annual review work was about $62. That was a good trade for the time I saved \u2013 and for work that would otherwise have required several other people over multiple days.\n\n## What advice would you give other CEOs beginning this journey?\n\nStart by using the technology yourself. Experiment with real work, understand its limitations and show your people that learning matters.\n\nPair that leadership with clear governance and practical enablement. Give teams examples tailored to their roles, create safe ways to test ideas and keep people responsible for the result.\n\nThe opportunity is bigger than doing the same work a little more quickly. Used well, AI can raise the quality and volume of what an organisation produces \u2013 and give people more time for the\u00a0complex, strategic work where their expertise and judgement create the greatest value.\n\n**Find out more about Gilbert + Tobin\u2019s work with OpenAI through the case study** [**here**](https://openai.com/index/gilbert-tobin/)**.**\n\n## Keep reading\n\n\n\n[How Cooley is accelerating IPO work with ChatGPTSep 17, 2026 How Cooley is accelerating IPO work with ChatGPT - Sep 17, 2026](https://openai.com/index/cooley-gopublic/)\n\n\n\n[Q&A with DoorDash\u2019s CPO, Mariana GaravagliaAug 18, 2025 Q&A with DoorDash\u2019s CPO, Mariana Garavaglia - Aug 18, 2025](https://openai.com/index/doordash-mariana-garavaglia/)\n\n\n\n[Morgan Stanley is shaping the future of financial servicesDec 4, 2024 Morgan Stanley is shaping the future of financial services - Dec 4, 2024](https://openai.com/index/morgan-stanley/)\n\nResearch\n\n- [Research Index](https://openai.com/research/index/)\n- [Research Overview](https://openai.com/research/)\n- [Economic Research](https://openai.com/signals/)\n\nLatest Advancements\n\n- [GPT-6.1 Sol](https://openai.com/index/introducing-gpt-6-1-sol/)\n- [GPT-6 Astra](https://openai.com/index/gpt-6-astra/)\n- [GPT-5.6](https://openai.com/index/gpt-5-6/)\n- [GPT-5.5](https://openai.com/index/introducing-gpt-5-5/)\n\nSafety\n\n- [Safety Approach](https://openai.com/safety/)\n- [Deployment Safety(opens in a new window)](https://deploymentsafety.openai.com/)\n- [Security & Privacy](https://openai.com/security-and-privacy/)\n- [Trust & Transparency](https://openai.com/trust-and-transparency/)\n\nProducts\n\n- [ChatGPT(opens in a new window)](https://chatgpt.com/)\n- [ChatGPT Business(opens in a new window)](https://chatgpt.com/business/)\n- [ChatGPT Enterprise(opens in a new window)](https://chatgpt.com/business/enterprise/)\n- [ChatGPT for Education(opens in a new window)](https://chatgpt.com/business/education/)\n- [Codex](https://chatgpt.com/codex/)\n- [Dots(opens in a new window)](https://chatgpt.com/features/dots)\n- [Release Notes](https://openai.com/products/release-notes/)\n\nAPI Platform\n\n- [Overview](https://openai.com/api/)\n- [API Log In(opens in a new window)](https://platform.openai.com/login)\n- [Docs(opens in a new window)](https://developers.openai.com/api/docs)\n\nBusiness\n\n- [Overview](https://openai.com/business/)\n- [Solutions](https://openai.com/solutions/)\n- [Resources](https://openai.com/business/learn/)\n- [Plugins](https://openai.com/business/plugins/)\n- [Customer Stories](https://openai.com/business/customer-stories/)\n- [Partner Network](https://openai.com/business/partners/)\n- [Contact Sales](https://openai.com/contact-sales/)\n\nDevelopers\n\n- [Plugins(opens in a new window)](https://developers.openai.com/plugins)\n- [Models(opens in a new window)](https://developers.openai.com/api/docs/models)\n- [Docs(opens in a new window)](https://developers.openai.com/)\n- [Resources(opens in a new window)](https://developers.openai.com/learn)\n- [Developer Forum(opens in a new window)](https://community.openai.com/)\n\nCompany\n\n- [About Us](https://openai.com/about/)\n- [Our Charter](https://openai.com/charter/)\n- [Careers](https://openai.com/careers/)\n- [News](https://openai.com/news/)\n\nSu",
-    "topic": "enterprise",
-    "tags": [
-      "enterprise",
-      "release",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "safety"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1268884,
-    "title": "Your SKILL.md Is 70% Stuff the Model Already Knows - Nikolay Petrov, Intel",
-    "url": "https://www.youtube.com/watch?v=yzx4IuEh_tU",
-    "published_at": "2026-11-11T23:00:23+00:00",
-    "fetched_at": "2026-11-12T10:42:20+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Adding a line to a skill takes seconds, but removing one is scary, so skills only grow. Nikolay Petrov shows how to see inside a skill: split it into small checkable claims, test the model with and without each one, and get a line-by-line map of what the skill actually teaches, what the model already knew, and what makes it worse. The first skill they tested was 70% things the model already knew. The value was in the other 30%, the exact details a naive shortener would cut first.\n\nNikolay Petrov, Intel: https://www.intel.com\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/yzx4IuEh_tU",
-    "topic": "tutorials",
-    "tags": [
-      "models",
-      "video",
-      "coding",
-      "tutorials",
-      "education"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1266352,
-    "title": "Gemini Decisions API",
-    "url": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/",
-    "published_at": "2026-11-11T22:03:25+00:00",
-    "fetched_at": "2026-11-12T02:43:26+00:00",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "extraction_method": "trafilatura",
-    "body": "11th November 2026 - Link Blog\n[Gemini Decisions API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) ([via](https://news.ycombinator.com/item?id=50456791)) Google join [Jev](https://simonwillison.net/2026/Sep/21/jev/) and [OpenAI](https://simonwillison.net/2026/Oct/6/llm-openai-decisions/) in the decision model category with \"Gemini Decision 1\". This new model API is almost identical to Jev: it supports the same three types of questions (yes/no, choice, and rubric-scoring) and even reuses Jev's term \"Noul\" for a yes/no question.\nIt's priced the same as the GPT-6 Luna decision model: 10 cents per million input tokens, and output is free. Jev remains the cheapest of the three, at 4.2 cents per million.\nJev is text (and JSON) only. OpenAI can handle text and images. Gemini Decision 1 is fully multi-model: it covers text, images, audio, video, and PDFs.\nI tested it against video by passing these questions to it along with my [Yonkers stomping robot](https://simonwillison.net/2026/Nov/10/yonkers-rises/) video file:\ndragon: Does this video have a dragon in it?\nrobot: Does this video have a robot in it?\nfrance: Is this video set in France?\nusa: Is this video set in the USA?\nJev and OpenAI both return 1.0 or 0.0 for yes/no questions, but Gemini insists on being a little less confident than that:\n{\n\"dragon\": {\n\"type\": \"yes_no\",\n\"probability\": 0.04976021841520312\n},\n\"robot\": {\n\"type\": \"yes_no\",\n\"probability\": 0.9234055387792485\n},\n\"france\": {\n\"type\": \"yes_no\",\n\"probability\": 0.08329171353166241\n},\n\"usa\": {\n\"type\": \"yes_no\",\n\"probability\": 0.9230459995157706\n}\n}\nRecent articles\n[Locating the source of a mysterious beep with Claude](/2026/Nov/9/mysterious-beeps/)- 9th November 2026[Hide your slop PR descriptions behind <details><summary>](/2026/Nov/9/details-summary/)- 9th November 2026[Qwen 3.8 27B on my laptop can interpret model weights, too](/2026/Nov/3/qwen-can-interpret-model-weights/)- 3rd November 2026[The U.S. Census Bureau and \u201cSuper Intelligence\u201d](/2026/Nov/2/census-bureau-super-intelligence/)- 2nd November 2026",
-    "topic": "product",
-    "tags": [
-      "product",
-      "models",
-      "open-source",
-      "api",
-      "video",
-      "infrastructure",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1268885,
-    "title": "Your Spec Has Bugs. Catch Them Before Your Agent Codes. - Rajath Mahendrappa Kotyal, AWS",
-    "url": "https://www.youtube.com/watch?v=0EnLxIbAvYk",
-    "published_at": "2026-11-11T22:00:35+00:00",
-    "fetched_at": "2026-11-12T10:42:20+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Spec-driven development only works if the spec is right, and specs are full of quiet bugs: rules that can't both hold, missing failure cases, sentences with two meanings. Your coding agent will faithfully build every one of them. Rajath Mahendrappa Kotyal shows how Kiro catches these before any design or code is generated by pairing LLMs with SMT solvers, turning the model's own disagreement into a signal that a requirement is ambiguous. You'll also see where solvers beat LLM-as-judge, and where they don't.\n\nRajath Mahendrappa Kotyal, AWS: https://aws.amazon.com\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/0EnLxIbAvYk",
-    "topic": "agents",
-    "tags": [
-      "models",
-      "agents",
-      "video",
-      "coding",
-      "development",
-      "tools"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1264047,
-    "title": "aws-emulator",
-    "url": "https://simonwillison.net/2026/Nov/11/aws-emulator/",
-    "published_at": "2026-11-11T21:18:30+00:00",
-    "fetched_at": "2026-11-11T21:49:45+00:00",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "extraction_method": "trafilatura",
-    "body": "11th November 2026 - Link Blog\n[aws-emulator](https://github.com/aws/aws-emulator). Finally, an official emulator from AWS to run tests against a local clone of their many different services without having to provision a paid API key to do so.\nIt's written in Rust by a huge swarm of agents - 29,684 commits in the first three weeks of the project. Swaminathan (Swami) Sivasubramanian wrote about [how it came to be](https://www.allthingsdistributed.com/2026/11/aws-emulator-and-the-engineers-job-when-agents-write-the-code.html) in a guest post on Werner Vogels' blog.\nIt currently requires Docker to run on macOS or Windows. I'm hoping they fix that in the future - it would be great if you could download a single binary and use that as part of a standard test suite in other languages and on other platforms.\nRecent articles\n[Locating the source of a mysterious beep with Claude](/2026/Nov/9/mysterious-beeps/)- 9th November 2026[Hide your slop PR descriptions behind <details><summary>](/2026/Nov/9/details-summary/)- 9th November 2026[Qwen 3.8 27B on my laptop can interpret model weights, too](/2026/Nov/3/qwen-can-interpret-model-weights/)- 3rd November 2026[The U.S. Census Bureau and \u201cSuper Intelligence\u201d](/2026/Nov/2/census-bureau-super-intelligence/)- 2nd November 2026",
-    "topic": "ai-models",
-    "tags": [
-      "ai-models",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1264337,
-    "title": "225,000 Lines of Tests, Written and Merged by Agents - Kush Agrawal, Duolingo",
-    "url": "https://www.youtube.com/watch?v=D_4Rn6uLdQM",
-    "published_at": "2026-11-11T21:00:23+00:00",
-    "fetched_at": "2026-11-11T21:49:47+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Duolingo's iOS app has nearly 2 million lines of code, and its unit test coverage lagged far behind. Kush Agrawal walks through the autonomous pipeline that fixed it: scheduled workflows pick untested code, coding agents open pull requests, and a lifecycle manager monitors CI, fixes failures, runs AI review and merges, with engineers as the final reviewers. Since March it has merged more than 700 PRs and 225,000 lines of tests, raising overall app coverage from 11% to 24%. He covers the architecture, the guardrails, the failure modes, and how they're reusing the same loop for other migrations.\n\nKush Agrawal, Duolingo: https://www.duolingo.com\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/D_4Rn6uLdQM",
-    "topic": "agents",
-    "tags": [
-      "agents",
-      "safety",
-      "video",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1264338,
-    "title": "Agents Made Code Free. Maintaining It Didn't Get Cheaper. - Dmitry Buykin, Maersk",
-    "url": "https://www.youtube.com/watch?v=oeknLUsN_GE",
-    "published_at": "2026-11-11T20:00:12+00:00",
-    "fetched_at": "2026-11-11T21:49:47+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Coding agents made writing code almost free, but maintaining it didn't get any cheaper. Dmitry Buykin shares what happens months in, once agents write most of a large production codebase: tests that pass while production breaks, work nobody asked for, rules that contradict each other, and sprawl no one can review. He covers the patterns that actually help, from replaying real tasks and expert-owned evals to runtime guardrails and weekly pruning, and closes with an 18-question checklist for auditing your own AI-coded repo.\n\nDmitry Buykin, Maersk: https://x.com/tzakus | https://www.maersk.com\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/oeknLUsN_GE",
-    "topic": "development",
-    "tags": [
-      "development",
-      "open-source",
-      "agents",
-      "safety",
-      "benchmark",
-      "video",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1264048,
-    "title": "Browse tools.simonwillison.net by tag",
-    "url": "https://simonwillison.net/2026/Nov/11/tools-tags/",
-    "published_at": "2026-11-11T18:42:50+00:00",
-    "fetched_at": "2026-11-11T21:49:45+00:00",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "extraction_method": "trafilatura",
-    "body": "11th November 2026 - Link Blog\n[Browse tools.simonwillison.net by tag](https://tools.simonwillison.net/#tags). I've been wanting a better way to browse my [collection of vibe-coded tools] (244 and counting) for a while. I had a few Fable 5.2 credits left over before my weekly reset so I set it to work using [tree-sitter](https://github.com/tree-sitter/py-tree-sitter) to analyze the code for JavaScript APIs, libraries, and web API hosts used by each tool.\nThe homepage now features tag clouds for browsing by each of those categories of tag:\nRecent articles\n[Locating the source of a mysterious beep with Claude](/2026/Nov/9/mysterious-beeps/)- 9th November 2026[Hide your slop PR descriptions behind <details><summary>](/2026/Nov/9/details-summary/)- 9th November 2026[Qwen 3.8 27B on my laptop can interpret model weights, too](/2026/Nov/3/qwen-can-interpret-model-weights/)- 3rd November 2026[The U.S. Census Bureau and \u201cSuper Intelligence\u201d](/2026/Nov/2/census-bureau-super-intelligence/)- 2nd November 2026",
-    "topic": "ai-models",
-    "tags": [
-      "ai-models",
-      "models",
-      "open-source",
-      "api",
-      "coding",
-      "tools"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1262536,
-    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-    "published_at": "2026-11-11T18:00:00+00:00",
-    "fetched_at": "2026-11-11T21:49:44+00:00",
-    "source_id": "google-ai-blog",
-    "source_name": "Google AI Blog",
-    "extraction_method": "trafilatura",
-    "body": "Gemini Decisions API: Fast, calibrated multimodal decisions\nToday, we\u2019re introducing the Gemini Decisions API, a new endpoint for fast, closed-set decisions powered by our new Gemini Decision 1 model (gemini-decision-1), available through the [Gemini API](https://aistudio.google.com/docs/decisions-api) in [Google AI Studio](https://aistudio.google.com/apps/bundled/gemini-decisions-api-playground?fullscreenApplet=true).\nThe Decisions API gives you purpose-built primitives for bounded choices like tool selection, policy checks, model routing, and context grading. You can pass one multimodal input across text, images, audio, video, and PDFs (up to 256K tokens) along with up to 1,000 independent questions. Rather than generating answer text token by token, Gemini Decision 1 scores your candidate options in a single forward pass, returning probabilities and confidence scores in 150-250 ms end-to-end latency at $0.10 per 1M input tokens with zero output tokens billed.\nStrong performance and calibration\nOn benchmarks spanning agent routing, reasoning, ranking, and multimodal understanding, Gemini Decision 1 leads across the suite, with the lowest calibration error.\nGemini Decision 1 scores options without token-by-token decoding, keeping median latency 50-100 ms of model compute (150-250 ms end-to-end), across multimodal inputs and contexts up to 16K tokens, remaining nearly flat from 1 to 100 questions per request. With zero output tokens billed, Gemini Decision 1 with the Decisions API is nearly 5x cheaper across the shared benchmark suite than Gemini 3.5 Flash-Lite with the Interactions API.\nNative multimodal evaluation across three decision types in one pass\nBuilt on Gemini\u2019s native multimodal architecture, Gemini Decision 1 can process text, images, audio, video, and PDFs directly in a single forward pass. You can combine modalities in one shared input, such as pairing a call recording with account metadata or a scanned PDF claim with damage photos, and tune resolution on image and video inputs to control visual detail and token cost.\nYou can evaluate multiple questions against that shared input in a single request, mixing yes/no checks, multiple choice, and rubric scores. Every answer includes a confidence score (from 0 to 1) so your code can route ambiguous cases to a fallback or human reviewer:\n- noul (Yes/No): Estimates the probability that a yes/no condition holds, with optional true and false description criteria.\n- choice (Multiple Choice): Selects from 2 to 255 choices, returning the winner and normalized probabilities for every candidate.\n- score (Ordered Rubric): Grades inputs across an ordered rubric (starting at 0), returning a continuous weighted score and per-level probabilities.\nThe input\nfield uses the same Content\nblock format as the [Interactions API](https://aistudio.google.com/docs/interactions-overview). Here is how to check a photo of a breakroom counter, together with a text note, against all three question types in one request:\nfrom google import genai\nclient = genai.Client(http_options={\"api_version\": \"v1beta\"})\nresult = client.decisions.create(\nmodel=\"gemini-decision-1\",\ninput=[{\n\"type\": \"image\",\n\"uri\": \"https://storage.googleapis.com/generativeai-downloads/images/spill.jpg\",\n\"mime_type\": \"image/jpeg\",\n},\n{\n\"type\": \"text\",\n\"text\": \"Breakroom counter check before the 9 AM client meeting.\",\n},\n],\nquestions={\n\"has_spill\": {\n\"type\": \"noul\",\n\"instructions\": \"Is there an uncleaned liquid spill on the counter?\",\n},\n\"next_action\": {\n\"type\": \"choice\",\n\"instructions\": \"Which cleanup action fits the scene?\",\n\"criteria\": {\n\"wipe_with_cloth\": \"Small counter spill with a cloth or towel already nearby.\",\n\"dispatch_janitorial\": \"Large floor hazard, broken glass, or active leak.\",\n\"ready_for_meeting\": \"Counter is clean and ready.\",\n},\n},\n\"severity\": {\n\"type\": \"score\",\n\"instructions\": \"Rate the severity of the counter mess.\",\n\"criteria\": [\n\"Clean and ready.\",\n\"Minor localized spill.\",\n\"Major spill or safety hazard.\",\n],\n},\n},\n)\nHow teams are building with the Decisions API\nTeams across Google are already using the Decisions API as a low-latency control plane, shipping features simply by defining options rather than training custom classifiers or waiting on generative calls:\n- Dynamic model routing in Gemini Notebook: Gemini Notebook uses the Decisions API as a real-time router to instantly direct incoming queries to the optimal model tier and thinking level for each request. The Decisions API classifies intent in milliseconds to serve everyday queries with up to 40% lower latency while reserving deep reasoning models for complex tasks.\n- Rapid design iteration in Stitch: The new\n[rapid canvas experiment in Stitch](https://stitch.withgoogle.com/rapid)uses the Decisions API to generate playable wireframes of a product flow in seconds and to apply edits made by voice or tap almost instantly. When the flow feels right, one click hands the screens off to the full Stitch experience for deeper design polish. - Emoji selection in CC: CC from Google Labs uses the Decisions API to pick the right emoji reaction from a palette of more than 200 options in a fraction of a second, so reactions appear instantly without adding latency.\n- Safety layer for MCP tools in Search: Google Search uses the Decision API to detect adversarial behavior and content against adversarial evals with high efficacy within the latency envelope.\nStitch Rapid uses the Decisions API to design an entire product flow in seconds (1x speed).\nStart building today\nGemini Decision 1 is priced at $0.10 per 1M input tokens and $0 for output tokens, with an API no-cost tier you can use in [Google AI Studio](https://aistudio.google.com/apps/bundled/gemini-decisions-api-playground?fullscreenApplet=true) for prototyping. Your shared input\nis billed once per request no matter how many questions you evaluate (each question adds only its own instruction and criteria tokens). There are no output-token charges, variable thinking-token bills, or separate audio transcription and OCR costs.\nYou can start building today by grabbing an API key in [Google AI Studio](https://aistudio.google.com/api-keys), trying our [Doorstep Parcels](https://aistudio.google.com/apps/bundled/doorstep-parcels-qa?fullscreenApplet=true), [Speed Sketch](https://aistudio.google.com/apps/bundled/speed-sketch?fullscreenApplet=true), and [Find the Zoo Keeper](https://aistudio.google.com/apps/bundled/find-the-zoo-keeper?fullscreenApplet=true) demo apps, and following the Python, JavaScript, and REST guides in the [Decisions API documentation](https://aistudio.google.com/docs/decisions-api).\nEcosystem integrations are rolling out across [OpenRouter](https://openrouter.ai/google/gemini-decision-1), [LangChain](https://docs.langchain.com/oss/python/integrations/providers/google), [Vercel](https://ai-sdk.dev/providers/ai-sdk-providers/google), [LiteLLM](https://docs.litellm.ai/docs/providers/gemini), [Pydantic AI](https://pydantic.dev/docs/ai/models/google/), [Pipecat](https://docs.pipecat.ai/api-reference/server/classifiers/google), [LiveKit](https://docs.livekit.io/agents/integrations/google/), and [OpenCode](https://opencode.ai/) alongside the google-genai\nSDKs, with support [coming soon](https://forms.gle/NFt1W6pL1gCY9FGM8) to Gemini in Google Cloud.",
-    "topic": "product",
-    "tags": [
-      "product",
-      "release",
-      "models",
-      "api",
-      "agents",
-      "safety",
-      "benchmark"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1264049,
-    "title": "llm 0.37.2",
-    "url": "https://simonwillison.net/2026/Nov/11/llm/",
-    "published_at": "2026-11-11T17:19:52+00:00",
-    "fetched_at": "2026-11-11T21:49:45+00:00",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "extraction_method": "trafilatura",
-    "body": "11th November 2026\nFixes a security issue reported by [Daniel de Araujo](https://github.com/BluePlexus) in [GHSA-v9h7-jj4g-f862](https://github.com/simonw/llm/security/advisories/GHSA-v9h7-jj4g-f862) and [GHSA-r639-rr7r-x72w](https://github.com/simonw/llm/security/advisories/GHSA-r639-rr7r-x72w).\nLLM has a mechanism called [extra-openai-models.yaml](https://llm.datasette.io/en/stable/other-models.html#configure-an-openai-compatible-model) - now managed by the new-in-0.37 [llm openai endpoint add](https://llm.datasette.io/en/stable/other-models.html#openai-endpoint-add) command - for using LLM with OpenAI-compatible API endpoints from other providers.\nDaniel reported two ways this could accidentally send your configured OpenAI API key to one of those providers: if the key named by api_key_name\nhad never been stored, or if a responses: true\nmodel was run with -o chat_completions 1\n.\nRecent articles\n[Locating the source of a mysterious beep with Claude](/2026/Nov/9/mysterious-beeps/)- 9th November 2026[Hide your slop PR descriptions behind <details><summary>](/2026/Nov/9/details-summary/)- 9th November 2026[Qwen 3.8 27B on my laptop can interpret model weights, too](/2026/Nov/3/qwen-can-interpret-model-weights/)- 3rd November 2026[The U.S. Census Bureau and \u201cSuper Intelligence\u201d](/2026/Nov/2/census-bureau-super-intelligence/)- 2nd November 2026",
-    "topic": "tools",
-    "tags": [
-      "models",
-      "open-source",
-      "api",
-      "safety",
-      "coding",
-      "tools"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1264826,
-    "title": "LIVE: Writing code that doesn't suck with the creators of Pi",
-    "url": "https://www.youtube.com/watch?v=ZBTegd8DUZM",
-    "published_at": "2026-11-11T16:30:02+00:00",
-    "fetched_at": "2026-11-11T21:49:52+00:00",
-    "source_id": "matt-pocock-youtube",
-    "source_name": "Matt Pocock",
-    "extraction_method": "youtube",
-    "body": "Matt Pocock talks with Mario Zechner and Armin Ronacher about how to write code with agents that isn't absolute garbage.\n\nvideo: https://www.youtube.com/embed/ZBTegd8DUZM",
-    "topic": "tutorials",
-    "tags": [
-      "agents",
       "video",
       "coding",
       "tutorials"
