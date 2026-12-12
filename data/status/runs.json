@@ -1,8 +1,38 @@
 [
   {
+    "run_id": "5e69eabbacf2",
+    "started_at": "2026-12-12T04:25:59+00:00",
+    "ended_at": "2026-12-12T04:26:08+00:00",
+    "status": "success",
+    "error_message": null,
+    "github_run_id": "48930578938",
+    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/48930578938",
+    "stage_stats": [
+      {
+        "stage_name": "fetch",
+        "started_at": "2026-12-12T04:25:59+00:00",
+        "ended_at": "2026-12-12T04:26:08+00:00",
+        "status": "success",
+        "metrics": {
+          "inserted_articles": 16,
+          "duplicate_articles": 3695,
+          "dead_letters": 0,
+          "failed_sources": 1,
+          "skipped_sources": 1,
+          "not_modified_sources": 11,
+          "auto_disabled_sources": 1,
+          "defuddle_enriched_articles": 0,
+          "defuddle_enabled": false,
+          "skipped_entries": 0,
+          "duration_ms": 9080.85
+        }
+      }
+    ]
+  },
+  {
     "run_id": "22f49bd139ab",
     "started_at": "2026-12-11T21:38:12+00:00",
-    "ended_at": "2026-12-11T21:38:28+00:00",
+    "ended_at": "2026-12-11T21:38:40+00:00",
     "status": "success",
     "error_message": null,
     "github_run_id": "48881032637",
@@ -926,36 +956,6 @@
           "defuddle_enabled": false,
           "skipped_entries": 0,
           "duration_ms": 9127.17
-        }
-      }
-    ]
-  },
-  {
-    "run_id": "d239c1192c7b",
-    "started_at": "2026-12-05T17:47:48+00:00",
-    "ended_at": "2026-12-05T17:48:15+00:00",
-    "status": "success",
-    "error_message": null,
-    "github_run_id": "47549759952",
-    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/47549759952",
-    "stage_stats": [
-      {
-        "stage_name": "fetch",
-        "started_at": "2026-12-05T17:47:48+00:00",
-        "ended_at": "2026-12-05T17:48:00+00:00",
-        "status": "success",
-        "metrics": {
-          "inserted_articles": 4,
-          "duplicate_articles": 2539,
-          "dead_letters": 0,
-          "failed_sources": 2,
-          "skipped_sources": 0,
-          "not_modified_sources": 16,
-          "auto_disabled_sources": 1,
-          "defuddle_enriched_articles": 0,
-          "defuddle_enabled": false,
-          "skipped_entries": 0,
-          "duration_ms": 11587.19
         }
       }
     ]
