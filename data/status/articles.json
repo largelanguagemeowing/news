@@ -7,10 +7,11 @@
     "fetched_at": "2026-12-13T08:26:27+00:00",
     "source_id": "simon-willison",
     "source_name": "Simon Willison",
-    "extraction_method": "rss",
-    "body": "<p><strong><a href=\"https://www.youtube.com/watch?v=f6HoRQdFVXw\">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></strong></p>\nThis video introduces the brand new <a href=\"https://github.com/datasette/datasette-auth-atproto\">datasette-auth-atproto</a> plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.</p>\n<p>Unlike <a href=\"https://github.com/simonw/datasette-auth-github\">datasette-auth-github</a>, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.</p>\n<p>Here's <a href=\"https://docs.datasette.io/en/latest/authentication.html\">full documentation</a> on Datasette's approach to authentication and permissions.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a></p>",
+    "extraction_method": "trafilatura",
+    "body": "12th December 2026 - Link Blog\n[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://www.youtube.com/watch?v=f6HoRQdFVXw). This video introduces the brand new [datasette-auth-atproto](https://github.com/datasette/datasette-auth-atproto) plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.\nUnlike [datasette-auth-github](https://github.com/simonw/datasette-auth-github), this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.\nHere's [full documentation](https://docs.datasette.io/en/latest/authentication.html) on Datasette's approach to authentication and permissions.\nRecent articles\n[dbshare.town publishes SQLite databases via AT Protocol and Bluesky](/2026/Dec/9/dbshare-town/)- 9th December 2026[A web app for running live transcription through Cohere Transcribe 2](/2026/Dec/7/transcribe-2/)- 7th December 2026[Lenny's Podcast: Coding is solved\u2014now what do we do?](/2026/Nov/29/lennys-podcast/)- 29th November 2026[Code-driven AI illustrations are more useful than images from dedicated image models](/2026/Nov/28/code-driven-ai-illustrations/)- 28th November 2026",
     "topic": "tools",
     "tags": [
+      "models",
       "open-source",
       "video",
       "coding",
@@ -27,11 +28,11 @@
     "fetched_at": "2026-12-13T08:26:27+00:00",
     "source_id": "simon-willison",
     "source_name": "Simon Willison",
-    "extraction_method": "rss",
-    "body": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1\">datasette-auth-atproto 0.1</a></p>\n        <p>A new authentication plugin for Datasette, and the subject of <a href=\"https://github.com/datasette/datasette-auth-atproto\">today's advent video</a>. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.</p>\n<p>The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is <code>simonwillison.net</code>) as the identity to kick off the sign in process.</p>\n<p>My favorite thing about sign in with Bluesky/AT Protocol though is that there's <em>no setup required</em>. If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a></p>",
+    "extraction_method": "trafilatura",
+    "body": "12th December 2026\nA new authentication plugin for Datasette, and the subject of [today's advent video](https://github.com/datasette/datasette-auth-atproto). It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\nThe experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net\n) as the identity to kick off the sign in process.\nMy favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required. If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done.\nRecent articles\n[dbshare.town publishes SQLite databases via AT Protocol and Bluesky](/2026/Dec/9/dbshare-town/)- 9th December 2026[A web app for running live transcription through Cohere Transcribe 2](/2026/Dec/7/transcribe-2/)- 7th December 2026[Lenny's Podcast: Coding is solved\u2014now what do we do?](/2026/Nov/29/lennys-podcast/)- 29th November 2026[Code-driven AI illustrations are more useful than images from dedicated image models](/2026/Nov/28/code-driven-ai-illustrations/)- 28th November 2026",
     "topic": "tools",
     "tags": [
-      "release",
+      "models",
       "open-source",
       "video",
       "coding",
@@ -48,14 +49,15 @@
     "fetched_at": "2026-12-13T08:26:28+00:00",
     "source_id": "ai-engineer",
     "source_name": "AI Engineer",
-    "extraction_method": "rss",
-    "body": "Running agents across a company means coordinating work across apps, permissions and people. Karan Vaidya shares how Composio uses agent swarms for security and site reliability, following a pattern of triggers, focused agents and human review. He explains scoped access and prompt injection defenses, then answers questions about coordinating agents, incorporating feedback into memory and skills, and controlling the costs of growing swarms.\n\nSpeaker info:\n- https://kvaidya.com/\n- https://x.com/KaranVaidya6\n- https://composio.dev/firewall\n\nTimestamps:\n0:00 - Introduction\n2:00 - Moving beyond coding agents\n3:36 - Triggers, focused agents and human review\n5:44 - Agent driven attacks and defense\n6:39 - The security monitoring swarm\n8:32 - Site reliability and deployment monitoring\n10:39 - Scoped access across company apps\n12:05 - Prompt injection defenses and Composio Firewall\n15:21 - Q&amp;A: coordinating agents and detecting patterns\n17:26 - Q&amp;A: human feedback, memory and skills\n18:48 - Q&amp;A: costs and scaling agent swarms",
+    "extraction_method": "youtube",
+    "body": "Running agents across a company means coordinating work across apps, permissions and people. Karan Vaidya shares how Composio uses agent swarms for security and site reliability, following a pattern of triggers, focused agents and human review. He explains scoped access and prompt injection defenses, then answers questions about coordinating agents, incorporating feedback into memory and skills, and controlling the costs of growing swarms.\n\nSpeaker info:\n- https://kvaidya.com/\n- https://x.com/KaranVaidya6\n- https://composio.dev/firewall\n\nTimestamps:\n0:00 - Introduction\n2:00 - Moving beyond coding agents\n3:36 - Triggers, focused agents and human review\n5:44 - Agent driven attacks and defense\n6:39 - The security monitoring swarm\n8:32 - Site reliability and deployment monitoring\n10:39 - Scoped access across company apps\n12:05 - Prompt injection defenses and Composio Firewall\n15:21 - Q&amp;A: coordinating agents and detecting patterns\n17:26 - Q&amp;A: human feedback, memory and skills\n18:48 - Q&amp;A: costs and scaling agent swarms\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/UexsaUJzmjg",
     "topic": "security",
     "tags": [
       "security",
       "agents",
       "safety",
-      "video"
+      "video",
+      "coding"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
