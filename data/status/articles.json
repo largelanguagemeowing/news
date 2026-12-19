@@ -1,5 +1,27 @@
 [
   {
+    "article_id": 1565682,
+    "title": "Quoting Maciej Ceg\u0142owski",
+    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "published_at": "2026-12-19T21:53:24+00:00",
+    "fetched_at": "2026-12-19T23:23:13+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.</p>\n<p>It was hard to argue across this code/text divide without sounding condescending or like a cult member.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\">Maciej Ceg\u0142owski</a>, Notes From Atop the AI Summit</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/maciej-ceglowski\">maciej-ceglowski</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
+    "topic": "opinion",
+    "tags": [
+      "models",
+      "agents",
+      "coding",
+      "policy",
+      "events",
+      "opinion"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1561324,
     "title": "This video actually fooled me\u2026",
     "url": "https://www.youtube.com/shorts/xgPeFszRqwY",
@@ -43,6 +65,48 @@
     "available": true
   },
   {
+    "article_id": 1565684,
+    "title": "datasette-import-from-url 0.1a1",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+    "published_at": "2026-12-18T19:58:31+00:00",
+    "fetched_at": "2026-12-19T23:23:13+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p>\n        <p>The other of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+    "topic": "tools",
+    "tags": [
+      "release",
+      "open-source",
+      "video",
+      "coding",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1565685,
+    "title": "datasette-open-data-search 0.1a0",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+    "published_at": "2026-12-18T19:54:46+00:00",
+    "fetched_at": "2026-12-19T23:23:13+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0\">datasette-open-data-search 0.1a0</a></p>\n        <p>One of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+    "topic": "tools",
+    "tags": [
+      "release",
+      "open-source",
+      "video",
+      "coding",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1551272,
     "title": "AI News: We Got A Flood of New AI This Week!",
     "url": "https://www.youtube.com/watch?v=shv234jzvXY",
@@ -61,6 +125,26 @@
       "agents",
       "research",
       "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1565686,
+    "title": "ijson-pyodide 3.6.0.post1",
+    "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+    "published_at": "2026-12-18T17:30:39+00:00",
+    "fetched_at": "2026-12-19T23:23:13+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p>\n        <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR/ijson\">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.</p>\n<p>You can use it in <code>pyproject.toml</code> like this:</p>\n<pre><code>dependencies = [\n    \"ijson; sys_platform != 'emscripten'\",\n    \"ijson-pyodide; sys_platform == 'emscripten'\",\n]\n</code></pre>\n<p>Now that Datasette plugins <a href=\"https://simonwillison.net/2026/Nov/17/datasette-lite/\">work in Datasette Lite</a> I keep finding dependencies like this that need a Pyodide wheel.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/json\">json</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>",
+    "topic": "tools",
+    "tags": [
+      "release",
+      "open-source",
+      "coding",
+      "tools"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -105,6 +189,27 @@
       "api",
       "agents",
       "safety"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1565687,
+    "title": "datasette-unsafe-root-for-all 0.1a0",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+    "published_at": "2026-12-18T15:33:37+00:00",
+    "fetched_at": "2026-12-19T23:23:13+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p>\n        <p>A really simple Datasette plugin - here's the full implementation:</p>\n<pre><span class=\"pl-k\">from</span> <span class=\"pl-s1\">datasette</span> <span class=\"pl-k\">import</span> <span class=\"pl-s1\">hookimpl</span>\n\n<span class=\"pl-en\">@<span class=\"pl-en\">hookimpl</span></span>\n<span class=\"pl-k\">def</span> <span class=\"pl-en\">actor_from_request</span>():\n    <span class=\"pl-k\">return</span> {<span class=\"pl-s\">\"id\"</span>: <span class=\"pl-s\">\"root\"</span>}</pre>\n\n<p>I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:</p>\n<pre><code>uvx --with datasette-unsafe-root-for-all datasette\n</code></pre>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/uv\">uv</a></p>",
+    "topic": "tools",
+    "tags": [
+      "release",
+      "open-source",
+      "coding",
+      "development",
+      "tools"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -10944,117 +11049,6 @@
       "models",
       "coding",
       "tools"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1373777,
-    "title": "12 Rules for a Software Factory That Doesn't Ship Slop \u2014 Dex Horthy, Factory",
-    "url": "https://www.youtube.com/watch?v=-NFMsM2y0Vk",
-    "published_at": "2026-11-23T20:00:40+00:00",
-    "fetched_at": "2026-11-24T03:52:51+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "The best model scores about 16% on Slop Code Bench, a new benchmark for how well agents evolve a code base over time. Dex Horthy uses that data to argue that software factories aren't new: they are good engineering with agents doing the building. He lays out 12 practices, from forward and back pressure to planning, visual alignment, lint rules against slop and a unified forge. Then he launches the Anti-Slop Manifesto and makes the case that reviewing work still matters.\n\nRead the manifesto: https://slopmanifesto.com\n\nSpeaker info:\n- https://x.com/dexhorthy\n- https://factory.ai\n\nTimestamps:\n0:00 - 12 factor factories and the war on slop\n0:57 - Slop Code Bench: the best model scores 16%\n1:42 - Software factories are just good engineering\n4:01 - Forward pressure and back pressure\n5:31 - 12 practices for software factories\n6:16 - Know your enemy: models don't maintain code\n9:20 - Plan before you build\n10:50 - Align visually and let agents test\n11:35 - Fight slop with lint rules\n12:20 - Feature flags, evals and a unified forge\n13:05 - What you can't buy\n14:39 - The Anti-Slop Manifesto\n18:24 - Why reviewing still matters\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/-NFMsM2y0Vk",
-    "topic": "safety",
-    "tags": [
-      "release",
-      "models",
-      "agents",
-      "safety",
-      "benchmark",
-      "video"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1373732,
-    "title": "Opus just lost to the last company you'd expect...",
-    "url": "https://www.youtube.com/watch?v=jP9yjEDlc4k",
-    "published_at": "2026-11-23T19:14:30+00:00",
-    "fetched_at": "2026-11-24T03:52:50+00:00",
-    "source_id": "fireship",
-    "source_name": "Fireship",
-    "extraction_method": "youtube",
-    "body": "Railway is the smoothest way to deploy software: https://railway.com/?referralCode=fireship\n\nGoogle just dropped Gemini 4 Neon, a mid tier model that somehow outscores its own three week old flagship. Let's break it down.\n\nWant more Fireship?\n\n\ud83d\uddde\ufe0f Newsletter: https://bytes.dev\n\ud83e\udde0 Courses: https://fireship.dev\n\nauthor: Fireship\n\nvideo: https://www.youtube.com/embed/jP9yjEDlc4k",
-    "topic": "news",
-    "tags": [
-      "news",
-      "models",
-      "benchmark",
-      "video",
-      "coding",
-      "education",
-      "media"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1370876,
-    "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-    "url": "https://huggingface.co/blog/allenai/robotrack",
-    "published_at": "2026-11-23T17:20:37+00:00",
-    "fetched_at": "2026-11-23T17:56:39+00:00",
-    "source_id": "huggingface-blog",
-    "source_name": "Hugging Face Blog",
-    "extraction_method": "trafilatura",
-    "body": "Viewer \u2022 Updated \u2022 3.6k \u2022 337 \u2022 2\n[\n](#robotrack-point-tracking-for-real-world-robotic-manipulation)\nRoboTrack: Point tracking for real-world robotic manipulation\n[Enterprise Article](/blog)\n\ud83e\udd16 [Models](https://huggingface.co/collections/allenai/robotrack) | \ud83d\udcc4 [Tech Report](https://allenai.org/papers/robotrack) | \ud83d\udcca [Data](https://huggingface.co/datasets/allenai/RoboTrack-15M) | \ud83d\udcbb [Code](https://github.com/allenai/robotrack) | \ud83c\udf10 [Project Page](https://robotrack.allen.ai/) | \ud83d\udcc8 [Benchmark](https://huggingface.co/datasets/allenai/RoboTrack-Bench)\nDeploying robots in real-world settings requires reliable perception throughout an interaction. To pick something up, a robot needs to follow the positions of its gripper and the object as they move. In a laboratory, a robot handling a pipette must keep track of its tip while aligning it with the opening of a tube. These tasks become harder when nearby objects clutter the view, the gripper obscures the object being handled, or the viewing angle changes.\nOne way to help robots follow these interactions is to track specific locations on the objects they handle. This is the idea behind point tracking. Given a location in one video frame, a tracker estimates where that same point appears in subsequent frames, when it is occluded, and where it reappears. These trajectories can help robots learn from demonstrations, plan and guide movements, and model how objects respond to actions.\nRobotics systems often rely on off-the-shelf trackers to automatically annotate motion in videos and provide feedback during execution. And current trackers score well on established robotics benchmarks, suggesting they could be ready for wider use in real-world systems. We wanted to see whether those results hold up across the varied scenes, viewpoints, and object interactions robots encounter in practice.\nWe introduce [RoboTrack](https://robotrack.allen.ai/), a benchmark and training data suite for point tracking in robotic manipulation. [RoboTrack-Bench](https://huggingface.co/datasets/allenai/RoboTrack-Bench) contains 307 human-annotated videos from DROID, Ego-Exo4D, [MolmoAct 2](https://allenai.org/blog/molmoact2), and EgoVerse, covering different robots and human hands, cluttered scenes, and first- and third-person viewpoints. To study how training data affects tracking in these settings, we also extend [MolmoSpaces](https://allenai.org/blog/molmospaces), Ai2\u2019s simulation ecosystem for robot learning, to generate dense point tracks from simulated robot manipulation trajectories. This pipeline produces [RoboTrack-15M](https://huggingface.co/datasets/allenai/RoboTrack-15M), a new synthetic training dataset targeted toward robotic manipulation.\nRoboTrack is a benchmark and training data suite for point tracking in robotic manipulation. Built on MolmoSpaces, RoboTrack-15M (top-left) generates point tracks for training. Training with this simulated data improves tracking on real manipulation footage. RoboTrack-Bench (top-right) provides human-annotated point tracks in real manipulation videos.\nOur evaluations show that leading trackers score much lower on RoboTrack-Bench than on existing robotics benchmarks. Adding RoboTrack-15M to an existing tracker\u2019s training improves performance on real manipulation video, with gains extending to other tracking benchmarks. We bring these pieces together on a real robot, using the resulting tracker to help guide pipette handling in wet-lab tasks.\nToday, we\u2019re releasing both RoboTrack components and two new point tracking models: [RoboTracker and RoboTracker-Warp](https://huggingface.co/collections/allenai/robotrack). RoboTracker is a fine-tuned AllTracker model using our techniques and data, while RoboTracker-Warp is trained from CoWTracker. Both models improve average AJ across the three robotics benchmarks compared with their respective released baselines, and RoboTracker-Warp achieves state-of-the-art performance on four out of the five benchmarks we evaluated. We\u2019re also releasing our [paper](https://allenai.org/papers/robotrack) describing the work and evaluation results.\n[\n](#robotrack-bench-a-benchmark-for-point-tracking-in-real-world-manipulation)\nRoboTrack-Bench: A benchmark for point-tracking in real-world manipulation\nRoboTrack-Bench at a glance. Examples from each source dataset (307 clips and 2,522 human-verified tracks in total). MolmoAct 2 and EgoVerse show one embodiment per panel. DROID and EgoExo4D show synchronized ego (top) and exo (bottom) views.\nRoboTrack-Bench expands evaluation beyond controlled tabletop setups. It contains 307 videos from DROID, Ego-Exo4D, MolmoAct 2, and EgoVerse, annotated with a total of 2,522 point tracks. The videos show robots and human hands manipulating objects across cluttered scenes and first- and third-person viewpoints. Small objects can be difficult to follow against a busy background, and grippers often hide the objects they hold.\nEvery track in RoboTrack-Bench is annotated and verified by humans. We ask annotators to prioritize points that move or become occluded rather than the many static background points in robot videos. Following the TAP-Vid annotation approach, annotators use motion estimates to help trace each point through a video. They label each track as belonging to a robot or human body, a manipulated object, or a static object to support future analysis of performance on each group. A second group of annotators checks every track frame by frame before it\u2019s included in our curated data.\nTo support research in multi-view pointing, correspondence, and tracking, RoboTrack-Bench contains a subset of 33 video pairs that were recorded simultaneously from two cameras. We annotate the same physical points in both views, synchronized across frames, connecting different views of the same interaction.\n[\n](#point-trackers-struggle-on-real-world-manipulation)\nPoint trackers struggle on real-world manipulation\nWe evaluated four leading trackers \u2013 CoTracker3, BootsTAPNext, AllTracker, and CoWTracker \u2013 on RoboTrack-Bench and four other benchmarks: [RoboTAP](https://arxiv.org/abs/2308.15975) (real-world tabletop manipulation), RGB-Stacking (simulated manipulation), and DAVIS and Kinetics (general video). We report Average Jaccard (AJ), which measures tracking accuracy and visibility prediction; higher scores are better.\nRoboTrack-Bench is harder than existing robot benchmarks. Every final tracker we evaluated scores lower on RoboTrack-Bench than on RoboTAP, the only other real-video robotics benchmark. Their score drops by 3.0 to 6.6 AJ. Even the strongest off-the-shelf tracker, CoWTracker, drops from 70.5 AJ on RoboTAP to 63.9 on RoboTrack-Bench. The drop holds across models despite their different architectures and training data, indicating RoboTrack-Bench identifies weaknesses across multiple trackers.\nRGB-Stacking rewards synthetic training more than real-world ability. BootsTAPNext is TAPNext trained further on 15 million real videos. That extra real-world training raises its RoboTrack-Bench score by 5.1 AJ (55.1 to 60.2), but lowers its RGB-Stacking score by 9.5 AJ (75.0 to 65.5). RGB-Stacking is built from simulated block stacking, and it ranks the Kubric-only model higher, while real manipulation video ranks them the other way around.\nA lead on the older benchmarks does not carry over. CoWTracker leads CoTracker3 by 4.7 AJ on RoboTAP, but by only 2.1 AJ on RoboTrack-Bench. AllTracker\u2019s 2.7-point lead over CoTracker3 on RoboTAP shrinks to 0.8. BootsTAPNext, the strongest model on DAVIS, falls 3.7 AJ behind CoWTracker on RoboTrack-Bench and even trails the Kubric-only AllTracker (60.2 vs 61.4 AJ), despite its training on 15 million real videos.\nThese results suggest that existing benchmarks give an incomplete picture of tracking performance in real-world manipulation. Evaluating on more varied scenes reveals difficulties shared by all four trackers and changes how their strengths compare.\nNote: Each tracker runs with its authors\u2019 settings and is all scored in the same way. Our AllTracker scores differ slightly from the published ones because we fixed a scoring bug in its released evaluation code. Additionally, we evaluate RoboTAP and Kinetics on all annotated points rather than following AllTracker\u2019s protocol. See our paper for full evaluation protocols.\n[\n](#robotrack-15m-simulation-data-from-molmospaces)\nRoboTrack-15M: Simulation data from MolmoSpaces\nWhy do these trackers struggle with real-world manipulation? Many trackers train on synthetic videos generated with [Kubric](https://github.com/google-research/kubric), which shows objects tossed into a scene. These provide examples of motion and occlusion, but don\u2019t focus on robots grasping and moving objects. We wanted to test whether adding trajectories from these interactions could improve tracking on real manipulation videos.\nThis is where MolmoSpaces comes in\u2014our robotic simulation environment at Ai2. We extend its existing manipulation simulations to generate dense point tracks on the robot and the objects it handles. In each episode, a simulated robot arm picks up an everyday object, such as a cup, a plate, or a block. Two cameras record the interaction: one on the wrist and one at the robot\u2019s base, rendered in MuJoCo. Using the simulator\u2019s geometry, object poses, and camera information, we calculate each point\u2019s position and visibility in every frame without human annotation and filter out static points on the background and the robot\u2019s fixed base.\nThe pipeline produces RoboTrack-15M for training. RoboTrack-15M has 3,000 videos from 300 simulated homes with 5,000 tracks per video, for 15 million tracks in total.\nData generation pipeline of RoboTrack-15M. Objects, indoor scenes, and robot grasps are obtained from MolmoSpaces. We use the simulator\u2019s geometry and camera information to calculate point positions and visibility.\n[\n](#robotracker-point-tracker-trained-on-simulated-manipulation)\nRoboTracker: Point tracker trained on simulated manipulation\nWe introduce two models trained on RoboTrack-15M, RoboTracker and RoboTracker-Warp. Each fine-tunes an existing tracker on RoboTrack-15M together with its original training data. RoboTracker builds on AllTracker, a lightweight model with 17 million parameters, and RoboTracker-Warp builds on CoWTracker, a much larger model with about 1 billion parameters.\nWe\u2019re releasing both model checkpoints so other researchers can inspect and build on this work. RoboTracker-Warp\u2019s weights are for noncommercial use.\nAdding RoboTrack-15M improves scores on robotics benchmarks. Compared with the released AllTracker and CoWTracker models, respectively, RoboTracker improves RoboTrack-Bench by 0.8 AJ (62.6 to 63.4) and RoboTracker-Warp by 2.1 AJ (63.9 to 66.0), with gains of up to 1.2 AJ averaged across the three robotics benchmarks. On general video benchmarks, both models perform on par with their base models. Overall, RoboTracker-Warp has the highest AJ of the models we evaluated on four of the five benchmarks. The exception is DAVIS, where BootsTAPNext and CoWTracker score slightly higher.\nImprovements from fine-tuning on RoboTrack-15M, for AllTracker (RoboTracker) and CoWTracker (RoboTracker-Warp). The robotics average is taken over RoboTrack-Bench, RoboTAP, and RGB-Stacking.\nResults on RoboTrack-Bench by video source.\nBreaking the gains down by source shows where they come from. RoboTracker-Warp improves on every source by roughly 1 to 3 AJ, including the human footage from EgoVerse and Ego-Exo4D, even though RoboTrack-15M contains only robot arms. RoboTracker\u2019s gains are smaller and come mostly from robot footage\u2014clearest on DROID Franka and EgoVerse EVA.\n[\n](#what-makes-good-simulation-data-for-point-tracking)\nWhat makes good simulation data for point tracking?\nRoboTrack-15M is the result of multiple iterations and experiments with our synthetic data. In fact, our first attempt didn\u2019t bring any gain on RoboTrack-Bench. To find out why, we looked at a simple question: how far d",
-    "topic": "research",
-    "tags": [
-      "release",
-      "models",
-      "open-source",
-      "benchmark",
-      "research",
-      "video"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1370858,
-    "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-    "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-    "published_at": "2026-11-23T17:00:08+00:00",
-    "fetched_at": "2026-11-23T17:56:39+00:00",
-    "source_id": "nvidia-blog",
-    "source_name": "NVIDIA Blog",
-    "extraction_method": "trafilatura",
-    "body": "The elves don\u2019t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it\u2019s the perfect time to give someone \u2014 or yourself \u2014 a spark to take a hobby to the next level.\nFor some, that means diving into a new game. For others, it\u2019s video editing or even building a robot.\nNVIDIA technologies offer something for everyone on Santa\u2019s list. Read on to unwrap the details.\nMake Time for One More Game\nWith the holiday break here, everyone can be online to score bragging rights or explore a world that\u2019s only been seen in video game trailers.\nFor some players, an upgrade means a desktop that brings out the detail in every scene. For others, it\u2019s a laptop they can take along when visiting family, or a way to play in the cloud on a device they already own.\nThe right setup depends on where and what to play:\n[GeForce RTX 50 Series](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/)laptops and desktops power the action. Built on the NVIDIA Blackwell architecture, they feature fifth-generation Tensor Cores and fourth-generation RT Cores for AI-enhanced graphics, detailed ray-traced worlds and high frames-per-second gaming.[NVIDIA RTX Spark PCs](https://www.nvidia.com/en-us/products/rtx-spark/)combine RTX graphics with NVIDIA\u2019s full-stack AI platform on a single superchip, bringing decades of NVIDIA innovation to slim, premium laptops and compact desktops on the familiar Windows platform. One PC can handle every workflow, from accelerated creation and immersive gaming to powerful local AI \u2014 with a variety of designs and all-day battery life.- See games in a new light with NVIDIA DLSS 5 technology, which boosts performance and enhances image quality. The newest feature, DLSS 3D-Guided Neural Rendering, infuses scenes with lifelike lighting and materials in supported games.\n[Get a glimpse of NBA 2K27 with DLSS 5](https://www.youtube.com/watch?v=LHUzFnq70b8). - NVIDIA Reflex and G-SYNC make gameplay more responsive and fluid. Reflex reduces system latency in supported games, while\n[G-SYNC displays](https://www.nvidia.com/en-us/geforce/products/g-sync-monitors/)use variable refresh rates to deliver smooth, tear-free gaming. - The\n[GeForce NOW](https://www.nvidia.com/en-us/geforce-now/)cloud gaming service enables playing top titles anywhere. Stream supported games on compatible laptops, TVs, handhelds and more. Connect to supported game stores to play owned PC games, with more than 4,500 titles available across the service.\nMake Something Worth Sharing\nFor creators with a project that\u2019s been on the backburner, the right gift this season can be the push to finally make it happen. Maybe it\u2019s holiday clips becoming a short film, a snowy scene coming together in 3D or a livestream that brings friends across time zones to the same virtual table. Creators can use NVIDIA systems \u2014 such as GeForce RTX 50 Series and RTX Spark devices \u2014 to keep up with the workflows, along with [NVIDIA Studio tools](https://www.nvidia.com/en-us/studio/) and technologies for AI acceleration.\nStudio Drivers support video editing, 3D design and livestreaming. In supported applications, faster processing gives more room to experiment and refine.\nBuild a Robot That Thinks\nEvery robot starts somewhere. This season, it could be under the tree.\nBuilding a robot is an experiment in teaching a device to see or sense its surroundings. A first project might be as simple as using a camera to identify a candy cane or a gingerbread man, then moving on to an app that probes what the camera sees.\nTesting brings new questions. Can the robot recognize the candy cane under twinkling lights? Can it tell a frosted gingerbread man from an unfrosted one? Each experiment leaves more to improve and explore.\nThe NVIDIA Jetson edge AI platform provides the hardware and software to build projects like these. It combines compact computers with the [NVIDIA JetPack](https://developer.nvidia.com/embedded/jetpack) software development kit to help makers build robots, autonomous machines and intelligent devices.\nA [Jetson Developer Kit](https://marketplace.nvidia.com/robotics-edge/) is a gift to explore computer vision, generative AI and multimodal robot control, with the option to add cameras and sensors suited to various projects. AI runs directly on the device, processing information from its surroundings. When ready to take a prototype further, production systems powered by Jetson modules provide a path to deployment.\nSee how [Microduck](https://pollen-robotics.com/microduck/) comes to life with [NVIDIA Jetson Orin Nano Super](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/), bringing together robot movement, visual understanding and natural-language interaction. With Hermes Agent and NVIDIA Cosmos, developers can explore how AI connects everyday requests with actions in the physical world.\nBring an SO-101 arm to life with NVIDIA Jetson Orin and explore agentic robotics. Give OpenClaw a simple request, and watch it plan the steps, call NVIDIA tools and check the results. [OpenShell](https://www.nvidia.com/en-us/ai/openshell/) runs the agent securely in a sandbox, controlling its access to models and robot tools. Based on [ASPIRE](https://research.nvidia.com/labs/gear/aspire/) skills, the system reuses lessons from past attempts to guide future tasks.\nBuild a robot companion that chats, moves and understands what it sees, with [NVIDIA ](https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/)[Nemotron 3.5 Bolt and Cosmos](https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/) open models running locally on Jetson Orin Nano 8GB.\nFor more advanced projects, explore vision language action models and world action models to enable increasingly sophisticated robotic behaviors \u2014 beyond simple perception and predefined actions toward understanding natural language instructions, reasoning, planning multistep tasks and interacting with the physical world.\nDive into setup guides and project tutorials in [Jetson AI Lab](https://www.jetson-ai-lab.com/).\nWhether it\u2019s a gaming upgrade, a creative project or a first robot, the right tools can open up new possibilities well beyond the holidays.\nExplore [NVIDIA\u2019s holiday lineup](https://www.nvidia.com/en-us/holiday/) for gamers, creators and makers.",
-    "topic": "tutorials",
-    "tags": [
-      "tutorials",
-      "models",
-      "agents",
-      "benchmark",
-      "research",
-      "video",
-      "infrastructure"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1368341,
-    "title": "A more tailored Google Search that\u2019s uniquely yours",
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-    "published_at": "2026-11-23T17:00:00+00:00",
-    "fetched_at": "2026-11-23T17:56:32+00:00",
-    "source_id": "google-ai-blog",
-    "source_name": "Google AI Blog",
-    "extraction_method": "trafilatura",
-    "body": "A more tailored Google Search that\u2019s uniquely yours\nThe most helpful search experience brings together the richness of the world\u2019s information with insights uniquely relevant to you. Today, Search is getting even more tailored with the ability to connect more of your apps to Personal Intelligence \u2014 and we're introducing more personally relevant responses, so it's easier to find just what you need.\nStarting to roll out today, you can opt in to securely connect Google Wallet to [Personal Intelligence](https://blog.google/products-and-platforms/products/search/personal-intelligence-expansion/) in [AI Mode](http://g.ai/), with support for Drive and the Gemini app following in the coming weeks \u2014 bringing context from your spending, documents, and chats directly to Search. These apps join Gmail, Calendar, and Photos in delivering even more tailored responses with your personal context.\n- Get a clearer picture of your spending with Google Wallet: By connecting Google Wallet to Personal Intelligence in both AI Mode and the\n[Gemini app](https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/), you can map out your financial milestones and identify actionable ways to trim everyday spending. You can also maximize credit card benefits \u2014 like optimizing cash-back categories, travel perks, and reward points \u2014 based on your cards linked via Wallet. If you choose to connect your Wallet, AI Mode can only read information from your accounts; it can\u2019t move, manage, or invest your money. - Stay in your flow with Google Drive: Sometimes the important information that you need to get started on a project or make a big decision can be scattered across your docs, sheets, or PDFs. With Google Drive connected in Personal Intelligence, you can get uniquely helpful responses that take all of that context into account and help you get started, like a personalized preparation plan ahead of tax season.\n- Connect the dots between the Gemini app and Search: In the coming weeks you can easily share context across the Gemini app and AI Mode in Search. So if you explore an idea in the Gemini app, AI Mode will have that foundation to build on, and vice versa. While you could already opt in to\n[connect your Search history](https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence/)to Personal Intelligence in the Gemini app, soon you can also opt in to securely connect your Gemini app to Personal Intelligence in AI Mode.\nTo connect your apps to Personal Intelligence in AI Mode, open Search Personalization, select Connected Apps, and then choose the apps you [want to connect](https://myactivity.google.com/search-services/apps). You choose if and when you opt in, and you can turn those connections on or off at any time. You\u2019re always in control of your personalization settings, and soon you\u2019ll also be able to view the context AI Mode uses via the \u201cPersonalization\u201d icon below any tailored response. If you want to edit anything simply let AI Mode know what to change, like responding in thread \u201cI\u2019m no longer a vegetarian.\u201d\nYou\u2019ll also start seeing more personally relevant responses in AI Overviews and AI Mode, tailored to your recent search context. So if you\u2019ve been researching and planning for a trip, you can pick up right where you left off in a new search thread without starting over or repeating yourself. As always, you can adjust or [turn off personalization](https://www.google.com/search-personalization) at any time in your Search Settings.",
-    "topic": "product",
-    "tags": [
-      "product",
-      "release",
-      "models",
-      "research",
-      "coding"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
