@@ -1,8 +1,38 @@
 [
   {
+    "run_id": "6764e6abf7b9",
+    "started_at": "2026-12-23T01:13:51+00:00",
+    "ended_at": "2026-12-23T01:14:01+00:00",
+    "status": "success",
+    "error_message": null,
+    "github_run_id": "51216046981",
+    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/51216046981",
+    "stage_stats": [
+      {
+        "stage_name": "fetch",
+        "started_at": "2026-12-23T01:13:51+00:00",
+        "ended_at": "2026-12-23T01:14:01+00:00",
+        "status": "success",
+        "metrics": {
+          "inserted_articles": 6,
+          "duplicate_articles": 2434,
+          "dead_letters": 0,
+          "failed_sources": 0,
+          "skipped_sources": 2,
+          "not_modified_sources": 14,
+          "auto_disabled_sources": 0,
+          "defuddle_enriched_articles": 0,
+          "defuddle_enabled": false,
+          "skipped_entries": 0,
+          "duration_ms": 9781.52
+        }
+      }
+    ]
+  },
+  {
     "run_id": "f058e6666def",
     "started_at": "2026-12-22T20:58:44+00:00",
-    "ended_at": "2026-12-22T20:58:52+00:00",
+    "ended_at": "2026-12-22T20:59:01+00:00",
     "status": "success",
     "error_message": null,
     "github_run_id": "51168078398",
@@ -672,109 +702,6 @@
           "defuddle_enabled": false,
           "skipped_entries": 0,
           "duration_ms": 9342.81
-        }
-      }
-    ]
-  },
-  {
-    "run_id": "c5a3f474f088",
-    "started_at": "2026-12-19T10:26:09+00:00",
-    "ended_at": "2026-12-19T10:26:39+00:00",
-    "status": "success",
-    "error_message": null,
-    "github_run_id": "50476020282",
-    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/50476020282",
-    "stage_stats": [
-      {
-        "stage_name": "enrich",
-        "started_at": "2026-12-19T10:26:09+00:00",
-        "ended_at": "2026-12-19T10:26:24+00:00",
-        "status": "success",
-        "metrics": {
-          "attempted": 23,
-          "enriched": 22,
-          "updated": 22,
-          "unchanged": 1,
-          "misses": 0,
-          "markdown_new_used": 0,
-          "markdown_new_rate_limited": false,
-          "stopped_early": false,
-          "method_counts": {
-            "trafilatura": 13,
-            "youtube": 2,
-            "next_flight": 7,
-            "rss": 1
-          },
-          "per_source": {
-            "simon-willison": {
-              "attempted": 3,
-              "enriched": 3,
-              "failed": 0
-            },
-            "matt-wolfe": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "fireship": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "google-ai-blog": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "openai-blog": {
-              "attempted": 7,
-              "enriched": 7,
-              "failed": 0
-            },
-            "apple-machine-learning": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "claude-blog": {
-              "attempted": 3,
-              "enriched": 3,
-              "failed": 0
-            },
-            "huggingface-blog": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "together-ai": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "anthropic-news": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "anthropic-research": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "google-deepmind-blog": {
-              "attempted": 1,
-              "enriched": 1,
-              "failed": 0
-            },
-            "marios-rec-reading": {
-              "attempted": 1,
-              "enriched": 0,
-              "failed": 1
-            }
-          },
-          "flush_batches": 1,
-          "defuddle_enabled": true,
-          "duration_ms": 15667.42
         }
       }
     ]
