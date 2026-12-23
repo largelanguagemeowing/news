@@ -19,6 +19,28 @@
     "available": true
   },
   {
+    "article_id": 1601655,
+    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "published_at": "2026-12-22T23:58:27+00:00",
+    "fetched_at": "2026-12-23T07:40:36+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p>\nAlex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasette Advent video</a> he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.</p>\n<p>The video features these plugins, all created by Alex:</p>\n<ul>\n<li><a href=\"https://github.com/datasette/datasette-otel-viewer\">datasette-otel-viewer</a> for debugging traces locally</li>\n<li><a href=\"https://github.com/datasette/datasette-otel-otlp-exporter\">datasette-otel-otlp-exporter</a> for sending them to OTLP endpoints</li>\n<li><a href=\"https://github.com/datasette/datasette-otel-file-exporter\">datasette-otel-file-exporter</a> for exporting traces to JSON or Parquet, locally or in S3</li>\n</ul>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex-garcia</a>, <a href=\"https://simonwillison.net/tags/opentelemetry\">opentelemetry</a></p>",
+    "topic": "tools",
+    "tags": [
+      "open-source",
+      "api",
+      "video",
+      "coding",
+      "development",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1599225,
     "title": "datasette-export-database 0.3a3",
     "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
@@ -11000,28 +11022,6 @@
       "infrastructure",
       "coding",
       "tutorials"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1395432,
-    "title": "Stop Building Software Factories \u2014 Justin McCarthy, Diffusion",
-    "url": "https://www.youtube.com/watch?v=1S4hx3wgvBE",
-    "published_at": "2026-11-26T14:00:20+00:00",
-    "fetched_at": "2026-11-26T19:47:58+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Most of the time you don't know what you want yet, so putting new ideas through a factory wastes time and tokens. Justin McCarthy, founder and CEO of Diffusion, argues for brownfield factories instead: continuous loops that keep the promises of software customers already pay for, getting faster, cheaper and safer around the clock. He explains why these factories simplify with every model release and why one takes about a week to stand up. Then he raises the stakes: with code now abundant, engineers need to build a demand factory that finds what customers will actually buy.\n\nTimestamps:\n0:00 - Diffusing the models into the economy\n0:57 - Where software factories came from\n2:27 - Stop building software factories\n3:12 - Greenfield discovery vs brownfield\n4:46 - Promises and feedback loops\n6:16 - Continuous, 24/7 factories\n8:31 - Factories simplify over time\n10:50 - The same, but faster, cheaper, safer\n11:35 - Stand one up in a week\n12:20 - Too much software, not enough demand\n13:50 - Building a demand factory\n15:20 - Fill your brand envelope\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/1S4hx3wgvBE",
-    "topic": "ai-models",
-    "tags": [
-      "ai-models",
-      "release",
-      "models",
-      "video",
-      "coding",
-      "funding"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
