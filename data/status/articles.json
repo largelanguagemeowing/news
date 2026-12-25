@@ -1,5 +1,46 @@
 [
   {
+    "article_id": 1623353,
+    "title": "Pelican brass band Christmas carols",
+    "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+    "published_at": "2026-12-25T15:45:33+00:00",
+    "fetched_at": "2026-12-25T16:17:10+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p>\n<p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves form a brass band: eight play trumpets, French horns, trombones, a sousaphone and a drum, while the ninth, in a top hat, conducts from on top of a wrapped present. Around them are a Christmas tree, string lights, a snowman, a bucket of fish and a parked bicycle, with a Merry Christmas sign along the pier's edge. About a dozen seals watch from the water, and a tag in the corner says &quot;Do not open!&quot; A red sidebar lists nine carols, from Hark! the herald angels sing to Ding dong! merrily on high, above a play button.\" src=\"https://static.simonwillison.net/static/2026/pelican-carols.webp\" /></a></p>\n<p>Don't miss the diva pelican hidden in the gift box at the back of the scene!</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>",
+    "topic": "product",
+    "tags": [
+      "product",
+      "models",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1623354,
+    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "published_at": "2026-12-25T11:31:54+00:00",
+    "fetched_at": "2026-12-25T16:17:10+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p>\nMy full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions, and a little bit of help from Claude Code.</p>\n<p>The plugin built in the video is <a href=\"https://github.com/datasette/datasette-sparklines\">datasette-sparklines</a>, which turns JSON arrays of numbers into little inline charts. It's <a href=\"https://pypi.org/project/datasette-sparklines/\">on PyPI</a> and you can try it <a href=\"https://simonwillison.net/u/13n\">in Datasette Lite</a>.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+    "topic": "tools",
+    "tags": [
+      "release",
+      "models",
+      "open-source",
+      "video",
+      "coding",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1618724,
     "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
     "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
@@ -11032,50 +11073,6 @@
       "research",
       "infrastructure",
       "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1403757,
-    "title": "Stop Paying LLM Prices for Yes-or-No Answers \u2014 Chinmay Goyal, Glean",
-    "url": "https://www.youtube.com/watch?v=K5_ST-kMrvY",
-    "published_at": "2026-11-27T20:00:36+00:00",
-    "fetched_at": "2026-11-27T20:44:41+00:00",
-    "source_id": "ai-engineer",
-    "source_name": "AI Engineer",
-    "extraction_method": "youtube",
-    "body": "Most steps in an AI product are bounded decisions, not generation: classifying a query, routing to an expert, ranking suggestions, checking a citation. Chinmay Goyal, a software engineer on Glean Assistant, shows how Glean moved these steps to Jev, TypeSafe's decision model. The results include expert routing with about 8x lower latency, follow-up suggestions on time in 99.2% of cases with zero invalid outputs, consistent citation checks, and security-classifier recall rising from 31.5% to 90.2%. He closes with a simple rule for when to use a decision model.\n\nSpeaker info:\n- https://www.glean.com\n\nTimestamps:\n0:00 - Most AI steps are bounded decisions\n0:57 - LLMs, open models, fine-tuning or Jev\n2:27 - How Glean evaluates changes\n3:12 - Query classification\n3:57 - Expert routing at 8x lower latency\n5:27 - Ranking follow-up suggestions\n7:46 - Zero invalid outputs\n8:31 - Self-tuning thresholds\n10:01 - Consistent LLM-as-judge for citations\n12:16 - Security recall from 31.5% to 90.2%\n14:31 - When to use a decision model\n\nauthor: AI Engineer\n\nvideo: https://www.youtube.com/embed/K5_ST-kMrvY",
-    "topic": "infrastructure",
-    "tags": [
-      "models",
-      "safety",
-      "benchmark",
-      "video",
-      "infrastructure",
-      "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1403712,
-    "title": "The wild world of tech in 2027...",
-    "url": "https://www.youtube.com/watch?v=sPGzM3ktJVE",
-    "published_at": "2026-11-27T16:08:25+00:00",
-    "fetched_at": "2026-11-27T20:44:41+00:00",
-    "source_id": "fireship",
-    "source_name": "Fireship",
-    "extraction_method": "youtube",
-    "body": "Get 67% off VPS hosting with Hostinger's Black Friday sale. Use code FIRESHIP for an extra discount - https://hostinger.com/fireship\n\nThe junior dev job is dead, open source is drowning in slop, and npm install is a gamble. Here are 10 trends every dev needs to watch in 2027 to avoid the permanent underclass.\n\nWant more Fireship?\n\n\ud83d\uddde\ufe0f Newsletter: https://bytes.dev\n\ud83e\udde0 Courses: https://fireship.dev\n\nauthor: Fireship\n\nvideo: https://www.youtube.com/embed/sPGzM3ktJVE",
-    "topic": "news",
-    "tags": [
-      "open-source",
-      "video",
-      "coding",
-      "education",
-      "media",
-      "news"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
