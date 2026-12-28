@@ -1,8 +1,66 @@
 [
   {
+    "run_id": "c3cf8c833377",
+    "started_at": "2026-12-28T13:50:09+00:00",
+    "ended_at": "2026-12-28T13:50:34+00:00",
+    "status": "success",
+    "error_message": null,
+    "github_run_id": "52308464754",
+    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/52308464754",
+    "stage_stats": [
+      {
+        "stage_name": "enrich",
+        "started_at": "2026-12-28T13:50:09+00:00",
+        "ended_at": "2026-12-28T13:50:34+00:00",
+        "status": "success",
+        "metrics": {
+          "attempted": 13,
+          "enriched": 11,
+          "updated": 11,
+          "unchanged": 2,
+          "misses": 0,
+          "markdown_new_used": 0,
+          "markdown_new_rate_limited": false,
+          "stopped_early": false,
+          "method_counts": {
+            "trafilatura": 7,
+            "youtube": 3,
+            "fxtwitter": 1,
+            "rss": 2
+          },
+          "per_source": {
+            "marios-rec-reading": {
+              "attempted": 6,
+              "enriched": 4,
+              "failed": 2
+            },
+            "ai-engineer": {
+              "attempted": 2,
+              "enriched": 2,
+              "failed": 0
+            },
+            "google-deepmind-blog": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "simon-willison": {
+              "attempted": 4,
+              "enriched": 4,
+              "failed": 0
+            }
+          },
+          "flush_batches": 1,
+          "defuddle_enabled": true,
+          "duration_ms": 25247.88
+        }
+      }
+    ]
+  },
+  {
     "run_id": "126d5d96068c",
     "started_at": "2026-12-28T07:47:02+00:00",
-    "ended_at": "2026-12-28T07:47:11+00:00",
+    "ended_at": "2026-12-28T07:47:25+00:00",
     "status": "success",
     "error_message": null,
     "github_run_id": "52250546155",
@@ -614,36 +672,6 @@
           "defuddle_enabled": false,
           "skipped_entries": 0,
           "duration_ms": 6302.48
-        }
-      }
-    ]
-  },
-  {
-    "run_id": "400cd2c42acc",
-    "started_at": "2026-12-24T15:50:58+00:00",
-    "ended_at": "2026-12-24T15:51:18+00:00",
-    "status": "success",
-    "error_message": null,
-    "github_run_id": "51618503977",
-    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/51618503977",
-    "stage_stats": [
-      {
-        "stage_name": "fetch",
-        "started_at": "2026-12-24T15:50:58+00:00",
-        "ended_at": "2026-12-24T15:51:05+00:00",
-        "status": "success",
-        "metrics": {
-          "inserted_articles": 0,
-          "duplicate_articles": 2307,
-          "dead_letters": 0,
-          "failed_sources": 1,
-          "skipped_sources": 1,
-          "not_modified_sources": 17,
-          "auto_disabled_sources": 1,
-          "defuddle_enriched_articles": 0,
-          "defuddle_enabled": false,
-          "skipped_entries": 0,
-          "duration_ms": 7048.56
         }
       }
     ]

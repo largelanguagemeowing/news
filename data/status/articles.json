@@ -7,11 +7,13 @@
     "fetched_at": "2026-12-28T07:47:07+00:00",
     "source_id": "marios-rec-reading",
     "source_name": "Mario's Reading List",
-    "extraction_method": "rss",
-    "body": "recommended reading. we are huge fans of @inkandswitch as well as the local first movement.",
-    "topic": "general",
+    "extraction_method": "trafilatura",
+    "body": "These days, we spend much of our time in software spaces that are\u2014ironically\u2014less flexible than our physical environment. Software is shipped to us as prefabricated applications built by developers far away. When we wish something worked differently, we can only submit feedback and work around the issue. We shape our workflows to match the available tools, rather than molding our tools to the way we want to think.\nWe're researching malleable software: a new kind of software environment where anyone can adapt their tools to meet their needs with minimal friction.\nWe described our vision for malleable software and summarized our research in the essay [Malleable Software: restoring user agency in a world of locked-down apps](/essay/malleable-software).\n    We have two active explorations in this area, [Ambsheets](/ambsheets) and [Patchwork](/patchwork), and some \"loose leaves\" on malleable software and related topics:\n    \n- [Effective expressiveness](effective-expressiveness) by Alex Warth (2026-09-14)",
+    "topic": "research",
     "tags": [
-      "general"
+      "agents",
+      "research",
+      "tools"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -24,17 +26,17 @@
     "fetched_at": "2026-12-28T07:47:06+00:00",
     "source_id": "ai-engineer",
     "source_name": "AI Engineer",
-    "extraction_method": "rss",
-    "body": "Ross Cefalu of Factory walks through semantic diffs and the decisions a reviewer still has to make.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/OU0iA4Xo3Xw",
+    "extraction_method": "youtube",
+    "body": "Ross Cefalu of Factory walks through semantic diffs and the decisions a reviewer still has to make.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/OU0iA4Xo3Xw\n\nvideo: https://www.youtube.com/embed/EBOcP1_LBjQ",
     "topic": "ai-models",
     "tags": [
       "ai-models",
+      "video",
       "coding",
-      "events",
-      "video"
+      "events"
     ],
     "dearrow_thumbnail_url": "",
-    "available": true
+    "available": false
   },
   {
     "article_id": 1651815,
@@ -44,12 +46,11 @@
     "fetched_at": "2026-12-28T07:47:07+00:00",
     "source_id": "marios-rec-reading",
     "source_name": "Mario's Reading List",
-    "extraction_method": "rss",
-    "body": "recommended reading. happy to see people drop muse for an early alpha pi roam.\n\nthe polish and UX pass will come. but maybe that's not the point. maybe the point is to realize that maleable software with a solid core doesn't need you to wait for a vendor to change the shape,\n\nyou definitely need to get rid of the learned helplessness or you're ngmi. not saying this in relation to fugly pi roam.\n\ni'm saying this while pointing at everything happening around us.",
+    "extraction_method": "fxtwitter",
+    "body": "Pi Roam is a sneak peek at RSI in the application layer\n\n(this article is written entirely by hand, which feels strange... the cover image isn't)\nIn the past few days, I have gone through what I can only joyfully describe as a mild episode of AI psychosis.",
     "topic": "general",
     "tags": [
-      "general",
-      "education"
+      "general"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -62,8 +63,8 @@
     "fetched_at": "2026-12-28T07:47:07+00:00",
     "source_id": "marios-rec-reading",
     "source_name": "Mario's Reading List",
-    "extraction_method": "rss",
-    "body": "recommended viewing. three exceptionally talented animation artists discuss their use of AI, unfiltered.",
+    "extraction_method": "youtube",
+    "body": "recommended viewing. three exceptionally talented animation artists discuss their use of AI, unfiltered.\n\nauthor: Armanimation",
     "topic": "general",
     "tags": [
       "general"
@@ -79,18 +80,18 @@
     "fetched_at": "2026-12-27T16:29:13+00:00",
     "source_id": "ai-engineer",
     "source_name": "AI Engineer",
-    "extraction_method": "rss",
-    "body": "Philipp Schmid (@googledeepmind) shows how a CLI agent can call itself and use files to track work.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/AnUH-wLTizU",
+    "extraction_method": "youtube",
+    "body": "Philipp Schmid (@googledeepmind) shows how a CLI agent can call itself and use files to track work.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/AnUH-wLTizU\n\nvideo: https://www.youtube.com/embed/jz0tnXM9a0I",
     "topic": "tools",
     "tags": [
       "agents",
+      "video",
       "coding",
       "events",
-      "tools",
-      "video"
+      "tools"
     ],
     "dearrow_thumbnail_url": "",
-    "available": true
+    "available": false
   },
   {
     "article_id": 1642832,
@@ -100,13 +101,17 @@
     "fetched_at": "2026-12-27T16:29:11+00:00",
     "source_id": "google-deepmind-blog",
     "source_name": "Google DeepMind Blog",
-    "extraction_method": "rss",
-    "body": "",
-    "topic": "ai-models",
+    "extraction_method": "trafilatura",
+    "body": "Dedicated cryptanalysis safeguards for Gemini\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nModern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent progress in cryptanalysis, the field studying attacks on cryptographic schemes, shows that some widespread cryptographic schemes are not as secure as previously thought against an attacker using AI or a quantum computer. In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.\nEarlier this month, such progress prompted a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption. We joined seven other AI labs and internet companies in [pledging our efforts](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/) to support this critical transition.\nAfter extensive discussions with defenders and engagement with the U.S. government, and consistent with our existing restrictions on risks such as cyberattacks and chemical, biological, radiological, or nuclear (CBRN) misuse, we will be updating our Generative AI Prohibited Use Policy to make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.\nIn line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.\nWe know how important it is for developers and researchers to have uninterrupted access to Gemini. That\u00e2s why we\u00e2ve taken great care to minimize the impact of our new safeguards on defensive security, education, and other parts of science. With these steps, we expect the guardrails to affect a limited number of very specific requests.\nIn particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries. Going beyond cryptographic use, they can continue securing their software and systems similarly to before - for example, conducting security reviews, rewriting parts of a system for stronger security, or performing defensive security operations.\nWhen it comes to academic research, Gemini continues to support educational and textbook study of cryptography and cryptanalysis algorithms. Gemini will continue assisting with generating and checking mathematical proofs, such as our work formally verifying the Signal protocol with [AlphaProof Code](https://deepmind.google/blog/introducing-alphaproof-code/), alongside broader math and scientific queries.\nWe acknowledge that AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals. We are continuously refining our safeguards to reduce false positives.\nAnd we continue to work with cyberdefenders, including through our [Fairwind Program](https://deepmind.google/fairwind-program/), to promote robust defenses against cyber threats and ultimately raise the level of cybersecurity for everyone.",
+    "topic": "security",
     "tags": [
-      "ai-models",
+      "security",
+      "release",
       "models",
-      "opinion"
+      "api",
+      "safety",
+      "research",
+      "infrastructure"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -119,12 +124,15 @@
     "fetched_at": "2026-12-27T16:29:12+00:00",
     "source_id": "simon-willison",
     "source_name": "Simon Willison",
-    "extraction_method": "rss",
-    "body": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p>\nLovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a href=\"https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol\">dumb protocol</a>\", which supports serving a read-only copy of a repository using static file served over HTTP.\n\n    <p><small></small>Via <a href=\"https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site\">Lobste.rs</a></small></p>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/git\">git</a>, <a href=\"https://simonwillison.net/tags/open-source\">open-source</a></p>",
+    "extraction_method": "trafilatura",
+    "body": "27th December 2026 - Link Blog\n[Publishing Git repos with a static site generator](https://alexwlchan.net/2026/static-git/) ([via](https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site)) Lovely piece of work by Alex Chan, who migrated [their public projects](https://alexwlchan.net/projects/) from GitHub to their own static hosting by taking advantage of Git's \"[dumb protocol](https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol)\", which supports serving a read-only copy of a repository using static file served over HTTP.\nRecent articles\n- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](/2026/Dec/21/claude-5-6/) - 21st December 2026\n- [GPT-6.3 Astra is a beast at video creation and 3D modeling](/2026/Dec/13/astra-is-a-beast/) - 13th December 2026\n- [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](/2026/Dec/9/dbshare-town/) - 9th December 2026\n- [A web app for running live transcription through Cohere Transcribe 2](/2026/Dec/7/transcribe-2/) - 7th December 2026",
     "topic": "infrastructure",
     "tags": [
       "infrastructure",
-      "open-source"
+      "models",
+      "open-source",
+      "video",
+      "coding"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -137,11 +145,17 @@
     "fetched_at": "2026-12-27T16:29:14+00:00",
     "source_id": "marios-rec-reading",
     "source_name": "Mario's Reading List",
-    "extraction_method": "rss",
-    "body": "recommended reading. i'm not optimistic, but i'm glad optimists like armin exist.",
-    "topic": "general",
+    "extraction_method": "trafilatura",
+    "body": "written on December 27, 2026\nLooking back at this year, I was very wrong. In January I was convinced that models had peaked and that we had already seen most of the change they would bring to software engineering.\nIt felt this way because the way we wrote software throughout most of 2026 was more or less the same and the code we produced looked similar too. But the shift in capabilities of the models has fundamentally changed my view of the world. If I look at what models do today versus what they did a year ago, it\u2019s clear that profound changes are happening to our industry.\nAt the beginning of the year [I wrote about](/2026/2/13/the-final-bottleneck/)\nhow humans are now the bottleneck.  I\u2019m ending the year realizing that\u2019s no\nlonger true, because we are increasingly [leaving the\nloop](/2026/6/23/the-coming-loop/).  What holds us back\nnow are our inefficient systems.  I cannot tell you how many times I entered a\nroom in the last two months and heard MacBooks with their fans spinning.  And\ncompared to some of my peers we\u2019re living in the past here, because more and\nmore software engineers are moving off their local machines towards doing\ndevelopment in ephemeral boxes in the cloud where you can\u2019t hear the fan.  But\nthe problem is the same there: it takes us minutes to verify instead of\nmilliseconds where we want to land.\nThere is now a push to not just make [languages that are more efficient for\nagents](/2026/12/13/a-language-for-nobody/), but also to create programming\nenvironments that are just fundamentally faster to iterate on.\nAnd yes, those languages themselves are built at such speeds that it challenges\nhuman comprehension.  [Blood](https://blood-lang.org/) is 1.5 million lines of\ncode and was written in two months.  And yet it makes no sense to dismiss it as\nslop.  It\u2019s shockingly impressive for something produced this quickly, and it\nwon\u2019t be the last programming language shipped this way.\nMore and more I\u2019m skipping the last pieces that remind me of traditional software engineering. Why are we still looking at code? The path we\u2019re on will ask very different questions, and very soon. The entire concept of a programming language that is to be consumed by a human programmer already looks archaic. We\u2019re testing the waters of formal verification right in our runtimes and languages that do away with syntax and source code entirely.\nWe are looking for ways to do the least amount of work as we iterate with the highest amount of compile time verification. On that path, we\u2019re going to throw all the things overboard that we once held dear and important. It\u2019s not just that languages will release without documentation for humans, we will also ship them with tooling that is just made for agents. You can already see quite a bit of this with the new agentic languages that people are working on. Their compiler output is minimal and largely human unreadable but perfect for an agent to work with.\nWhat follows from this is uncomfortable. None of this recent development was intentionally made to exclude anyone, but it will by necessity. These languages are no longer meant for us humans. The documentation, to the degree that it exists, is now frequently hill climbed to be efficient for agents rather than people, with exactly the results that you expect: terse and unreadable. And with that, they shut out anyone not willing or able to use agents.\nAs engineering moves in this direction, some people will not come along. For most of the people I know, that is not a question of ability or even of money. It\u2019s a choice, and often a principled one.\nSome of them that haven\u2019t made the move yet will leave the industry rather than adopt these tools, and I understand why. The argument about whether this technology works is settled as the evidence is overwhelming. The conversation even by skeptics has moved on to whether we should be using it for moral or ethical reasons or what it does to their communities or their sanity. Those concerns are all real, and there are many of them.\nThe moral and societal challenges bother me too and I think we need to take them seriously. Yet the world will not pause until we have them figured out.\nWhich is another reason why this moment is the hardest part of the transition. We\u2019re crossing an event horizon. There are now projects that are entirely made with agents and are impenetrable to people who do not use those tools. In some cases the developers that created those projects don\u2019t even know how to contribute to their own code bases without the help of agents, as script runners, makefiles and build setups are no longer maintained or might not even exist.\nMany of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I\u2019m writing will look silly to them. I\u2019m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it\u2019s Python, Rust or JavaScript, all of them will be affected.\nTake Rust. People, including myself, have complained about the performance of rustc since the very beginning. I know for a fact that today most of that could be fixed in very little time with agents alone. I know it, because people do it. But the Rust project cannot and does not want to be run the way Blood is run. It is built on extensive code review, consensus building through the RFC process and the people working on the language feel a level of responsibility for the code they maintain that would be hard to do with agents at speed. Neither the project nor its community is ready to make that switch. It\u2019s understandable, but it also puts the project into a tricky situation and it won\u2019t be able to avoid dealing with what\u2019s happening to it forever.\nToday you can take a pre-existing project and have an agent clone it. And you won\u2019t just end up with a copy, but with a better version of it. It can be made faster, it can be made to be exactly what you want and it can be made in a way that sidesteps some of the legacy cruft that the original software project had to deal with.\nWhat is going to unfold is both exciting and deeply disturbing because it will\nquestion our very existence not just as programmers, but also as humans.  Just\nin the last three months, while doing other work for Earendil, I built a new\nimplementation of both Python and\n[JavaScript](https://github.com/earendil-works/djs).  I designed several\nprogramming languages.  I replaced the firmware of my router with a custom one.\nI made a handful of 3D games with my kids and a platform independent\n[implementation of AirPlay](https://github.com/mitsuhiko/tvpipe) for\nJackbox-style games, and [a whole collection of games for\nit](https://tvpipe.party/games/).  I got Linux running on an old iPhone and\nwrote my own operating system.  I made an agent deployed to a hacked up CarPlay\nadapter I bought from China.  I am now seriously playing with agentic\nprogramming languages over Rust, I am routinely using \u201cvibecoded\u201d replacement\nsoftware for other things I used to pay a lot of money for including Photoshop\nand Premiere.\nAnd yet, if you ask me what I have accomplished this year that has really moved\nthe needle, it\u2019s the time I put into [Pi](https://pi.dev/cli) and [Roam](https://pi.dev/roam).  Not because I\u2019m not proud of\nthe other things I created, but because there is not much of an audience for\nthem.  We can now all create software that is better than anything else we have\nbuilt before, in record time, but since everyone can do it, it hardly impresses.\nMost of what I made I did not even put on GitHub anymore.\nI\u2019m in countless chats where friends and colleagues send me their latest vibecoded things. Individually they are remarkable, but I rarely care about them. That\u2019s where we are.\nWhen it takes you a weekend to build an impressive 3D game, then there is very\nlittle impressive about it.  Knowing that someone might have produced the same\nthing in two years of work by hand also loses its weight, because it looks just\nthe same as some vibecoded project.  When [Tiny\nGlade](https://en.wikipedia.org/wiki/Tiny_Glade) came out I was blown away by\nit.  I have since seen so many clones, many of which look way better, scroll\npast my feed.  It\u2019s impossible to judge these things by the human creative\nenergy that went into them, because you cannot tell any more.\nOnce you accept that conundrum, the questions change. What happens to human collaboration, what happens to quality: those questions don\u2019t go away, but the people who have gone all in are working out their own answers from their own experience. And because they are no longer debating whether, they are exploring genuinely new terrain. And they are having fun!\nIn a way I like thinking about the scene in Margin Call in which Jeremy Irons says \u201cSo, now that we know the music has stopped, what can we do about it?\u201d There is a lot of power in recognizing the reality of a situation and working with it. Mourning how we used to do things is natural, but it will not change where we are going.\nWe\u2019re living in times of dramatic and quick change and it has major consequences everywhere. This affects us all and instead of trying to resist it, we need to find ways to be an agent of change and steer it in the right direction. There is a version of the future where Open Source will die a sorry death, destroyed by this newfound abundance of generated code. A future in which mortal wounds were inflicted on communities by avalanches of low quality code.\nBut there is also a path to even better creations. Far more ambitious projects than we ever attempted because we were just not able to. If we push the right way we end up using better operating systems. Open Source drivers for even the most obscure hardware. More secure and more user friendly software. It\u2019s a future we can have! But it\u2019s one that will again require human collaboration and people being open to the idea of doing things together and not alone. Software might no longer be just for the western world with most of it untranslated and made accessible to others. Software might finally also be enjoyable for people working in niche professions.\nNow this does not move us past the moral problems, and it does not move us past the fundamental challenges of access. This technology is sadly heavily skewed towards rich westerners who can dish out 200 USD a month to get access to this token millionaire game. But those of us who have the means should be working hard towards building out a future that truly democratizes that through a combination of Open Weight models, pushing down the token prices quickly and by ensuring that laws and regulations are put in place to protect the commons and not to destroy them.\nThe fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.\nMany of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.\nAnd precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.\nThe people training these models believe they are going to be so powerful that\nyou and I cannot be trusted with them.  That they need to be guarded and\nprotected and that, in the hands of the wrong people, they are weapons to be\ncompared with nukes.  I do not see what they see, but if that is the way they\nthink of that technology, then I don\u2019t believe for a second that the right\napproach is to have private corporations, [domiciled in two\ncount",
+    "topic": "coding",
     "tags": [
-      "general"
+      "coding",
+      "release",
+      "models",
+      "open-source",
+      "agents",
+      "safety",
+      "infrastructure"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -154,16 +168,16 @@
     "fetched_at": "2026-12-27T16:29:12+00:00",
     "source_id": "simon-willison",
     "source_name": "Simon Willison",
-    "extraction_method": "rss",
-    "body": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p>\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p>\n<p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:</p>\n<blockquote>\n<p>Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I\u2019m writing will look silly to them. I\u2019m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it\u2019s Python, Rust or JavaScript, all of them will be affected. [...]</p>\n<p>The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.</p>\n<p>Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.</p>\n<p>And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.</p>\n</blockquote>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/armin-ronacher\">armin-ronacher</a>, <a href=\"https://simonwillison.net/tags/open-source\">open-source</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a></p>",
+    "extraction_method": "trafilatura",
+    "body": "27th December 2026 - Link Blog\n[Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/). Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.\nI share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:\nMany of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I\u2019m writing will look silly to them. I\u2019m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it\u2019s Python, Rust or JavaScript, all of them will be affected. [...]\nThe fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.\nMany of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.\nAnd precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.\nRecent articles\n- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](/2026/Dec/21/claude-5-6/) - 21st December 2026\n- [GPT-6.3 Astra is a beast at video creation and 3D modeling](/2026/Dec/13/astra-is-a-beast/) - 13th December 2026\n- [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](/2026/Dec/9/dbshare-town/) - 9th December 2026\n- [A web app for running live transcription through Cohere Transcribe 2](/2026/Dec/7/transcribe-2/) - 7th December 2026",
     "topic": "agents",
     "tags": [
       "models",
       "open-source",
       "agents",
       "safety",
-      "coding",
-      "tutorials"
+      "video",
+      "coding"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -176,11 +190,13 @@
     "fetched_at": "2026-12-27T16:29:12+00:00",
     "source_id": "simon-willison",
     "source_name": "Simon Willison",
-    "extraction_method": "rss",
-    "body": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p>\n<p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.</p>\n<p>Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/technical-debt\">technical-debt</a>, <a href=\"https://simonwillison.net/tags/hacker-news\">hacker-news</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a></p>",
+    "extraction_method": "trafilatura",
+    "body": "27th December 2026\nSince I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\nIt used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.\nNow, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later.\nRecent articles\n- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](/2026/Dec/21/claude-5-6/) - 21st December 2026\n- [GPT-6.3 Astra is a beast at video creation and 3D modeling](/2026/Dec/13/astra-is-a-beast/) - 13th December 2026\n- [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](/2026/Dec/9/dbshare-town/) - 9th December 2026\n- [A web app for running live transcription through Cohere Transcribe 2](/2026/Dec/7/transcribe-2/) - 7th December 2026",
     "topic": "development",
     "tags": [
+      "models",
       "agents",
+      "video",
       "coding",
       "development"
     ],
@@ -345,12 +361,11 @@
     "fetched_at": "2026-12-27T16:29:12+00:00",
     "source_id": "simon-willison",
     "source_name": "Simon Willison",
-    "extraction_method": "rss",
-    "body": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p>\n        <p>The plugin I built while recording <a href=\"https://simonwillison.net/2026/Dec/25/building-datasette-plugins/\">this video</a>.</p>\n<p><img alt=\"A table with names of packages and sparklines showing their daily downloads.\" src=\"https://static.simonwillison.net/static/2026/datasette-sparklines.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+    "extraction_method": "trafilatura",
+    "body": "25th December 2026\nThe plugin I built while recording [this video](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/).\nRecent articles\n- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](/2026/Dec/21/claude-5-6/) - 21st December 2026\n- [GPT-6.3 Astra is a beast at video creation and 3D modeling](/2026/Dec/13/astra-is-a-beast/) - 13th December 2026\n- [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](/2026/Dec/9/dbshare-town/) - 9th December 2026\n- [A web app for running live transcription through Cohere Transcribe 2](/2026/Dec/7/transcribe-2/) - 7th December 2026",
     "topic": "tools",
     "tags": [
-      "release",
-      "open-source",
+      "models",
       "video",
       "coding",
       "tools"
