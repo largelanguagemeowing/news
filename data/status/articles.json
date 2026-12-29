@@ -1,5 +1,49 @@
 [
   {
+    "article_id": 1661207,
+    "title": "What's new in Transformers.js 4.4?",
+    "url": "https://www.youtube.com/shorts/xEwKzkeVC-I",
+    "published_at": "2026-12-29T17:00:29+00:00",
+    "fetched_at": "2026-12-29T17:45:23+00:00",
+    "source_id": "hugging-face",
+    "source_name": "Hugging Face",
+    "extraction_method": "rss",
+    "body": "We just released Transformers.js 4.4. Here are three things you can try with it:\n\n1. Read a tool call straight from the chat message when your tokenizer has a response template.\n2. Let a thinking model reason before it has to follow your JSON schema.\n3. Load a private model from your own server while another pipeline uses the Hugging Face Hub.\n\nFull release video: https://youtu.be/9P0eQm-Jxcc\nRelease notes: https://github.com/huggingface/transformers.js/releases/tag/4.4.0\nInstall: npm i @huggingface/transformers@4.4.0\n\nBuild something with it and tell me what you think.\n\n#TransformersJS #HuggingFace #JavaScript #WebAI",
+    "topic": "tools",
+    "tags": [
+      "release",
+      "models",
+      "open-source",
+      "video",
+      "coding",
+      "tools"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1661222,
+    "title": "How to Stop an Agent From Taking Migration Shortcuts",
+    "url": "https://www.youtube.com/shorts/2xO9EckDzKE",
+    "published_at": "2026-12-29T15:00:08+00:00",
+    "fetched_at": "2026-12-29T17:45:23+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "Justin Poehnelt shows how to protect a public API with ast-grep rules and code owners.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/BLXKd0IUqM8",
+    "topic": "tutorials",
+    "tags": [
+      "api",
+      "agents",
+      "coding",
+      "tutorials",
+      "events",
+      "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1658921,
     "title": "The Agent Made Up an Email. The Judge Approved It.",
     "url": "https://www.youtube.com/shorts/CT_DhVgO4Y4",
@@ -10999,50 +11043,6 @@
       "media",
       "news",
       "tools"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1426165,
-    "title": "Hugging Face Journal Club: Idea basins and how agents explore ideas",
-    "url": "https://www.youtube.com/watch?v=mjCzwfAA7uo",
-    "published_at": "2026-11-30T15:38:27+00:00",
-    "fetched_at": "2026-11-30T23:32:36+00:00",
-    "source_id": "hugging-face",
-    "source_name": "Hugging Face",
-    "extraction_method": "youtube",
-    "body": "The Hugging Face research team discuss one of the most useful concepts in understanding multi-agent / swarm systems today: idea basins. Based on the following two articles:\n\n- How models explore ideas: https://bespokelabs.ai/blog/how-models-explore-ideas\n- Fork-and-Flush: https://huggingface.co/papers/2610.07447\n\nauthor: Hugging Face\n\nvideo: https://www.youtube.com/embed/mjCzwfAA7uo",
-    "topic": "research",
-    "tags": [
-      "models",
-      "agents",
-      "research",
-      "video",
-      "coding",
-      "education"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1427045,
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "published_at": "2026-11-30T15:10:01+00:00",
-    "fetched_at": "2026-11-30T23:32:41+00:00",
-    "source_id": "huggingface-blog",
-    "source_name": "Hugging Face Blog",
-    "extraction_method": "trafilatura",
-    "body": "Image-Text-to-Text \u2022 0.3B \u2022 Updated \u2022 581k \u2022 1.31k\n[\n](#granite-docling-v2-compact-vision-language-models-for-end-to-end-document-conversion)\nGranite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion\n[Enterprise Article](/blog)\nDocuments are more than text. Tables, formulas, code, lists, pictures and the order you read them in all carry meaning, and most conversion tools lose some of it on the way. Today the [Docling](https://docling.ai) team at IBM is releasing Granite Docling V2: two compact, open models that turn any page into a complete, structured document in a single step, with every element in its place.\nGranite Docling V2 is the next step after [SmolDocling](https://huggingface.co/ds4sd/SmolDocling-256M-preview) and [Granite Docling 258M](https://huggingface.co/ibm-granite/granite-docling-258M). It keeps what made them useful, one small model that reads the whole page, and takes accuracy much further; the new 500M model is also faster than Granite Docling 258M.\n[Granite Docling V2 2B](https://huggingface.co/ibm-granite/granite-docling-v2-2b): our most accurate model, with the highest accuracy across ten benchmarks and the best page layout. It reads dense pages, small print, complex tables and formulas, and handles a wide range of documents, from scientific papers and financial reports to forms, newspapers and slides.[Granite Docling V2 500M](https://huggingface.co/ibm-granite/granite-docling-v2-500m): close behind in accuracy at 18.49 pages per second on one H100. It looks more closely only at pages that need it, such as dense pages and small print, so it stays fast on everything else. Built for converting large document collections.\n[\nGranite Docling V2 sets the accuracy\u2013speed frontier across ten document conversion benchmarks: the 2B model is the most accurate, and the 500M model delivers close accuracy at much higher speed.](https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/ZN5wDWawhDn5YbCg0wqtB.png)\nBoth models speak [DocLang](https://doclang.ai), an open format for documents developed by a working group founded by IBM, NVIDIA, Red Hat, ABBYY and HumanSignal under LF AI & Data. Every heading, paragraph, table, formula and picture keeps its type, its place on the page and its position in the reading order, so nothing is flattened into plain text. One output converts easily into Markdown, HTML or JSON with Docling, ready for search, RAG and agents. Need only part of a page? Just ask for the tables, the formulas or the text.\nNeed even more speed? Granite Docling V2 2B Flash and 500M Flash deliver the same accuracy, faster, in Docling for IBM watsonx and Docling for IBM watsonx Software.\nBoth models are open under the Apache 2.0 license and run with [Hugging Face Transformers](https://github.com/huggingface/transformers), [vLLM](https://github.com/vllm-project/vllm) for fast serving, [MLX-VLM](https://github.com/Blaizzy/mlx-vlm) on Apple silicon, and [Docling](https://github.com/docling-project/docling).\nGet started: try them in the [Granite Docling V2 Playground](https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground), see how they compare in the [Docling Benchmark Explorer](https://docling.ai/benchmarks/), and read the [technical report](https://arxiv.org/pdf/2611.37727) to learn how they were built. More at [docling.ai](https://docling.ai).",
-    "topic": "research",
-    "tags": [
-      "models",
-      "open-source",
-      "agents",
-      "benchmark",
-      "research",
-      "infrastructure"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
