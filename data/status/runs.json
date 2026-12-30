@@ -1,8 +1,75 @@
 [
   {
+    "run_id": "898f1f95b472",
+    "started_at": "2026-12-30T12:28:51+00:00",
+    "ended_at": "2026-12-30T12:29:21+00:00",
+    "status": "success",
+    "error_message": null,
+    "github_run_id": "52749867610",
+    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/52749867610",
+    "stage_stats": [
+      {
+        "stage_name": "enrich",
+        "started_at": "2026-12-30T12:28:51+00:00",
+        "ended_at": "2026-12-30T12:29:21+00:00",
+        "status": "success",
+        "metrics": {
+          "attempted": 11,
+          "enriched": 9,
+          "updated": 9,
+          "unchanged": 2,
+          "misses": 0,
+          "markdown_new_used": 0,
+          "markdown_new_rate_limited": false,
+          "stopped_early": false,
+          "method_counts": {
+            "youtube": 4,
+            "trafilatura": 5,
+            "rss": 2
+          },
+          "per_source": {
+            "ai-engineer": {
+              "attempted": 2,
+              "enriched": 2,
+              "failed": 0
+            },
+            "simon-willison": {
+              "attempted": 3,
+              "enriched": 3,
+              "failed": 0
+            },
+            "matt-wolfe": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "hugging-face": {
+              "attempted": 1,
+              "enriched": 1,
+              "failed": 0
+            },
+            "google-ai-blog": {
+              "attempted": 2,
+              "enriched": 2,
+              "failed": 0
+            },
+            "marios-rec-reading": {
+              "attempted": 2,
+              "enriched": 0,
+              "failed": 2
+            }
+          },
+          "flush_batches": 1,
+          "defuddle_enabled": true,
+          "duration_ms": 29242.87
+        }
+      }
+    ]
+  },
+  {
     "run_id": "3cd627d43e1c",
     "started_at": "2026-12-30T11:36:15+00:00",
-    "ended_at": "2026-12-30T11:36:20+00:00",
+    "ended_at": "2026-12-30T11:36:31+00:00",
     "status": "success",
     "error_message": null,
     "github_run_id": "52741558560",
@@ -648,52 +715,6 @@
           "defuddle_enabled": false,
           "skipped_entries": 0,
           "duration_ms": 13778.15
-        }
-      }
-    ]
-  },
-  {
-    "run_id": "d22bf2c03ed0",
-    "started_at": "2026-12-26T11:24:24+00:00",
-    "ended_at": "2026-12-26T11:24:46+00:00",
-    "status": "success",
-    "error_message": null,
-    "github_run_id": "51940645488",
-    "github_run_url": "https://github.com/largelanguagemeowing/news/actions/runs/51940645488",
-    "stage_stats": [
-      {
-        "stage_name": "enrich",
-        "started_at": "2026-12-26T11:24:24+00:00",
-        "ended_at": "2026-12-26T11:24:31+00:00",
-        "status": "success",
-        "metrics": {
-          "attempted": 4,
-          "enriched": 3,
-          "updated": 3,
-          "unchanged": 1,
-          "misses": 0,
-          "markdown_new_used": 0,
-          "markdown_new_rate_limited": false,
-          "stopped_early": false,
-          "method_counts": {
-            "trafilatura": 3,
-            "rss": 1
-          },
-          "per_source": {
-            "simon-willison": {
-              "attempted": 3,
-              "enriched": 3,
-              "failed": 0
-            },
-            "marios-rec-reading": {
-              "attempted": 1,
-              "enriched": 0,
-              "failed": 1
-            }
-          },
-          "flush_batches": 1,
-          "defuddle_enabled": true,
-          "duration_ms": 7294.41
         }
       }
     ]
