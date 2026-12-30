@@ -1,5 +1,45 @@
 [
   {
+    "article_id": 1670766,
+    "title": "Never Let a Pull Request Rewrite Its Own Review Rules",
+    "url": "https://www.youtube.com/shorts/v8-AMSrHFc4",
+    "published_at": "2026-12-30T15:00:14+00:00",
+    "fetched_at": "2026-12-30T19:06:27+00:00",
+    "source_id": "ai-engineer",
+    "source_name": "AI Engineer",
+    "extraction_method": "rss",
+    "body": "Luke Alvoeiro of Factory explains why the judge tests the branch but reads its policy from main.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/PEkRWqhBbl4",
+    "topic": "ai-models",
+    "tags": [
+      "ai-models",
+      "coding",
+      "events",
+      "video"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1670476,
+    "title": "Quoting Helen Toner",
+    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "published_at": "2026-12-30T12:44:22+00:00",
+    "fetched_at": "2026-12-30T19:06:25+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/hlntnr/status/2138042531569188966\">Helen Toner</a>, responding to Google's frustratingly vague announcement <a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\">Unauthorized exfiltration from a testing environment</a></p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://simonwillison.net/tags/gemini\">gemini</a>, <a href=\"https://simonwillison.net/tags/google\">google</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
+    "topic": "opinion",
+    "tags": [
+      "models",
+      "open-source",
+      "safety",
+      "opinion"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1668335,
     "title": "Does That Citation Actually Support the Claim?",
     "url": "https://www.youtube.com/shorts/-_28WKcY1Gk",
@@ -10997,52 +11037,6 @@
       "research",
       "infrastructure",
       "coding"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1427043,
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "published_at": "2026-11-30T22:15:02+00:00",
-    "fetched_at": "2026-11-30T23:32:41+00:00",
-    "source_id": "huggingface-blog",
-    "source_name": "Hugging Face Blog",
-    "extraction_method": "trafilatura",
-    "body": "Image-Text-to-Text \u2022 28B \u2022 Updated \u2022 4.95M \u2022 22.2k\n[\n](#state-of-open-source-on-hugging-face-fall-2026)\nState of Open Source on Hugging Face: Fall 2026\n[Team Article](/blog)\nThis post examines the open source AI landscape overall and highlights changes since Summer 2026. Our regular State of Open Source required increased frequency; this post builds on earlier analyses conducted in [Summer 2026](https://huggingface.co/blog/state-of-open-models-summer-2026), [Spring 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026), and in [2025](https://huggingface.co/blog/evijit/hf-hub-ecosystem-overview).\nWe share our analysis of the overarching open source ecosystem: both community activity on Hugging Face across metrics as well as adjacent topics, such as publications, off of the Hugging Face platform.\nOpen models are now being embraced at record speed: Qwen's Qwen3.8-27B earned more than 13,000 Hugging Face likes in its first month \u2014 the fastest uptake of any model release ever \u2014 passing 18,000 within three months. The majority of the most-liked open models now come from labs based in China: Qwen, Kimi, DeepSeek. Open models overall now trail the proprietary frontier by only a few months at roughly a tenth of the cost.\nThe Western open frontier launched a slew of community favorites this fall: Thinking Machines, Mistral, Meta, NVIDIA, and Reflection accumulated likes quickly.\nSovereignty and open source became default partners, with flagship releases from Mistral in France, Apertus in Switzerland, and South Korea\u2019s champions.\nAnd the open wave is spreading beyond chatbots: both robotics datasets and evaluations datasets on Hugging Face grew fifteen-fold in a year.\n[\n](#open-source-growth)\nOpen Source Growth\nThe community and repositories are growing faster than ever. The Hub now hosts over three million public models, one million datasets, and one and half million spaces, with estimated repository growth this year being approximately two million repositories in ten months.\n[\n](#how-close-are-open-models-to-the-frontier)\nHow Close Are Open Models to the Frontier?\nOpen models are competing with leading proprietary systems across coding and tool use, while putting substantial pressure on the price of capable AI. [AI World's Composite Leaderboard](https://aileaderboard.franri.dev/scatter?logo=1&color=white&view=date) places leading open releases roughly two to five months behind proprietary models reaching comparable scores, depending on the benchmark. Meanwhile, open models offer competitive capabilities at substantially lower token prices. [GLM-5.2](https://huggingface.co/zai-org/GLM-5.2), for example, [overtook Claude Fable 5 on Design Arena\u2019s single-turn HTML web design evaluation](https://notes.designarena.ai/how-glm-5-2-beat-fable-5-at-website-design/), with listed output-token prices of $4.40 per million versus $50, essentially being a tenth in terms of the cost. The frontier is advancing in affordability as well as capability, making more applications viable within the same budget.\nOpen models have firmly established themselves at or near-frontier in coding and agentic evaluations. In [Moonshot\u2019s published evaluation of Kimi K3](https://huggingface.co/moonshotai/Kimi-K3#3-evaluation-results), the model scores 93.5% on GPQA Diamond, matching GPT-5.5 and approaching GPT-5.6 Sol\u2019s 94.1%. On Terminal-Bench 2.1, it reaches 88.3%, alongside Claude Fable 5 at 88.0% and GPT-5.6 Sol at 88.8%, although these developer-reported terminal results use different harnesses. Independent software engineering evaluations show similar competitiveness: on [DeepSWE\u2019s September leaderboard](https://deepswe.datacurve.ai/), which uses the same mini-swe-agent harness across models, [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) and [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) both resolve 69% of tasks, compared with Fable 5\u2019s 70% and the leaders\u2019 74%. Here, the cost advantage also holds at the task level: [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) averages $3.99 per task against Fable 5\u2019s $13.41, roughly 70% less for a one-percentage-point difference in completion rate.\nCatch-up remains uneven, particularly in scientific research. The October release of [Artificial Analysis\u2019s Intelligence Index v5](https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5) introduced Terminal-Bench-Science and a harder subset of the CritPt physics benchmark, together accounting for a quarter of the index. At launch, the strongest models with released weights, [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) 1017 and [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3), scored 32 overall against Claude Opus 5.5\u2019s 58. On Terminal-Bench-Science, which tests agents on 70 scientific research workflows, [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) 1017 led models with downloadable weights at 13%, compared with GPT-6 Astra\u2019s 63%; most tested open models scored below 10%. We expect this gap to narrow however: on domain specific benchmarks such as [BioMysteryBench](https://llm-stats.com/benchmarks/biomysterybench), [Kimi K3.1](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) scores 80.6% compared to Claude Opus 5.5\u2019s 89.3%, and open techniques such as [midtraining with scientific data](https://huggingface.co/spaces/HuggingFaceBio/Carbon-X-Release) or [domain specific harnesses](https://huggingface.co/blog/dlouapre/physics-intern) are rapidly narrowing the gap while maintaining scientific openness.\n[\n](#open-datasets)\nOpen Datasets\nIn May 2026, Hugging Face surpassed 1.1 million datasets, reflecting the critical importance of shareable data to keep growing AI capabilities in the open. Dataset uploading remains highly decentralized, with 81% of datasets coming from individual users and 19% from organizations. While organizations account for just a small fraction of dataset uploads, they are responsible for half of the Hub\u2019s 3.8 billion all-time downloads, which nearly tripled between February 2025 and September 2026.\n[\n](#the-rise-of-robotics-datasets)\nThe Rise of Robotics Datasets\nOne of the most notable shifts is the explosion of robotics datasets. Robotics went from ranking 40th of about 50 model tasks in 2022 to 2nd in 2026, with robotics datasets \u2014 uploaded by thousands of people recording their own robots \u2014 now outnumbering every other task category apart from text generation.\n[\n](#dataset-modalities)\nDataset Modalities\nThe most popular modalities on the Hub range from text, image, audio and video to tabular, time-series, 3D, document and geospatial data. Text remains the largest category, with 63,199 new datasets tagged between August and October, followed by tabular (48,633) and video (22,728). Interestingly, the fastest growing modality is geospatial, with these datasets increasing almost 19-fold year over year. This trend suggests an expanding interest in making real-world geographic and environmental data available for AI development.\n[\n](#what-are-open-builders-using)\nWhat are Open Builders Using?\nModel popularity has scaled with growth in general interest in open models. We examine a combination of metrics, including downloads, derivatives, and likes, for top models.\n[\n](#popularity-and-likes)\nPopularity and Likes\nOpen model popularity combined with increasing numbers of builders is skyrocketing numbers of likes on newly released models in record speed.\nGeographically, in 2026 the most liked models quickly became majority models developed in China. U.S. models fluctuated in and out of top popularity. Black Forest Lab\u2019s Flux-1 remains highly liked, with new Flux variants and announcements boosting the original repository\u2019s engagement.\nThe speed by which builders are engaging with new models is unprecedented; the now-most-liked model on Hugging Face, [Qwen 3.8 27B](https://huggingface.co/Qwen/Qwen3.8-27B), released in August 2026, reached almost 19k likes in less than three months. Similarly, [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3), released in July 2026, saw vertical growth in the first month of release. Comparatively, prior to these 2026 releases, engagement steadily climbed then plateaued.\n[\n](#derivatives-and-model-building)\nDerivatives and Model Building\nQwen remains the most popular model for builders to create derivatives on top of, with now over 180k derivatives.\n[\n](#open-models-in-research)\nOpen Models in Research\nOpen weight models are highly relied upon for conducting research, particularly in top publication venues.\nAt the last NeurIPS, ICLR, and ICML, more published papers named open weight models than closed and three times the publications leverage open only rather than closed only.\n[https://huggingface.co/spaces/irenesolaiman/safety-open-weights-conferences](https://huggingface.co/spaces/irenesolaiman/safety-open-weights-conferences)\n[\n](#open-agents-and-harnesses)\nOpen Agents and Harnesses\nOf the most popular open harnesses, OpenClaw, Hermes, and opencode remain the most starred on GitHub.\nOpen harnesses are most used in combination with open models. According to OpenRouter, DeepSeek and GLM\u2019s latest model releases account for similar traffic and together reach one fifth of requests. Of the top models, open models account for one third of all requests through harnesses.\n[\n](#what-apps-are-people-building-on-the-hub)\nWhat apps are people building on the hub?\nDevelopers are turning open models into a widening range of applications on Hugging Face, from image editors and speech tools to document search, dashboards, and interactive research environments. Our analysis of public Spaces metadata shows a substantial shift in what developers build: agents, tools, and Model Context Protocol (MCP) infrastructure accounted for approximately 20% of classifiable new Spaces in January\u2013September 2026, up from 3% in 2024. Data, document, and search applications represented another 16%, while developer tools, training, and evaluations accounted for 15%.\nWe also note that creative applications attract a particularly large share of traffic. In our analysis of categorized Spaces linked to public Hub models, image generation, video generation, and image editing together represented approximately 16% of Spaces but received 45% of their visits over the preceding year. Applications such as [LongCat-Video-Avatar](https://huggingface.co/spaces/victor/LongCat-Video-Avatar-1.5) and [Supertonic text-to-speech](https://huggingface.co/spaces/Supertone/supertonic-3) illustrate how developers make model capabilities accessible through interfaces that others can try and build upon. Small models also have a substantial role: approximately 44% of spaces are built showcasing the applications of models with fewer than one billion parameters.\n[\n](#agent-contributions)\nAgent Contributions\nCoding agents are increasingly participating in this development process and are first-class users of the Hugging Face Hub. After analysing hub activity we find that agent-tagged clients accounted for approximately one in seven new repositories in September, including models, datasets, Spaces, and storage buckets. The number of Spaces created through these clients more than doubled, from approximately 3,000 in April to 6,500 in September. In terms of type of repositories, about 15.5% of users of Kernel repositories are agents, while the number hovers around 4% for models and datasets. These workflows draw on infrastructure such as the [Hugging Face MCP server](https://huggingface.co/docs/hub/agents-mcp) and [Skills](https://huggingface.co/docs/hub/agents-skills), which let agents find and use community resources, train and evaluate models, and build applications.\n[\n](#license-landscape)\nLicense Landscape\nLicenses are becoming a mix of standard, permissive (MIT, Apache 2.0) especially for smaller models between 20B and 40B parameters, and customized for larger models especially above 1T parameters. A popular carve-",
-    "topic": "ai-models",
-    "tags": [
-      "ai-models",
-      "release",
-      "models",
-      "open-source",
-      "api",
-      "agents",
-      "safety"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1426134,
-    "title": "The biggest launch in gaming history has one major flaw...",
-    "url": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
-    "published_at": "2026-11-30T20:34:51+00:00",
-    "fetched_at": "2026-11-30T23:32:36+00:00",
-    "source_id": "fireship",
-    "source_name": "Fireship",
-    "extraction_method": "youtube",
-    "body": "Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/\n\nGTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive in.\n\nWant more Fireship?\n\n\ud83d\uddde\ufe0f Newsletter: https://bytes.dev\n\ud83e\udde0 Courses: https://fireship.dev\n\nauthor: Fireship\n\nvideo: https://www.youtube.com/embed/Me_NU5PI8Vk",
-    "topic": "product",
-    "tags": [
-      "product",
-      "release",
-      "models",
-      "open-source",
-      "video",
-      "coding",
-      "policy"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
