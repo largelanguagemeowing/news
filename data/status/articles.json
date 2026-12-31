@@ -249,6 +249,23 @@
     "available": true
   },
   {
+    "article_id": 1680454,
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "fetched_at": "2026-12-31T21:50:29+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "extraction_method": "rss",
+    "body": "",
+    "topic": "agents",
+    "tags": [
+      "agents"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1663373,
     "title": "Datasette video advent calendar retrospective",
     "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
@@ -11006,28 +11023,6 @@
       "benchmark",
       "research",
       "infrastructure"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1430852,
-    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-    "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-    "published_at": "2026-12-01T10:00:26+00:00",
-    "fetched_at": "2026-12-01T14:36:05+00:00",
-    "source_id": "nvidia-blog",
-    "source_name": "NVIDIA Blog",
-    "extraction_method": "trafilatura",
-    "body": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.\nBeing showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics.\nBringing Specialized Stroke Care Closer to Patients\nFor someone having a stroke, reaching specialized care quickly can make a lasting difference. Stroke care is a race against the clock, where every 10-minute delay in treatment adds roughly $10,000 in healthcare costs. Yet half of Americans live more than an hour from a hospital equipped to perform a thrombectomy, the procedure used to remove the blood clot causing the most severe strokes. A stroke is just one example of a time-sensitive condition where specialized care isn\u2019t always within reach.\nAnnounced today, NVIDIA is collaborating with Advanced Research Projects Agency for Health, (ARPA-H), to support its Autonomous Interventions and Robotics program, which develops robotic solutions that bring specialized interventions closer to patients.\nThe collaboration gives ARPA-H\u2019s teams access to NVIDIA Isaac for Healthcare, a set of tools to train and test robots before physical trials. The Newton physics engine and NVIDIA Isaac Lab framework provides GPU-accelerated, physics-based simulation frameworks that let developers train and evaluate robotic policies with reinforcement learning at scale.\nDesigning Better Medicines\nOpen models are helping scientists design potential new treatments for patients facing severe disease.\nNVIDIA CodonFM, a new open model available through NVIDIA BioNeMo, helps improve the genetic instructions that tell cells to produce the protein that gives them their targeting ability.\nIn early tests using CodonFM, modified immune cells made more of the targeting protein and killed the cells they were designed to attack.\nTherna Biosciences is using CodonFM \u2014 along with NVIDIA Nemotron, a family of open AI models \u2014 to design individualized RNA medicines for patients without treatment options. Its AI agent platform has identified promising treatment candidates for patients with a rare neurological disorder and a rare lung condition.\nAnsa Biotechnologies provides advanced technologies for DNA synthesis for therapeutic design, agriculture and vaccines. Through a collaboration with NVIDIA, Ansa synthesized challenging sequences designed by CodonFM which enabled the team to validate that AI-led designs can produce 2-4x as much protein as their natural counterparts.\nAI Agents Help Researchers Trace the Causes of Disease\nResearchers are developing AI agents to investigate questions about disease and direct lab experiments.\nVerily Health today announced it is developing the AI Research Assistant with NVIDIA Agent Toolkit to help scientists investigate the causes of disease and uncover insights that could advance personalized care. The assistant is part of Verily Pre , Verily\u2019s Governed Health Intelligence Platform, providing a Trusted Agentic Environment for biomedical research.\nWith the toolkit, agents can help investigate a researcher\u2019s questions about disease risk, identify genetic changes worth studying and gather supporting scientific evidence. Researchers can then review the findings and choose the next study.\nGovernance is built into Verily Pre and travels with the data, so an agent can only do what the researcher running it is authorized it to do, with all of its work reviewable. The OpenShell secure runtime will add a layer of protection, giving agents controlled access to the tools and data they need to conduct research tasks.\nConnecting Scientific Questions With Laboratory Instruments\nMoving from a scientific question to an experiment means translating research plans into instructions for laboratory instruments. Danaher, Medra and Tecan are using Nemotron and OpenShell to turn research plans into instructions for lab instruments.\nDanaher is developing a workflow in which Anthropic\u2019s Claude agent directs a Leica Microsystems microscope, uses its imaging capabilities, reviews the resulting images and selects what to examine next. Anthropic\u2019s Model Hardware Standard (MHS), now in research preview, is a shared specification for AI agents to safely operate physical devices such as scientific instruments and industrial equipment. Scientists can describe an experiment in natural language, and agents can sequence the steps across connected instruments.\nUsing MHS with OpenShell, laboratories can deploy agents in isolated sandboxes, set and enforce permissions for access to research data and tools, and keep an auditable record of agent activity.\nMedra\u2019s AI Experimentalist agent interprets its own experimental data, considers why an experiment failed and chooses what to try next, executing each run with Physical AI in MedraLab 001, the largest 24/7 autonomous lab in the United States. In early results, the agent adjusted conditions after a failed PCR run \u2014 a technique that copies DNA so scientists can study genes \u2014 and raised the success rate from 34% to 78% in one iteration. The agent also directed three consecutive runs of an automated bacterial gene-editing experiment using CRISPR, each exceeding a predefined measure of editing performance.\nTecan has demonstrated AI agents directing its Fluent laboratory automation platform. The team also used OpenShell to track and control agentic activities over the network.\nBuilding Toward Round-the-Clock Robotic Research\nRobotics labs are pursuing more efficient testing, which means faster results and more iteration.\nXaira is developing robots that move samples between lab instruments to support drug discovery. Using camera images, a fine-tuned [NVIDIA Cosmos](https://www.nvidia.com/en-us/ai/cosmos/) open world model helps the robots check whether a sample plate has been picked up or an instrument drawer has opened before proceeding. These checks are designed to catch handling errors and support reliable, round-the-clock experimentation.\nLila Sciences is connecting scientific AI with robotic labs through Iris, its scientific agent, which links experimental planning with automated equipment and uses results to guide further research. NVIDIA Cosmos and Isaac technologies support robotic perception and handling, while simulation helps develop and test robotic systems before physical deployment.\nLivestream the NVIDIA GTC Washington, D.C., [spotlight sessions](https://www.nvidia.com/gtc/dc/spotlight-sessions/) from NVIDIA leaders and [explore sessions](https://www.nvidia.com/gtc/dc/session-catalog/?).",
-    "topic": "research",
-    "tags": [
-      "release",
-      "models",
-      "agents",
-      "safety",
-      "benchmark",
-      "research"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
