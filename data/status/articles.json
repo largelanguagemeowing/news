@@ -1,5 +1,66 @@
 [
   {
+    "article_id": 1682281,
+    "title": "Quoting Ben Collins",
+    "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+    "published_at": "2027-01-01T01:39:12+00:00",
+    "fetched_at": "2027-01-01T02:29:38+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<blockquote cite=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\"><p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. </p>\n<p>A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\">Ben Collins</a></p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ben-collins\">ben-collins</a></p>",
+    "topic": "opinion",
+    "tags": [
+      "opinion"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1682282,
+    "title": "unkernel",
+    "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "published_at": "2026-12-31T23:47:39+00:00",
+    "fetched_at": "2027-01-01T02:29:38+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p><strong><a href=\"https://github.com/pithings/unkernel\">unkernel</a></strong></p>\nunkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from <a href=\"https://github.com/pi0\">Pooya Parsa</a>, who has serious open source credentials as maintainer/creator of <a href=\"https://nitro.build/\">Nitro</a>, <a href=\"https://h3.dev/\">H3</a>, and <a href=\"https://github.com/unjs\">UnJS</a>.</p>\n<p>I've previously experimented with <a href=\"\">v86</a> for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.</p>\n<p>The project launched <a href=\"https://x.com/_pi0_/status/2122108016845566358\">in November</a> but is already attracting a flurry of activity.</p>\n<p>It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.</p>\n<p><a href=\"https://github.com/NJannasch/unkernel-rs\">unkernel-rs</a> offers a Rust and Python package for running Linux 7.x micro-VMs, using <a href=\"https://wasmtime.dev\">Wasmtime</a> as the WebAssembly engine.</p>\n<p>Here's a <code>uv</code> one-liner to try that out:</p>\n<pre><code>uv run --with unkernel-rs python -c '\nimport unkernel_rs\nprint(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)'\n</code></pre>\n<p>I get this output:</p>\n<p><code>Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux</code></p>\n<p>I came across unkernel while digging into <a href=\"https://github.com/southpolesteve/computerplease\">computerplease</a> by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/javascript\">javascript</a>, <a href=\"https://simonwillison.net/tags/linux\">linux</a>, <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/sandboxing\">sandboxing</a>, <a href=\"https://simonwillison.net/tags/rust\">rust</a>, <a href=\"https://simonwillison.net/tags/cloudflare\">cloudflare</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/uv\">uv</a></p>",
+    "topic": "product",
+    "tags": [
+      "product",
+      "release",
+      "open-source",
+      "infrastructure",
+      "coding"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
+    "article_id": 1682283,
+    "title": "Grok 5 and River-1-Base",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "published_at": "2026-12-31T23:33:36+00:00",
+    "fetched_at": "2027-01-01T02:29:38+00:00",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "extraction_method": "rss",
+    "body": "<p>It's the last day of 2026 and two separate labs are rushing out one last model.</p>\n<p>SpaceX Super Intelligence (they embraced the <a href=\"https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/\">\"SI\" embarrassment</a> by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service <a href=\"https://spacexsi.com/legal/terms-of-service/previous-2026-10-12\">on October 12th</a>) just <a href=\"https://spacexsi.com/news/grok-5\">announced Grok 5</a>.</p>\n<p>Their internal benchmarks rank it highly:</p>\n<blockquote>\n<p>On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.</p>\n</blockquote>\n<p>Artificial Analysis <a href=\"https://artificialanalysis.ai/articles/grok-5\">score it equal to Gemini 4 Neon</a>, just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7.</p>\n<p>The SpaceXSI announcement has more details than we usually get from a closed frontier lab:</p>\n<blockquote>\n<p>Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]</p>\n<p>Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]</p>\n</blockquote>\n<p>They even talked about their power usage during training:</p>\n<blockquote>\n<p>We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5\u2019s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.</p>\n</blockquote>\n<p>The model is currently in a closed beta, and I've not been able to access it myself.</p>\n<h4>And River-1-Base from a former-xAI co-founder</h4>\n<p>In related news, also releasing today is <a href=\"https://river.ai/river-1-base\">River-1-Base</a> from newcomer River. River's CEO and co-founder is <a href=\"https://twitter.com/ibab\">Igor Babuschkin</a>, who previously co-founded xAI.</p>\n<p>River-1-Base <a href=\"https://twitter.com/river_ai_inc/status/2138699333369495631\">is a</a> \"2.66T-parameter open-weight model (52.8B active, 1M context)\":</p>\n<blockquote>\n<p>Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]</p>\n<p>the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)</p>\n</blockquote>\n<p>2.66T parameters works out as <a href=\"https://huggingface.co/riverai-org/River-1-Base\">5.32 TB</a> on Hugging Face, where it's released under <a href=\"https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE\">an open weight license</a> that requires that any downstream model clearly carry \u201cRiver\u201d in its name.</p>\n<p>I haven't tried River-1 yet either - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.</p>\n<p>It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.</p>\n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/training-data\">training-data</a>, <a href=\"https://simonwillison.net/tags/grok\">grok</a>, <a href=\"https://simonwillison.net/tags/llm-release\">llm-release</a>, <a href=\"https://simonwillison.net/tags/xai\">xai</a></p>",
+    "topic": "research",
+    "tags": [
+      "research",
+      "release",
+      "models",
+      "benchmark",
+      "infrastructure",
+      "coding",
+      "hardware"
+    ],
+    "dearrow_thumbnail_url": "",
+    "available": true
+  },
+  {
     "article_id": 1677737,
     "title": "Why Search Breaks When an Agent Writes the Query",
     "url": "https://www.youtube.com/shorts/IVWK9njNV7o",
@@ -10955,74 +11016,6 @@
       "agents",
       "benchmark",
       "research"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1430849,
-    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-    "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-    "published_at": "2026-12-01T10:00:52+00:00",
-    "fetched_at": "2026-12-01T14:36:05+00:00",
-    "source_id": "nvidia-blog",
-    "source_name": "NVIDIA Blog",
-    "extraction_method": "trafilatura",
-    "body": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.\nNVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware.\nAerial Sense includes software, developer tools, datasets and sample applications to help developers build and evaluate sensing services. Using AI techniques including Neural MTI, which helps with detecting and tracking moving targets, NVIDIA estimates up to 1.4x better detection accuracy than non-accelerated methods that combine sensing and communications.\nThe question becomes whether networks can provide these sensing capabilities while continuing to carry communications traffic.\n[Booz Allen](https://www.linkedin.com/pulse/advanced-wireless-mission-critical-connectivity-booz-allen-hamilton-kyrle/?trackingId=yTjfsVY0R9qcxqos%2FkvK0w%3D%3D) is piloting shared AI-RAN \u2014 AI-powered radio access network \u2014 infrastructure across 10 government field sites, including in three security exercises, to pilot running 5G, sensing and accelerated processing on one platform.\n[DeepSig ](https://www.deepsig.ai/real-time-ai-and-sensing-into-the-ran-with-open-dapps/)is developing open dApps for the OCUDU Initiative that bring real-time sensing into radio networks. [Unikie](https://www.unikie.com/stories/real-time-jamming-detection-to-nvidia-ai-ran-platform/) is developing an application to detect jamming on Nokia and NVIDIA-powered AI-RAN.\n[WNC](https://www.wnc.com.tw/en/news/wnc-32t32r-massive-mimo-o-ru-nvidia-aerial-6g/detail) is contributing radio hardware for antenna-level sensing, giving developers a path to process raw radio samples with NVIDIA accelerated computing. [VIAVI](https://blog.viavisolutions.com/2026/12/01/viavi-validates-nvidia-aerial-sense-the-digital-twin/) provides solutions to test designs built on Aerial Sense from device to digital twin, including repeatable channel emulation, realistic device and traffic load, and city-scale network simulation.\nTurning Connected Cameras and Robots Into Operational Insight\nAt AEG Dignity Health Sports Park, home of Major League Soccer\u2019s LA Galaxy, physical AI is helping manage parking in a pilot deployment.\nT-Mobile provides the service, [Nokia](https://www.nokia.com/newsroom/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile/) integrates its 5G anyRAN software and Vaidio\u2019s vision application runs on the [NVIDIA Aerial RAN Computer](https://www.nvidia.com/en-us/industries/telecommunications/ai-ran/arc-family/). Vehicle counts, occupancy information and heatmaps help teams direct fans to open parking spaces and identify blocked emergency lanes or wrong-way vehicles.\nThe venue architecture includes Dell computing systems and NVIDIA RTX PRO GPUs, the NVIDIA Metropolis Blueprint for video search and summarization and NVIDIA Cosmos open world models.\n[Serve Robotics](https://www.serverobotics.com/blog/beyond-code-why-every-robot-needs-a-backstory/) has deployed connected robots for interactive fan experiences on the same platform. NVIDIA Cosmos open world models and Nemotron speech models running on the NVIDIA Aerial RAN Computer at the network edge help them converse with fans nearly 2x faster than running the models in the cloud.\nWireless startup [Highway 9 Networks](https://highway9.com/nvidia-gtc-dc-2026/) is piloting private 5G and edge AI at one of America\u2019s largest automotive manufacturing facilities. NVIDIA Cosmos models run alongside a CUDA-accelerated 5G stack on [NVIDIA Aerial RAN Computer](https://www.nvidia.com/en-us/industries/telecommunications/ai-ran/arc-family/), helping autonomous mobile robots reason about their surroundings and plan routes beyond predefined paths while conserving battery life and maintaining reliable connectivity.\nBuilding the Path From 5G to 6G\n[Northeastern University ](https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/)and NVIDIA are planning to build an AI-native 6G supercomputing testbed, Colosseum 2.0.\nThe facility will combine NVIDIA AI Aerial open source software, GB300 NVL72 clusters and Aerial RAN Computer systems for training, simulation and wireless emulation.\nResearchers could simulate the country\u2019s wireless network in a digital twin in under two minutes and validate new models on live networks in hours or days instead of months. Northeastern estimates the facility could serve up to 3,000 researchers in its first three years.\nDevelopers [can start building today](https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks) with NVIDIA Aerial Sense software, tools, datasets and sample applications.\n[spotlight sessions](https://www.nvidia.com/gtc/dc/spotlight-sessions/)from NVIDIA leaders and\n[explore sessions](https://www.nvidia.com/gtc/dc/session-catalog/?).",
-    "topic": "hardware",
-    "tags": [
-      "hardware",
-      "release",
-      "models",
-      "open-source",
-      "safety",
-      "benchmark",
-      "research"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1430850,
-    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-    "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-    "published_at": "2026-12-01T10:00:47+00:00",
-    "fetched_at": "2026-12-01T14:36:05+00:00",
-    "source_id": "nvidia-blog",
-    "source_name": "NVIDIA Blog",
-    "extraction_method": "trafilatura",
-    "body": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.\nNVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and orbital environments.\nIt includes agent skills and tools, accelerated libraries like NVIDIA cuGeo and cuRF for geospatial and radar processing, a reference design and model-tuning tools to adapt foundation models to specialized geospatial AI tasks.\nAWS is exploring deployment options for GeoNeMo across its cloud technologies. Esri is co-engineering accelerated geospatial and GeoAI systems with NVIDIA, while Cesium, Leidos, MITRE, NCSA and Planet Labs PBC are exploring NVIDIA GPU-accelerated satellite data workflows with agents built using GeoNeMo.\nTogether, these efforts could help developers build services for environmental monitoring, infrastructure planning and disaster response.\n\u201cPhysical AI is only as trustworthy as the data behind it,\u201d said Roland Barcia, director of worldwide specialist solution architects at AWS. \u201cSpatial Data Management on AWS gives organizations one governed foundation for their spatial and geospatial data, with lineage, provenance and access controls built in \u2014 and pairing it with NVIDIA GeoNeMo lets customers turn that trusted data into geospatial intelligence, using the scale of NVIDIA accelerated computing on AWS.\u201d\n\u201cAI is transforming industries and reshaping our world,\u201d said Jim McKinney, chief technology officer of Esri. \u201cWith NVIDIA GeoNeMo, we see an opportunity to bring geospatial data and analysis \u2014 the foundation of geographic information systems \u2014 to AI models, giving them powerful geospatial reasoning capabilities to help address some of the world\u2019s most pressing challenges.\u201d\n\u201cGeoNeMo will accelerate the use of agentic and GPU-accelerated 3D geospatial data pipelines, from collection to dissemination,\u201d said Patrick Cozzi, chief platform officer at Bentley Systems and founder of Cesium. \u201cGeoNeMo extends the 3D geospatial ecosystem, complementing visualization and simulation of OpenUSD and 3D Tiles content in Cesium for NVIDIA Omniverse libraries and deterministic optimized stages in Cesium ion\u2019s Composable 3D tiling pipelines.\u201d\n\u201cMITRE is incredibly excited to extend our collaboration with NVIDIA on GeoNeMo,\u201d said Alex Philp, director of industry engagement at MITRE. \u201cMITRE has been working closely with NVIDIA for many years on geospatial intelligence involving modeling, simulation and visualization. Advancing acceleration, using NVIDIA spatial libraries and accessing edge computing allows us to provide our sponsors with advanced capabilities.\u201d\nResearchers from the Geospatial Data Science Lab at the University of Wisconsin\u2013Madison, the Wildfire Interdisciplinary Research Center at San Jos\u00e9 State University and University of Florida are also exploring how GeoNeMo can support wildfire prediction and simulation, disaster risk assessment and response as well as geospatial research.\nSpace Computing Ecosystem Expands\nAn expanding ecosystem of space companies, researchers and startups are building the next generation of orbital services and remote-sensing capabilities with NVIDIA technologies.\nLoft Orbital and Aethero are among others using the [NVIDIA Jetson](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/) edge platform to support space computing for work spanning hyperspectral monitoring, imagery analysis and wildfire observation.\nNVIDIA is working alongside nonprofits [Clay](http://renaissancephilanthropy.org/insights/clay-new-model-renaissance-philanthropy-nvidia-aws), [Overture Maps Foundation](https://overturemaps.org/announcements/2026/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit) and Taylor Geospatial to expand open geospatial science, from training Earth observation open models to providing global map data and accelerating mapping research.\nMembers of the [NVIDIA Inception](https://www.nvidia.com/en-us/startups/) program for startups, including Array Labs, Atomic Maps, FireScore.Ai, Globeholder AI, Legend AI, SAND and Wherobots, are also exploring GeoNeMo for geospatial agents, Earth observation and location-based services.\nLivestream the NVIDIA GTC Washington, D.C., [spotlight sessions](https://www.nvidia.com/gtc/dc/spotlight-sessions/) from NVIDIA leaders and [explore sessions](https://www.nvidia.com/gtc/dc/session-catalog/?).",
-    "topic": "tutorials",
-    "tags": [
-      "tutorials",
-      "models",
-      "api",
-      "agents",
-      "safety",
-      "benchmark",
-      "research"
-    ],
-    "dearrow_thumbnail_url": "",
-    "available": true
-  },
-  {
-    "article_id": 1430851,
-    "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-    "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-    "published_at": "2026-12-01T10:00:31+00:00",
-    "fetched_at": "2026-12-01T14:36:05+00:00",
-    "source_id": "nvidia-blog",
-    "source_name": "NVIDIA Blog",
-    "extraction_method": "trafilatura",
-    "body": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth.\nTo accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new [NVIDIA CUDA-X](https://www.nvidia.com/en-us/technologies/cuda-x/) library for simulating how plasma responds to magnetic fields and radiation. It\u2019s being developed with Pacific Fusion, Inertia Enterprises, Lawrence Livermore National Laboratory, Savannah River National Laboratory and Princeton Plasma Physics Laboratory.\nThe work is part of NVIDIA\u2019s contribution to the U.S. Department of Energy\u2019s Genesis Mission, bringing computing technology and engineering expertise to America\u2019s universities, national laboratories and industry. It builds on NVIDIA\u2019s [$1 billion commitment](https://nvidianews.nvidia.com/news/nvidia-commits-1-billion-to-advance-us-science-over-the-next-five-years) to U.S. science over five years.\n\u201cFusion demands that scientists understand and control matter at some of the most extreme temperatures and pressures on Earth,\u201d said Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA. \u201cWith cuPlasma, we\u2019re bringing accelerated computing to that work, accelerating science and the arrival of fusion energy.\u201d\n\u201cTurning fusion research into a practical energy source requires a deeper understanding of the physics across the fuel cycle,\u201d said Roderick Jackson, associate laboratory director for science, energy and innovation at Savannah River National Laboratory. \u201cThrough the Genesis Mission, our work with NVIDIA will help researchers connect complex simulations and evaluate the systems needed to fuel future fusion power plants.\u201d\n\u201cFusion ignition opened a new chapter in science, with fundamental questions still to be answered about how laser energy interacts with matter and how plasmas behave under extreme conditions,\u201d said Kim Budil, director of Lawrence Livermore National Laboratory. \u201cOur work with NVIDIA supports the spirit of the Genesis Mission by accelerating the calculations that help us investigate that physics and design the next generation of fusion experiments.\u201d\nAccelerating the Physics of Fusion\nFusion releases energy by transforming hydrogen into helium \u2014 the process that powers the sun. Reproducing it on Earth requires extraordinary heat and pressure, and often magnetic fields that confine hot plasma.\nSimulations help scientists understand fusion conditions and refine experimental designs before putting them to the test. cuPlasma accelerates calculations of how plasma interacts with magnetic fields and radiation, delivering up to 60x speedups in 2D simulations on a single GPU.\ncuPlasma reduced compute time for a 3D plasma simulation spanning more than 2.2 billion computational cells from four months to just over four days \u2014 a 30x speedup using 60 NVIDIA Rubin GPUs compared with 60 CPU-based systems. It scales across multiple GPUs and computing nodes with up to 95% efficiency.\nPacific Fusion, which is developing a pulser-driven fusion system, is working with NVIDIA on accelerated software for fusion target simulations. The [NVIDIA cuPhoton](https://www.nvidia.com/en-us/high-performance-computing/ai-for-science/cuphoton/) and Omiverse has already turned Pacific Fusion\u2019s simulation data into detailed 3D visualizations using NVIDIA cuPhoton and [Omniverse](https://www.nvidia.com/en-us/omniverse/) libraries.\nNVIDIA is also working on laser propagation calculations with Lawrence Livermore National Laboratory for the National Ignition Facility (NIF). Significant speedup would enable higher resolution simulations with more physics for more precise laser pulse shapes on the NIF and greater capacity to narrow in on new laser driver designs.\nNVIDIA is also working with Princeton Plasma Physics Laboratory to understand instabilities that can disrupt fusion reactions, and Savannah River National Laboratory to model the interacting physics of the fusion fuel cycle through its Fuel Cycle FIRE effort.\nSupporting Scientific Discovery Through Genesis\ncuPlasma is one part of NVIDIA\u2019s broader work to bring fusion energy closer. Through the Genesis Mission, NVIDIA is also helping researchers study plasma behavior and build digital twins of fusion machines.\nThrough Genesis Phase I, more than 160 Genesis Phase I projects use NVIDIA technology, and 120 have received NVIDIA support for projects spanning fusion, materials, critical minerals and fundamental physics.\nAt the MIT Plasma Science and Fusion Center, NVIDIA is supporting [CATALYST](https://www.psfc.mit.edu/resources/news/genesis-catalyst-fusion-modeling/), contributing to the MIT-led goal of accelerating the open source extended plasma MHD simulator M3D-C1 while retaining its high fidelity.\nPrinceton Plasma Physics Laboratory, using cuPhoton to accelerate plasma instability predictions and connect plasma simulation with experimental research. Researchers have completed their first simulations using the open source M3D-C1 plasma simulator on STELLAR-SI, a computing cluster that combines AI, high-performance computing and experimental data to advance fusion research.\nThrough Genesis Phase II, NVIDIA is participating in a Commonwealth Fusion Systems (CFS)-led collaboration developing a digital twin of SPARC, its demonstration fusion machine, alongside four national laboratories and industry partners.\nCFS already uses Omniverse-based control-room simulation and operator training for dry-run operations. The broader collaboration will combine fusion data, models and visualization pipelines to help researchers plan experiments and accelerate decisions between plasma pulses.\nLivestream the NVIDIA GTC Washington, D.C., [spotlight sessions](https://www.nvidia.com/gtc/dc/spotlight-sessions/) from NVIDIA leaders and[ explore sessions](https://www.nvidia.com/gtc/dc/session-catalog/?).\nSee[ notice](https://www.nvidia.com/en-eu/about-nvidia/terms-of-service/) regarding software product information.",
-    "topic": "research",
-    "tags": [
-      "release",
-      "models",
-      "open-source",
-      "benchmark",
-      "research",
-      "infrastructure"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
