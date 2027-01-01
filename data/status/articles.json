@@ -7,18 +7,18 @@
     "fetched_at": "2027-01-01T10:07:02+00:00",
     "source_id": "ai-engineer",
     "source_name": "AI Engineer",
-    "extraction_method": "rss",
-    "body": "@ScottTolinski of @syntaxfm explains why getting more done can leave you exhausted.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/6zJIyE-Wy_8",
+    "extraction_method": "youtube",
+    "body": "@ScottTolinski of @syntaxfm explains why getting more done can leave you exhausted.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/6zJIyE-Wy_8\n\nvideo: https://www.youtube.com/embed/kjpMxTT3ec0",
     "topic": "ai-models",
     "tags": [
       "ai-models",
       "agents",
+      "video",
       "coding",
-      "events",
-      "video"
+      "events"
     ],
     "dearrow_thumbnail_url": "",
-    "available": true
+    "available": false
   },
   {
     "article_id": 1682281,
@@ -28,11 +28,15 @@
     "fetched_at": "2027-01-01T02:29:38+00:00",
     "source_id": "simon-willison",
     "source_name": "Simon Willison",
-    "extraction_method": "rss",
-    "body": "<blockquote cite=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\"><p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. </p>\n<p>A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\">Ben Collins</a></p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ben-collins\">ben-collins</a></p>",
+    "extraction_method": "trafilatura",
+    "body": "1st January 2027\nThe best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day.\nA lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally.\nRecent articles\n- [Grok 5 and River-1-Base](/2026/Dec/31/grok-5-river-1/) - 31st December 2026\n- [Datasette video advent calendar retrospective](/2026/Dec/29/advent-calendar-retrospective/) - 29th December 2026\n- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](/2026/Dec/21/claude-5-6/) - 21st December 2026\n- [GPT-6.3 Astra is a beast at video creation and 3D modeling](/2026/Dec/13/astra-is-a-beast/) - 13th December 2026",
     "topic": "opinion",
     "tags": [
-      "opinion"
+      "models",
+      "video",
+      "coding",
+      "opinion",
+      "tools"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -45,13 +49,15 @@
     "fetched_at": "2027-01-01T02:29:38+00:00",
     "source_id": "simon-willison",
     "source_name": "Simon Willison",
-    "extraction_method": "rss",
-    "body": "<p><strong><a href=\"https://github.com/pithings/unkernel\">unkernel</a></strong></p>\nunkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from <a href=\"https://github.com/pi0\">Pooya Parsa</a>, who has serious open source credentials as maintainer/creator of <a href=\"https://nitro.build/\">Nitro</a>, <a href=\"https://h3.dev/\">H3</a>, and <a href=\"https://github.com/unjs\">UnJS</a>.</p>\n<p>I've previously experimented with <a href=\"\">v86</a> for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.</p>\n<p>The project launched <a href=\"https://x.com/_pi0_/status/2122108016845566358\">in November</a> but is already attracting a flurry of activity.</p>\n<p>It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.</p>\n<p><a href=\"https://github.com/NJannasch/unkernel-rs\">unkernel-rs</a> offers a Rust and Python package for running Linux 7.x micro-VMs, using <a href=\"https://wasmtime.dev\">Wasmtime</a> as the WebAssembly engine.</p>\n<p>Here's a <code>uv</code> one-liner to try that out:</p>\n<pre><code>uv run --with unkernel-rs python -c '\nimport unkernel_rs\nprint(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)'\n</code></pre>\n<p>I get this output:</p>\n<p><code>Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux</code></p>\n<p>I came across unkernel while digging into <a href=\"https://github.com/southpolesteve/computerplease\">computerplease</a> by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/javascript\">javascript</a>, <a href=\"https://simonwillison.net/tags/linux\">linux</a>, <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/sandboxing\">sandboxing</a>, <a href=\"https://simonwillison.net/tags/rust\">rust</a>, <a href=\"https://simonwillison.net/tags/cloudflare\">cloudflare</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/uv\">uv</a></p>",
-    "topic": "product",
+    "extraction_method": "trafilatura",
+    "body": "31st December 2026 - Link Blog\n[unkernel](https://github.com/pithings/unkernel). unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from [Pooya Parsa](https://github.com/pi0), who has serious open source credentials as maintainer/creator of [Nitro](https://nitro.build/), [H3](https://h3.dev/), and [UnJS](https://github.com/unjs).\nI've previously experimented with [v86] for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.\nThe project launched [in November](https://x.com/_pi0_/status/2122108016845566358) but is already attracting a flurry of activity.\nIt works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.\n[unkernel-rs](https://github.com/NJannasch/unkernel-rs) offers a Rust and Python package for running Linux 7.x micro-VMs, using [Wasmtime](https://wasmtime.dev) as the WebAssembly engine.\nHere's a uv one-liner to try that out:\nuv run --with unkernel-rs python -c '\nimport unkernel_rs\nprint(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)'\nI get this output:\nLinux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux\nI came across unkernel while digging into [computerplease](https://github.com/southpolesteve/computerplease) by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects.\nRecent articles\n- [Grok 5 and River-1-Base](/2026/Dec/31/grok-5-river-1/) - 31st December 2026\n- [Datasette video advent calendar retrospective](/2026/Dec/29/advent-calendar-retrospective/) - 29th December 2026\n- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](/2026/Dec/21/claude-5-6/) - 21st December 2026\n- [GPT-6.3 Astra is a beast at video creation and 3D modeling](/2026/Dec/13/astra-is-a-beast/) - 13th December 2026",
+    "topic": "tools",
     "tags": [
-      "product",
+      "tools",
       "release",
+      "models",
       "open-source",
+      "video",
       "infrastructure",
       "coding"
     ],
@@ -66,17 +72,17 @@
     "fetched_at": "2027-01-01T02:29:38+00:00",
     "source_id": "simon-willison",
     "source_name": "Simon Willison",
-    "extraction_method": "rss",
-    "body": "<p>It's the last day of 2026 and two separate labs are rushing out one last model.</p>\n<p>SpaceX Super Intelligence (they embraced the <a href=\"https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/\">\"SI\" embarrassment</a> by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service <a href=\"https://spacexsi.com/legal/terms-of-service/previous-2026-10-12\">on October 12th</a>) just <a href=\"https://spacexsi.com/news/grok-5\">announced Grok 5</a>.</p>\n<p>Their internal benchmarks rank it highly:</p>\n<blockquote>\n<p>On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.</p>\n</blockquote>\n<p>Artificial Analysis <a href=\"https://artificialanalysis.ai/articles/grok-5\">score it equal to Gemini 4 Neon</a>, just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7.</p>\n<p>The SpaceXSI announcement has more details than we usually get from a closed frontier lab:</p>\n<blockquote>\n<p>Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]</p>\n<p>Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]</p>\n</blockquote>\n<p>They even talked about their power usage during training:</p>\n<blockquote>\n<p>We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5\u2019s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.</p>\n</blockquote>\n<p>The model is currently in a closed beta, and I've not been able to access it myself.</p>\n<h4>And River-1-Base from a former-xAI co-founder</h4>\n<p>In related news, also releasing today is <a href=\"https://river.ai/river-1-base\">River-1-Base</a> from newcomer River. River's CEO and co-founder is <a href=\"https://twitter.com/ibab\">Igor Babuschkin</a>, who previously co-founded xAI.</p>\n<p>River-1-Base <a href=\"https://twitter.com/river_ai_inc/status/2138699333369495631\">is a</a> \"2.66T-parameter open-weight model (52.8B active, 1M context)\":</p>\n<blockquote>\n<p>Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]</p>\n<p>the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)</p>\n</blockquote>\n<p>2.66T parameters works out as <a href=\"https://huggingface.co/riverai-org/River-1-Base\">5.32 TB</a> on Hugging Face, where it's released under <a href=\"https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE\">an open weight license</a> that requires that any downstream model clearly carry \u201cRiver\u201d in its name.</p>\n<p>I haven't tried River-1 yet either - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.</p>\n<p>It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.</p>\n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/training-data\">training-data</a>, <a href=\"https://simonwillison.net/tags/grok\">grok</a>, <a href=\"https://simonwillison.net/tags/llm-release\">llm-release</a>, <a href=\"https://simonwillison.net/tags/xai\">xai</a></p>",
+    "extraction_method": "trafilatura",
+    "body": "Grok 5 and River-1-Base\n31st December 2026\nIt\u2019s the last day of 2026 and two separate labs are rushing out one last model.\nSpaceX Super Intelligence (they embraced the [\u201cSI\u201d embarrassment](https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/) by renaming from SpaceXSI earlier this year\u2014the name switched in their Terms of Service [on October 12th](https://spacexsi.com/legal/terms-of-service/previous-2026-10-12)) just [announced Grok 5](https://spacexsi.com/news/grok-5).\nTheir internal benchmarks rank it highly:\nOn real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.\nArtificial Analysis [score it equal to Gemini 4 Neon](https://artificialanalysis.ai/articles/grok-5), just behind OpenAI and Anthropic\u2019s best models. Their score of 60 is 25 points higher than SpaceX\u2019s previous strongest model, Grok 4.7.\nThe SpaceXSI announcement has more details than we usually get from a closed frontier lab:\nGrok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]\nGrok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]\nThey even talked about their power usage during training:\nWe also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5\u2019s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.\nI got access to the Grok-5 beta in Grok Build. Here\u2019s [a transcript for Generate an SVG of a pelican riding a bicycle](https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F7ced94037555476a3e8cdf778839dced#assistant).\nAnd River-1-Base from a former-xAI co-founder\nIn related news, also releasing today is [River-1-Base](https://river.ai/river-1-base) from newcomer River. River\u2019s CEO and co-founder is [Igor Babuschkin](https://twitter.com/ibab), who previously co-founded xAI.\nRiver-1-Base [is a](https://twitter.com/river_ai_inc/status/2138699333369495631) \u201c2.66T-parameter open-weight model (52.8B active, 1M context)\u201d:\nBuilt end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]\nthe entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)\n2.66T parameters works out as [5.32 TB](https://huggingface.co/riverai-org/River-1-Base) on Hugging Face, where it\u2019s released under [an open weight license](https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE) that requires that any downstream model clearly carry \u201cRiver\u201d in its name.\nI haven\u2019t tried River-1 yet either\u2014I\u2019m waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.\nIt\u2019s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.\nMore recent articles\n- [Datasette video advent calendar retrospective](/2026/Dec/29/advent-calendar-retrospective/) - 29th December 2026\n- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](/2026/Dec/21/claude-5-6/) - 21st December 2026\n- [GPT-6.3 Astra is a beast at video creation and 3D modeling](/2026/Dec/13/astra-is-a-beast/) - 13th December 2026\n- [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](/2026/Dec/9/dbshare-town/) - 9th December 2026",
     "topic": "research",
     "tags": [
       "research",
       "release",
       "models",
+      "open-source",
       "benchmark",
-      "infrastructure",
-      "coding",
-      "hardware"
+      "video",
+      "infrastructure"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -89,18 +95,18 @@
     "fetched_at": "2026-12-31T16:01:18+00:00",
     "source_id": "ai-engineer",
     "source_name": "AI Engineer",
-    "extraction_method": "rss",
-    "body": "Jeffrey Pinner of Exa compares short @Google queries with the constraints agents pack into a single search.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/4P4T9fvAsmA",
+    "extraction_method": "youtube",
+    "body": "Jeffrey Pinner of Exa compares short @Google queries with the constraints agents pack into a single search.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/4P4T9fvAsmA\n\nvideo: https://www.youtube.com/embed/IVWK9njNV7o",
     "topic": "ai-models",
     "tags": [
       "ai-models",
       "agents",
+      "video",
       "coding",
-      "events",
-      "video"
+      "events"
     ],
     "dearrow_thumbnail_url": "",
-    "available": true
+    "available": false
   },
   {
     "article_id": 1677677,
@@ -110,15 +116,16 @@
     "fetched_at": "2026-12-31T16:01:18+00:00",
     "source_id": "matt-wolfe",
     "source_name": "Matt Wolfe",
-    "extraction_method": "rss",
-    "body": "Sharing the latest news and advancements in AI\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\nhttps://x.com/mreflow\nhttps://instagram.com/mr.eflow\nhttps://www.twitch.tv/mreflow\nhttps://www.linkedin.com/in/matt-wolfe-30841712/\nhttps://www.facebook.com/mattrwolfe\nhttps://www.tiktok.com/@mattrwolfe\nhttps://www.threads.net/@mr.eflow\n\n\nLet\u2019s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+    "extraction_method": "youtube",
+    "body": "Sharing the latest news and advancements in AI\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\nhttps://x.com/mreflow\nhttps://instagram.com/mr.eflow\nhttps://www.twitch.tv/mreflow\nhttps://www.linkedin.com/in/matt-wolfe-30841712/\nhttps://www.facebook.com/mattrwolfe\nhttps://www.tiktok.com/@mattrwolfe\nhttps://www.threads.net/@mr.eflow\n\n\nLet\u2019s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence\n\nauthor: Matt Wolfe\n\nvideo: https://www.youtube.com/embed/rv4Y7M4uGGs",
     "topic": "media",
     "tags": [
+      "video",
+      "coding",
       "enterprise",
       "media",
       "news",
-      "tools",
-      "video"
+      "tools"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -131,19 +138,19 @@
     "fetched_at": "2026-12-31T16:01:18+00:00",
     "source_id": "ai-engineer",
     "source_name": "AI Engineer",
-    "extraction_method": "rss",
-    "body": "Owen Kephart of Vercel walks through the loop that turns a model response into a tool call.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/8ySD9XA19_Y",
+    "extraction_method": "youtube",
+    "body": "Owen Kephart of Vercel walks through the loop that turns a model response into a tool call.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/8ySD9XA19_Y\n\nvideo: https://www.youtube.com/embed/ziDmifk9XRc",
     "topic": "tools",
     "tags": [
       "models",
       "agents",
+      "video",
       "coding",
       "events",
-      "tools",
-      "video"
+      "tools"
     ],
     "dearrow_thumbnail_url": "",
-    "available": true
+    "available": false
   },
   {
     "article_id": 1677678,
@@ -153,14 +160,15 @@
     "fetched_at": "2026-12-31T16:01:18+00:00",
     "source_id": "matt-wolfe",
     "source_name": "Matt Wolfe",
-    "extraction_method": "rss",
-    "body": "AI News + Vibe Coding Games With Chat\n\nZombie Game: https://github.com/mreflow/deadfall-game\nWolf Simulator: https://github.com/mreflow/wolf-simulator",
+    "extraction_method": "youtube",
+    "body": "AI News + Vibe Coding Games With Chat\n\nZombie Game: https://github.com/mreflow/deadfall-game\nWolf Simulator: https://github.com/mreflow/wolf-simulator\n\nauthor: Matt Wolfe\n\nvideo: https://www.youtube.com/embed/gUOe-SmydV8",
     "topic": "development",
     "tags": [
       "open-source",
+      "video",
+      "coding",
       "development",
-      "media",
-      "video"
+      "media"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
@@ -338,11 +346,16 @@
     "fetched_at": "2026-12-31T21:50:29+00:00",
     "source_id": "huggingface-blog",
     "source_name": "Hugging Face Blog",
-    "extraction_method": "rss",
-    "body": "",
+    "extraction_method": "trafilatura",
+    "body": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data\n\t\n[Update on GitHub](https://github.com/huggingface/blog/blob/main/agentic-resource-discovery.md)\nTL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data. Banyan, a discovery service built on both, covers over 125,000 public variables from publishers like the SEC, the World Bank, Eurostat, and the US Census. It describes data sources in OKF rather than copying the underlying tables, so agents can find the exact variable they need and fetch live numbers straight from the publisher. The same protocol works across public and private catalogs.\nTry it now: Point your MCP client at https://huggingface-banyan-search.hf.space/mcp to search the Hugging Face-hosted catalog. No API key required.\n\t\n\t\t\n\t\n\t\n\t\tARD reaches 1.0: From tools and skills to data\n\t\nBack in June, we [introduced Agentic Resource Discovery](https://huggingface.co/blog/agentic-resource-discovery-launch) alongside hf discover, giving agents a standard way to search for MCP servers, Agent Skills, and Spaces at runtime rather than hardcoding every capability in a config file or crowding thousands of tool descriptions into the context window.\nARD reaches 1.0, stabilizing the protocol around three core pieces:\n- One entry model with AI Catalog (ai-catalog.json). Every ARD entry\u2014and every search result\u2014is now a standard [AI Catalog](https://github.com/Agent-Card/ai-catalog) entry (/.well-known/ai-catalog.json), sharing publisher-bound urn:air identifiers, semantic multi-version resolution, and trustManifests for contributor identity, provenance, and compliance attestations.\n- Open vocabularies via JSON-LD (@context). Entries keep a compact default envelope while letting domains attach typed metadata\u2014such as okf:* fields for statistical tables and financial concepts\u2014that registries can index and filter on without changing the core specification.\n- Built-in federation with provenance. Registries expose a simple HTTP POST /search baseline and can federate queries across upstream services while preserving source attribution and keeping credentials scoped to each boundary.\nBecause ARD envelopes are keyed by media type, the exact same discovery layer that surfaces an MCP server or an Agent Skill can also surface a dataset. That's where OKF (the [Open Knowledge Format](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md)) comes in: if MCP describes tools and Skills describe instructions, OKF describes data\u2014what a variable measures, its units and caveats, where it comes from, and how to query it\u2014in plain Markdown and frontmatter that language models read naturally.\nTo put ARD 1.0 and OKF to work together, we're making Banyan, which was first published at banyan.neuralweb.dev available on Hugging Face, and federating Hugging Face's existing [Discover endpoint](https://huggingface-hf-discover.hf.space) with it so agents can search across tools, skills, and open data in one place.\n\t\n\t\t\n\t\n\t\n\t\tSee Banyan in action\n\t\nWith Banyan connected, ask your agent a question\u2014without giving it any SEC or World Bank connectors, custom prompts, or pre-configured API docs:\nDid Apple spend more on R&D in 2023 than the whole of Spain?\nUsing Banyan's search_datasets tool (backed by ARD 1.0 search), the agent looks up Apple's research and development expense, R&D expenditure as a share of GDP, and GDP in current US dollars. Instead of returning a scraped web page or a pre-chunked passage, Banyan returns the matching OKF data records\u2014concise variable cards paired with source-level access templates and caveats:\n---\ntype: Financial Statement Concept\ntitle: Research and Development Expense \u2014 SEC EDGAR\ndescription: Amount of expense for research and development. Includes cost for\n  computer software product to be sold, leased, or otherwise marketed...\nsource: ./_access.md\ntaxonomy: us-gaap\nconcept: ResearchAndDevelopmentExpense\nperiodType: duration\nunit: currency\nrepresentativeQueries:\n  - What is the total expense for research and development?\n  - Can you tell me the amount spent on research and development this period?\n---\nReports `us-gaap:ResearchAndDevelopmentExpense` (duration) per company, by fiscal period,\nfrom SEC XBRL filings:\n  GET https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:0>10}/us-gaap/{concept}.json\nCaveats (from sec-edgar/_access.md):\n- Zero-pad `cik` to 10 digits (`{cik:0>10}`) after resolving ticker via company_tickers.json.\n- Do not rely on `frame` (`CY<year>`) for non-calendar fiscal years; select `10-K` / `20-F`\n  filings (~350\u2013380 day duration) and read the fiscal year from `end[:4]`.\nWith the exact concept name, URL template, and filing caveats in hand\u2014plus the corresponding OKF cards for the World Bank's GB.XPD.RSDV.GD.ZS and NY.GDP.MKTP.CD indicators\u2014the agent calls the original publishers directly:\nGET https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/ResearchAndDevelopmentExpense.json\nGET https://api.worldbank.org/v2/country/ESP/indicator/GB.XPD.RSDV.GD.ZS;NY.GDP.MKTP.CD?format=json&source=2&date=2020:2023&per_page=1000\nAnd synthesizes the answer:\nApple's R&D expense for fiscal 2023 (year ended 2023-09-30) was $29.915B from its 10-K at the SEC. Spain's 2023 R&D expenditure was 1.49% of a $1,619B GDP\u2014about $24.2B\u2014from the World Bank WDI. So yes, by roughly $5.7B.\nNothing about the SEC or the World Bank had to be hardcoded into the agent.\n\t\n\t\t\n\t\n\t\n\t\tFaster, leaner, and a big win for smaller models\n\t\nBanyan is retrieval-augmented generation, except what gets retrieved is a description of a data source rather than a passage of text\u2014the agent still goes straight to the publisher for live numbers.\nEven frontier models that can hunt down public data with a shell and an internet connection routinely burn turns rediscovering unfamiliar schemas from scratch. On one of our test questions about sled-dog populations in Greenland, a frontier model went straight to Statistics Greenland, checked \"farm animals\", came up empty, and spent extra turns exploring before finding the table filed under \"tourism\". Handing the model the right OKF record skips that guesswork.\nFor smaller open-weight models, the effect is even more pronounced. Knowledge of which publisher holds which indicator, under what table code and API convention, no longer needs to sit inside model weights\u2014and adding new data sources requires zero retraining.\nAcross 18 multi-step public-data questions (five runs per model, 720 attempts per setup), giving agents live discovery cut average wall time by 65% (130.8s to 45.9s), agent context and output tokens by 56% (41.2k to 18.3k uncached + output tokens, and 83% fewer cumulative input tokens across turns), and average inference cost by 50% (4.30\u00a2 to 2.15\u00a2, including discovery inference)\u2014while matching or improving accuracy on every model tested.\n\t\n\t\t\n\t\n\t\n\t\tFiles on disk, CPU Spaces, and federated private data\n\t\nLooking at the OKF snippet above makes another finding easy to understand: at Banyan's current size, if you sync the [huggingface/banyan-okf](https://huggingface.co/buckets/huggingface/banyan-okf) bucket straight to disk and let a coding agent access the directory, it already works remarkably well. Because OKF records are plain, self-contained Markdown files, even simple file search gets agents to the right API fast.\nWrapping OKF in an ARD 1.0 service solves everything that breaks once you move past a single local directory:\n- Catalogs grow, and not every agent has a filesystem. Syncing hundreds of thousands of files to every machine turns into hosts.txt before DNS\u2014and assistants in browsers, mobile apps, or remote MCP clients can't grep a local disk at all.\n- Search can improve under the hood without touching the agent. ARD decouples clients from how a registry ranks entries. As a practical note on how [huggingface/banyan-search](https://huggingface.co/spaces/huggingface/banyan-search) is set up: the entire 125,000+ document index runs self-contained on a standard Hugging Face CPU Space, using [BAAI/bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5) over precomputed float16 vectors in memory to serve both the typed MCP tool and ARD POST /search\u2014no external API keys, and queries never leave the Space. Pairing vector recall with a small decision-model reranker, as [banyan.neuralweb.dev](https://banyan.neuralweb.dev) does, pushes retrieval precision higher still while speaking the exact same ARD 1.0 protocol.\n- Your private data + the world's open data. Inside an organization, even knowing a table exists can be access-controlled. You can generate OKF descriptions from your existing warehouse metadata catalog, host an internal ARD 1.0 endpoint behind your firewall that enforces per-caller permissions, and federate outbound queries to public registries like Banyan and Hugging Face Discover.\nYour private data stays in your warehouse, open data stays with its publishers, and agents navigate both through one interface.\n\t\n\t\t\n\t\n\t\n\t\tWhat's in Banyan today?\n\t\nWe're starting with over 125,000 variables spanning companies, countries, states, counties, industries, and ocean regions, described at the level of individual variables so an agent lands on the exact measure it needs rather than a top-level portal:\n| Source | Variables | Entities | Example variables | \n|---|---|---|---|\n| US Census | 48,299 | US states and counties | Educational attainment, health insurance coverage, disability type | \n| National statistics offices (Estonia, Slovenia, Philippines, Sweden, Singapore, \u2026) | 20,623 | Those countries | Gender pay gap by economic activity, resident marriages by cohort | \n| Census business statistics | 15,668 | US industries | Employees by industry, nonemployer establishments, firm closures | \n| Data Commons | 15,097 | Countries, US states and counties | Total population, median income, unemployment rate | \n| SEC EDGAR | 8,000+ | Public companies | Research and development expense, payments to acquire businesses | \n| Eurostat | 7,559 | European countries | Final energy consumption by sector, first residence permits, air freight | \n| NOAA ERDDAP (ocean) | 3,438 | Ocean regions | Chlorophyll concentration, fluorescence line height | \n| World Bank | 1,498 | Countries | GDP (current US$), R&D expenditure (% of GDP) | \n| UN SDG | 713 | Countries | Hazardous waste treated, HPV vaccination coverage | \n| Federal Reserve G.17 | 400 | US industries | Industrial production, capacity utilization | \n| US Treasury | 186 | United States | Average interest rates on Treasury securities, exchange rates | \n| Other sources | 4,218 | Various | Mineral commodity statistics (USGS), cognitive disability (CDC PLACES) | \n| Total | 125,000+ |  |  | \n\t\n\t\t\n\t\n\t\n\t\tGet started\n\t\n- Connect your agent over MCP. Add https://huggingface-banyan-search.hf.space/mcp as a remote Streamable HTTP server in your MCP client (no API key needed; [connection guide](https://huggingface-banyan-search.hf.space)). For federation and CLI workflows, query ARD 1.0 directly via hf discover or POST /search on [huggingface-banyan-search.hf.space](https://huggingface-banyan-search.hf.space) and [banyan.neuralweb.dev](https://banyan.neuralweb.dev).\n- Use the OKF corpus on disk. Browse or sync the raw OKF Markdown files from the [huggingface/banyan-okf](https://huggingface.co/buckets/huggingface/banyan-okf) bucket to hand straight to a local coding agent or build your own index.\n- Stand up or federate your own catalog. Grab the [Space implementation](https://huggingface.co/spaces/huggingface/banyan-search), generate OKF for your internal or domain-specific datasets, and federate with Banyan and [Hugging Face Discover](https://huggingface-hf-discover.hf.space).\n125,000 variables barely scratches the surface of the world's open data\u2014we'd love your help growing the collection and building new registries.\nLearn more: [ARD 1.0 Specification](https://agenticresourcediscovery.org) \u00b7",
     "topic": "agents",
     "tags": [
-      "agents"
+      "release",
+      "models",
+      "open-source",
+      "api",
+      "agents",
+      "benchmark"
     ],
     "dearrow_thumbnail_url": "",
     "available": true
