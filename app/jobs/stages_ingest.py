@@ -15,6 +15,8 @@ import re
 
 from app.config import SourceConfig
 from app.db import transaction
+from app.jobs import youtube_playlist
+from app.jobs.enrichment import get_youtube_video_id
 from app.incidents import IncidentSignal, sync_incident_open_or_update, sync_incident_resolve
 from app.logging_helpers import log_source_complete
 from app.models import CheckStatus, ExtractionMethod
@@ -51,6 +53,20 @@ def _repair_relative_urls(conn, sources: list[SourceConfig]) -> None:
         repaired += 1
     if repaired:
         logger.info("Repaired %d article(s) with relative URLs", repaired)
+
+
+def _known_youtube_published(conn: sqlite3.Connection, source_id: str) -> dict[str, str]:
+    rows = conn.execute(
+        "SELECT canonical_url, published_at FROM articles WHERE source_id = ?",
+        (source_id,),
+    ).fetchall()
+    known: dict[str, str] = {}
+    for row in rows:
+        video_id = get_youtube_video_id(row["canonical_url"] or "")
+        published_at = row["published_at"]
+        if video_id and published_at:
+            known[video_id] = published_at
+    return known
 
 
 def _should_skip_entry(entry_title: str, skip_patterns: list[str] | None) -> bool:
@@ -160,6 +176,20 @@ def ingest_stage(
                     feed_url,
                     source_timeout_seconds,
                 )
+                if youtube_playlist.is_playlist_url(feed_url):
+                    known_published = _known_youtube_published(conn, source.source_id)
+                    content = youtube_playlist.fetch_playlist_feed(
+                        feed_url,
+                        known_published=known_published,
+                        timeout_seconds=source_timeout_seconds,
+                    )
+                    logger.info(
+                        "Playlist feed fetched source=%s url=%s bytes=%d",
+                        source.source_id,
+                        feed_url,
+                        len(content),
+                    )
+                    return content, None, None, 200
                 response = requests.get(feed_url, timeout=source_timeout_seconds, headers=request_headers)
                 logger.info(
                     "Feed fetch response source=%s url=%s status=%d bytes=%d",
@@ -204,7 +234,10 @@ def ingest_stage(
             if getattr(feed, "bozo", 0) or bozo_exception:
                 raise RuntimeError(str(bozo_exception or "feed parse failed"))
 
-            if "youtube.com/feeds/videos.xml" in source.feed_url:
+            if (
+                youtube_playlist.is_playlist_url(source.feed_url)
+                or "youtube.com/feeds/videos.xml" in source.feed_url
+            ):
                 feed_title = str(getattr(feed, "feed", {}).get("title", "")).strip()
                 if feed_title and feed_title != source.name:
                     with transaction(conn):
